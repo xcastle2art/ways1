@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-11-30T09:00+09:00",
- "updated_label": "2026-11-30(월) 09:00 KST",
+ "updated_at": "2026-11-30T16:00+09:00",
+ "updated_label": "2026-11-30(월) 16:00 KST",
  "window": {
   "from": "2026-10-31",
   "to": "2026-11-30",
   "days": 30
  },
  "scan_basis": {
-  "latest_scan": "2026-11-30 09:00 KST (월요일 오전 스캔 — 14개 키워드 신규 0건·정정 0건 · 개찰결과 신규 확정 0건 · 계약 확정 0건)",
+  "latest_scan": "2026-11-30 16:00 KST (월요일 오후 스캔 — 14개 키워드 신규 6건(입찰 4·사전규격 2) · 정정 1건(광주과기원 공간정보 현행화) · 개찰완료 5건 · 계약일 확정 1건(천안 2040 공원녹지기본계획))",
   "sources": "presignal.co.kr 14개 키워드 검색(입찰공고·사전규격) + work.00data.kr(공공일감) 상세(첨부·개찰결과) + 나라장터 원문 링크",
-  "note": "공고일 기준 최근 30일(2026-10-31~11-30). 11-30 09:00 스캔에서 14개 키워드 신규·정정 0건(11-30 게시분은 오전 9시 기준 presignal 색인 0건 — 주말 11-28·11-29 게시분도 키워드 해당 없음), 개찰결과·계약 확정 변동 0건. 부안 도로대장(11-18 개찰)·김포 공간정보(11-24 개찰) 개찰결과는 여전히 미등록(개찰 후 각 12일·6일 경과), 강릉시 토적은 11-13 보고 이후 20일째 미게시('강릉' 입찰·사전규격 128건 전수 확인 — 토적·재해취약·연속도면 0건, 발주계획도 LX 표준프로그램 1건뿐), 이천시 공간정보 재공고도 미게시. 영동·경산 사전규격 의견 변동 없음(3건·4건, 답변 미등록), 논산 도로대장 사전규격은 의견 0건·의견등록 마감 오늘 11-30 23:59(D-DAY), 대전 토적 재공고는 협정서 마감 오늘 18:00·입찰서 마감 12-01 10:00, 동해시 도로대장은 오늘 16:00 마감."
+  "note": "공고일 기준 최근 30일(2026-10-31~11-30). 11-30 16:00 스캔에서 14개 키워드 신규 6건(입찰 4 — 칠곡군 노후관로 GIS DB R26BK01861841·울산 삼산로 노후상수도관 GIS DB R26BK01864685·창원 성산1·2구역 공원녹지 청소 R26BK01864252·01864410, 사전규격 2 — 판교 판타G버스 위탁운영 R26BD00308601·남양주 정원문화박람회 프로그램 R26BD00308528)과 정정 1건(광주과학기술원 공간정보 현행화 R26BK01843660-001, 11-30 09:35 변경공고). 오늘 10:00 마감 5건(탕곡지구·화순항·해남 2건·AX 자율주행 차량)은 11:00 개찰완료로 상태 변경(참가 수·낙찰자 미공개). 계약정보는 천안 2040 공원녹지기본계획 전략환경영향평가 R26BK01833099 계약일 2026-11-26(경일종합기술공사 68,671,000) 신규 확인. 부안 도로대장(11-18 개찰)·김포 공간정보(11-24 개찰) 개찰결과는 여전히 미등록(개찰 후 각 12일·6일 경과), 이천시 공간정보 재공고 미게시, 강릉시 토적은 11-13 보고 이후 21일째 미게시(강릉 입찰·사전규격 129건 전수 확인 — 토적·재해취약·연속도면 0건). 영동·경산 사전규격 의견 변동 없음(3건·4건, 답변 미등록), 논산·양평 사전규격 모두 의견 0건·의견등록 마감 오늘 11-30 23:59, 대전 토적 재공고는 협정서 마감 오늘 18:00·입찰서 마감 12-01 10:00, 동해시 도로대장은 오늘 16:00 제안서 접수 마감."
  },
  "collect_keywords": [
   "토지적성평가",
@@ -46,10 +46,24 @@
    "도보네트워크",
    "GIS DB"
   ],
-  "excluded_items": 120,
-  "kept_items": 133,
-  "window_items": 253,
+  "excluded_items": 125,
+  "kept_items": 134,
+  "window_items": 259,
   "samples": [
+   {
+    "no": "R26BK01864410",
+    "title": "2027~2028년 성산2구역 공원녹지 청소용역(장기계속)",
+    "keywords": [
+     "공원녹지"
+    ]
+   },
+   {
+    "no": "R26BK01864252",
+    "title": "2027~2028년 성산1구역 공원녹지 청소용역(장기계속)",
+    "keywords": [
+     "공원녹지"
+    ]
+   },
    {
     "no": "R26BK01850551",
     "title": "빛가람동 공원녹지 임목폐기물처리 용역",
@@ -74,20 +88,6 @@
    {
     "no": "R26BK01838036",
     "title": "2026년 국가하천(한강) 유지보수 폐기물처리용역(단가계약)",
-    "keywords": [
-     "공원녹지"
-    ]
-   },
-   {
-    "no": "R26BK01833834",
-    "title": "2027~2028년 마산합포구 공원녹지 및 화장실 청소 용역(장기계속)",
-    "keywords": [
-     "공원녹지"
-    ]
-   },
-   {
-    "no": "R26BK01833099",
-    "title": "2040년 천안 공원녹지기본계획 전략환경영향평가 용역",
     "keywords": [
      "공원녹지"
     ]
@@ -155,10 +155,10 @@
   {
    "code": "전국",
    "name": "전국·중앙부처",
-   "count": 39,
+   "count": 40,
    "bids": 28,
-   "prespec": 11,
-   "urgent": 6
+   "prespec": 12,
+   "urgent": 5
   },
   {
    "code": "서울",
@@ -198,7 +198,7 @@
    "count": 7,
    "bids": 4,
    "prespec": 3,
-   "urgent": 1
+   "urgent": 0
   },
   {
    "code": "대전",
@@ -254,7 +254,7 @@
    "count": 6,
    "bids": 4,
    "prespec": 2,
-   "urgent": 3
+   "urgent": 4
   },
   {
    "code": "전북",
@@ -270,7 +270,7 @@
    "count": 4,
    "bids": 2,
    "prespec": 2,
-   "urgent": 1
+   "urgent": 2
   },
   {
    "code": "경북",
@@ -286,7 +286,7 @@
    "count": 14,
    "bids": 8,
    "prespec": 6,
-   "urgent": 2
+   "urgent": 3
   },
   {
    "code": "제주",
@@ -321,7 +321,7 @@
   {
    "keyword": "자율주행",
    "bids": 20,
-   "prespec": 17
+   "prespec": 18
   },
   {
    "keyword": "정밀지도",
@@ -4706,7 +4706,7 @@
    "deadline_note": null,
    "open_at": "2026-11-30T11:00+09:00",
    "open_label": "11.30 11:00",
-   "status": "입찰중",
+   "status": "개찰대기",
    "progress": null,
    "budget": 555000000,
    "budget_text": "5억 5,500만",
@@ -4746,8 +4746,9 @@
     "items": []
    },
    "result": {
-    "state": "before",
-    "note": "마감 전"
+    "state": "pending",
+    "participants": null,
+    "note": "마감 후 개찰결과 미등록"
    },
    "links": {
     "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841095&bidPbancOrd=000",
@@ -6721,6 +6722,82 @@
       "cap": 0
      }
     }
+   }
+  },
+  {
+   "id": "ps-R26BD00308601",
+   "kind": "prespec",
+   "title": "2027년 판교 자율주행버스(판타G버스) 위탁운영 용역 입찰",
+   "no": "R26BD00308601",
+   "order": "000",
+   "org": "재단법인 차세대융합기술연구원",
+   "region": "전국",
+   "sido": "전국·중앙부처",
+   "region_detail": "재단법인 차세대융합기술연구원",
+   "posted": "2026-11-30T00:00+09:00",
+   "posted_label": "11-30",
+   "deadline": "2026-12-05T23:59+09:00",
+   "deadline_label": "2026-12-05(토) 23:59",
+   "deadline_short": "12.05(토) 23:59",
+   "deadline_kind": "의견등록 마감",
+   "deadline_note": null,
+   "open_at": null,
+   "open_label": "",
+   "status": "의견등록중",
+   "progress": null,
+   "budget": 370000000,
+   "budget_text": "3억 7,000만",
+   "price_est": null,
+   "base_amount": null,
+   "lowest_rate": null,
+   "contract": "",
+   "biz": "용역",
+   "conditions": "",
+   "region_limit": null,
+   "industry_limit": null,
+   "attachments": [],
+   "qna": {
+    "state": "unknown",
+    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
+    "items": []
+   },
+   "result": {
+    "state": "none"
+   },
+   "links": {
+    "g2b": "https://www.g2b.go.kr/link/PRVA004_02/?bfSpecRegNo=R26BD00308601",
+    "g2b_kind": "나라장터 사전규격 상세",
+    "presignal": "https://presignal.co.kr/p/s/R26BD00308601",
+    "data00": ""
+   },
+   "keywords": [
+    "자율주행"
+   ],
+   "note": "",
+   "owner": "홍석진",
+   "elig": {
+    "verdict": "요건미확인",
+    "reasons": [
+     "공고문·메타에서 입찰참가자격 업종을 확인하지 못함"
+    ],
+    "req": {
+     "industries": [],
+     "region": [],
+     "consortium": "미확인",
+     "extras": [],
+     "sources": [],
+     "parsed": false
+    },
+    "eligibility_count": 0,
+    "eligible_count": 0,
+    "complement_count": 0,
+    "eligible": [],
+    "near_count": 0,
+    "near": [],
+    "qual_only_count": 0,
+    "qual_only": [],
+    "quant_unknown_count": 0,
+    "quant": null
    }
   },
   {
@@ -10483,6 +10560,120 @@
    }
   },
   {
+   "id": "b-R26BK01843660",
+   "kind": "bid",
+   "title": "공간정보 현행화 및 공간 사용현황 분석 용역",
+   "no": "R26BK01843660",
+   "order": "001",
+   "org": "광주과학기술원",
+   "region": "광주",
+   "sido": "광주",
+   "region_detail": "광주과학기술원",
+   "posted": "2026-11-30T00:00+09:00",
+   "posted_label": "11-30",
+   "deadline": "2026-11-30T14:00+09:00",
+   "deadline_label": "2026-11-30(월) 14:00",
+   "deadline_short": "11.30(월) 14:00",
+   "deadline_kind": "입찰 마감",
+   "deadline_note": "개찰 시각 기준(공고문 확인)",
+   "open_at": "2026-11-30T14:00+09:00",
+   "open_label": "11.30 14:00",
+   "status": "개찰대기",
+   "progress": null,
+   "budget": 120000000,
+   "budget_text": "1억 2,000만",
+   "price_est": "109090909",
+   "base_amount": null,
+   "lowest_rate": null,
+   "contract": "제한경쟁 협상에의한계약",
+   "biz": "용역",
+   "conditions": "—",
+   "region_limit": null,
+   "industry_limit": "학술.연구용역",
+   "attachments": [
+    {
+     "name": "공간정보 현행화 및 공간 사용현황 분석 용역 - (협상)입찰공고문.hwp",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01843660&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03"
+    },
+    {
+     "name": "공간정보 현행화 및 공간 사용현황 분석 용역 - (협상)입찰공고문.pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01843660&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03"
+    },
+    {
+     "name": "공간정보 현행화 및 공간 사용현황 분석 용역 - 제안요청서(추가).hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01843660&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
+    }
+   ],
+   "qna": {
+    "state": "unknown",
+    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
+    "items": []
+   },
+   "result": {
+    "state": "pending",
+    "participants": null,
+    "note": "마감 후 개찰결과 미등록"
+   },
+   "links": {
+    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01843660&bidPbancOrd=001",
+    "g2b_kind": "입찰공고 상세",
+    "presignal": "https://presignal.co.kr/p/R26BK01843660",
+    "data00": "https://work.00data.kr/projects/R26BK01843660"
+   },
+   "keywords": [
+    "공간정보"
+   ],
+   "note": "",
+   "owner": "",
+   "elig": {
+    "verdict": "요건미확인",
+    "reasons": [
+     "원부로 확인되지 않는 업종: 업종요건 아님(사업 유형)"
+    ],
+    "req": {
+     "industries": [
+      "업종요건 아님(사업 유형)"
+     ],
+     "region": [],
+     "consortium": "미확인",
+     "extras": [],
+     "sources": [
+      "field"
+     ],
+     "parsed": true
+    },
+    "eligibility_count": 0,
+    "eligible_count": 0,
+    "complement_count": 0,
+    "eligible": [],
+    "near_count": 0,
+    "near": [],
+    "qual_only_count": 0,
+    "qual_only": [],
+    "quant_unknown_count": 0,
+    "quant": {
+     "state": "unparsed",
+     "status": "no_attachment",
+     "kind": "협상",
+     "total": null,
+     "items": [],
+     "perf": null,
+     "people": null,
+     "region": null,
+     "credit": null,
+     "sources": [],
+     "region_local": null,
+     "counts": {
+      "fit": 0,
+      "near": 0,
+      "low": 0,
+      "unknown": 141,
+      "cap": 0
+     }
+    }
+   }
+  },
+  {
    "id": "b-R26BK01863235",
    "kind": "bid",
    "title": "2027년 공간정보시스템(단위시스템 8종) AP(GTMAP) 상용소프트웨어 유지관리 용역",
@@ -13149,119 +13340,6 @@
      "state": "unparsed",
      "status": "no_attachment",
      "kind": "소액수의",
-     "total": null,
-     "items": [],
-     "perf": null,
-     "people": null,
-     "region": null,
-     "credit": null,
-     "sources": [],
-     "region_local": null,
-     "counts": {
-      "fit": 0,
-      "near": 0,
-      "low": 0,
-      "unknown": 141,
-      "cap": 0
-     }
-    }
-   }
-  },
-  {
-   "id": "b-R26BK01843660",
-   "kind": "bid",
-   "title": "공간정보 현행화 및 공간 사용현황 분석 용역",
-   "no": "R26BK01843660",
-   "order": "000",
-   "org": "광주과학기술원",
-   "region": "광주",
-   "sido": "광주",
-   "region_detail": "광주과학기술원",
-   "posted": "2026-11-19T00:00+09:00",
-   "posted_label": "11-19",
-   "deadline": "2026-11-30T14:00+09:00",
-   "deadline_label": "2026-11-30(월) 14:00",
-   "deadline_short": "11.30(월) 14:00",
-   "deadline_kind": "입찰 마감",
-   "deadline_note": "개찰 시각 기준(공고문 확인)",
-   "open_at": "2026-11-30T14:00+09:00",
-   "open_label": "11.30 14:00",
-   "status": "입찰중",
-   "progress": null,
-   "budget": 120000000,
-   "budget_text": "1억 2,000만",
-   "price_est": "109090909",
-   "base_amount": null,
-   "lowest_rate": null,
-   "contract": "제한경쟁 협상에의한계약",
-   "biz": "용역",
-   "conditions": "—",
-   "region_limit": null,
-   "industry_limit": "학술.연구용역",
-   "attachments": [
-    {
-     "name": "공간정보 현행화 및 공간 사용현황 분석 용역 - (협상)입찰공고문.hwp",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01843660&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-    },
-    {
-     "name": "공간정보 현행화 및 공간 사용현황 분석 용역 - (협상)입찰공고문.pdf",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01843660&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-    },
-    {
-     "name": "공간정보 현행화 및 공간 사용현황 분석 용역 - 제안요청서.hwpx",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01843660&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-    }
-   ],
-   "qna": {
-    "state": "unknown",
-    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
-    "items": []
-   },
-   "result": {
-    "state": "before",
-    "note": "마감 전"
-   },
-   "links": {
-    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01843660&bidPbancOrd=000",
-    "g2b_kind": "입찰공고 상세",
-    "presignal": "https://presignal.co.kr/p/R26BK01843660",
-    "data00": "https://work.00data.kr/projects/R26BK01843660"
-   },
-   "keywords": [
-    "공간정보"
-   ],
-   "note": "",
-   "owner": "",
-   "elig": {
-    "verdict": "요건미확인",
-    "reasons": [
-     "원부로 확인되지 않는 업종: 업종요건 아님(사업 유형)"
-    ],
-    "req": {
-     "industries": [
-      "업종요건 아님(사업 유형)"
-     ],
-     "region": [],
-     "consortium": "미확인",
-     "extras": [],
-     "sources": [
-      "field"
-     ],
-     "parsed": true
-    },
-    "eligibility_count": 0,
-    "eligible_count": 0,
-    "complement_count": 0,
-    "eligible": [],
-    "near_count": 0,
-    "near": [],
-    "qual_only_count": 0,
-    "qual_only": [],
-    "quant_unknown_count": 0,
-    "quant": {
-     "state": "unparsed",
-     "status": "no_attachment",
-     "kind": "협상",
      "total": null,
      "items": [],
      "perf": null,
@@ -24059,13 +24137,13 @@
   }
  ],
  "eligibility": {
-  "items": 133,
+  "items": 134,
   "parsed": 88,
   "verdicts": {
    "가능": 67,
    "조건부": 3,
    "불가": 7,
-   "요건미확인": 56
+   "요건미확인": 57
   },
   "requirement_sources": {
    "field": 88,
@@ -28375,16 +28453,16 @@
   ]
  },
  "counts": {
-  "total": 133,
+  "total": 134,
   "bids": 88,
-  "prespec": 45,
+  "prespec": 46,
   "opened": 11,
   "failed": 15,
   "attachments": 92,
   "provinces": 18,
-  "urgent": 29,
-  "open_bids": 52,
-  "open_prespec": 1,
+  "urgent": 30,
+  "open_bids": 50,
+  "open_prespec": 2,
   "won_possible": 67,
   "won_conditional": 3
  }

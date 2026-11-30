@@ -434,9 +434,9 @@
   "budget_text": "5억 5,500만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.19",
-  "deadline_text": "D-DAY 11.30 10:00",
+  "deadline_text": "마감 11.30 10:00",
   "open_text": "11.30 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "SW 및 시스템 개발"
   ],
@@ -731,6 +731,26 @@
    "기타"
   ],
   "presignal": "https://presignal.co.kr/p/R26BK01801398",
+  "keywords": [
+   "자율주행"
+  ]
+ },
+ {
+  "kind": "prespec",
+  "no": "R26BD00308601",
+  "order": "000",
+  "title": "2027년 판교 자율주행버스(판타G버스) 위탁운영 용역 입찰",
+  "org": "재단법인 차세대융합기술연구원",
+  "owner": "홍석진",
+  "biz_type": "SM",
+  "budget_text": "3억 7,000만",
+  "posted": "26.11.30",
+  "deadline_text": "D-5",
+  "status": "사전규격",
+  "cats": [
+   "SM"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00308601",
   "keywords": [
    "자율주행"
   ]
@@ -1141,6 +1161,52 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01864410",
+  "order": "000",
+  "title": "2027~2028년 성산2구역 공원녹지 청소용역(장기계속)",
+  "org": "경상남도 창원시 성산구",
+  "phone": "055-225-2878",
+  "conditions": "재입찰 허용",
+  "budget_text": "20억 3,690만",
+  "contract": "일반경쟁 적격심사제",
+  "posted": "26.11.30",
+  "deadline_text": "D-8 12.08 10:00",
+  "open_text": "12.08 11:00",
+  "status": "입찰중",
+  "cats": [
+   "시설물관리, 청소 등",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01864410",
+  "keywords": [
+   "공원녹지"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01864252",
+  "order": "000",
+  "title": "2027~2028년 성산1구역 공원녹지 청소용역(장기계속)",
+  "org": "경상남도 창원시 성산구",
+  "phone": "055-225-2878",
+  "conditions": "재입찰 허용",
+  "budget_text": "19억 4,125만",
+  "contract": "일반경쟁 적격심사제",
+  "posted": "26.11.30",
+  "deadline_text": "D-8 12.08 10:00",
+  "open_text": "12.08 11:00",
+  "status": "입찰중",
+  "cats": [
+   "시설물관리, 청소 등",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01864252",
+  "keywords": [
+   "공원녹지"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01850551",
   "order": "000",
   "title": "빛가람동 공원녹지 임목폐기물처리 용역",
@@ -1465,6 +1531,26 @@
    "설계"
   ],
   "presignal": "https://presignal.co.kr/p/R26BK01804174",
+  "keywords": [
+   "공원녹지"
+  ]
+ },
+ {
+  "kind": "prespec",
+  "no": "R26BD00308528",
+  "order": "000",
+  "title": "2027 남양주정원문화박람회 초청작가와 시민정원사가 함께 만들어가는 정원문화 프로그램 운영 대행용역",
+  "org": "경기도 남양주시 공원녹지관리사업소",
+  "owner": "이의현",
+  "biz_type": "SM",
+  "budget_text": "1억 5,000만",
+  "posted": "26.11.30",
+  "deadline_text": "D-3",
+  "status": "사전규격",
+  "cats": [
+   "SM"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00308528",
   "keywords": [
    "공원녹지"
   ]
@@ -2042,6 +2128,50 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01861841",
+  "order": "000",
+  "title": "칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역",
+  "org": "경상북도 칠곡군 수도사업소",
+  "phone": "054-979-8342",
+  "conditions": "재입찰 허용",
+  "budget_text": "1억 3,052만",
+  "contract": "제한경쟁 적격심사제",
+  "posted": "26.11.30",
+  "deadline_text": "D-8 12.08 10:00",
+  "open_text": "12.08 11:00",
+  "status": "입찰중",
+  "cats": [
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01861841",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01864685",
+  "order": "000",
+  "title": "삼산로 일원 노후상수도관 정비공사 GIS DB 구축 용역",
+  "org": "울산광역시",
+  "phone": "052-229-2593",
+  "conditions": "재입찰 허용",
+  "budget_text": "5,020만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.11.30",
+  "deadline_text": "D-4 12.04 10:00",
+  "open_text": "12.04 11:00",
+  "status": "입찰중",
+  "cats": [
+   "DB구축 및 자료입력"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01864685",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01861308",
   "order": "000",
   "title": "여주시 하수관로 정비사업 GIS DB구축 용역[협상에 의한 계약](입찰대행)",
@@ -2185,9 +2315,9 @@
   "budget_text": "1억 3,983만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.11.24",
-  "deadline_text": "D-DAY 11.30 10:00",
+  "deadline_text": "마감 11.30 10:00",
   "open_text": "11.30 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타",
    "기타"
@@ -2208,9 +2338,9 @@
   "budget_text": "8,649만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.11.24",
-  "deadline_text": "D-DAY 11.30 10:00",
+  "deadline_text": "마감 11.30 10:00",
   "open_text": "11.30 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -2253,9 +2383,9 @@
   "budget_text": "4,142만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.11.24",
-  "deadline_text": "D-DAY 11.30 10:00",
+  "deadline_text": "마감 11.30 10:00",
   "open_text": "11.30 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
@@ -2275,9 +2405,9 @@
   "budget_text": "7,050만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.11.24",
-  "deadline_text": "D-DAY 11.30 10:00",
+  "deadline_text": "마감 11.30 10:00",
   "open_text": "11.30 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
@@ -3657,6 +3787,30 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01843660",
+  "order": "001",
+  "title": "공간정보 현행화 및 공간 사용현황 분석 용역",
+  "org": "정정",
+  "phone": "062-715-2133",
+  "conditions": "—",
+  "budget_text": "1억 2,000만",
+  "contract": "제한경쟁 협상에의한계약",
+  "posted": "26.11.30",
+  "deadline_text": "—",
+  "open_text": "11.30 14:00",
+  "status": "입찰중",
+  "cats": [
+   "광주과학기술원",
+   "기타",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01843660",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01863235",
   "order": "000",
   "title": "2027년 공간정보시스템(단위시스템 8종) AP(GTMAP) 상용소프트웨어 유지관리 용역",
@@ -3941,28 +4095,6 @@
    "학술연구서비스"
   ],
   "presignal": "https://presignal.co.kr/p/R26BK01848373",
-  "keywords": [
-   "공간정보"
-  ]
- },
- {
-  "kind": "bid",
-  "no": "R26BK01843660",
-  "order": "000",
-  "title": "공간정보 현행화 및 공간 사용현황 분석 용역",
-  "org": "광주과학기술원",
-  "phone": "062-715-2133",
-  "conditions": "—",
-  "budget_text": "1억 2,000만",
-  "contract": "제한경쟁 협상에의한계약",
-  "posted": "26.11.19",
-  "deadline_text": "—",
-  "open_text": "11.30 14:00",
-  "status": "입찰중",
-  "cats": [
-   "기타"
-  ],
-  "presignal": "https://presignal.co.kr/p/R26BK01843660",
   "keywords": [
    "공간정보"
   ]
