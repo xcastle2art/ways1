@@ -2300,6 +2300,28 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01870501",
+  "order": "000",
+  "title": "구성창용 및 신봉지구 소규모공공하수처리시설사업 GIS DB 구축 용역(입찰대행)",
+  "org": "충청남도 아산시",
+  "phone": "041-540-2098",
+  "conditions": "공동수급 허용 · 재입찰 허용 · 업종 제한 없음",
+  "budget_text": "1억 5,826만",
+  "contract": "제한경쟁 적격심사제",
+  "posted": "26.12.02",
+  "deadline_text": "D-8 12.10 12:00",
+  "open_text": "12.10 13:00",
+  "status": "입찰중",
+  "cats": [
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01870501",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01866340",
   "order": "000",
   "title": "백연리 농어촌마을하수도 정비사업(GIS DB구축 용역)",
@@ -2442,9 +2464,9 @@
   "budget_text": "4억 1,321만",
   "contract": "일반경쟁 적격심사제",
   "posted": "26.11.26",
-  "deadline_text": "D-DAY 12.02 10:00",
+  "deadline_text": "마감 12.02 10:00",
   "open_text": "12.02 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타",
    "기타"
@@ -2465,9 +2487,9 @@
   "budget_text": "6억 2,734만",
   "contract": "일반경쟁 적격심사제",
   "posted": "26.11.26",
-  "deadline_text": "D-DAY 12.02 10:00",
+  "deadline_text": "마감 12.02 10:00",
   "open_text": "12.02 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타",
    "기타"
@@ -2488,9 +2510,9 @@
   "budget_text": "3,228만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.11.26",
-  "deadline_text": "D-DAY 12.02 10:00",
+  "deadline_text": "마감 12.02 10:00",
   "open_text": "12.02 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "DB구축 및 자료입력"
   ],
@@ -2599,9 +2621,9 @@
   "budget_text": "1억 9,956만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.11.24",
-  "deadline_text": "D-DAY 12.02 14:00",
+  "deadline_text": "마감 12.02 14:00",
   "open_text": "12.02 15:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
@@ -4066,6 +4088,29 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01872339",
+  "order": "000",
+  "title": "2027년 고양시 스마트 공간정보 통합플랫폼 유지보수",
+  "org": "경기도 고양시",
+  "phone": "031-8075-2520",
+  "conditions": "재입찰 허용",
+  "budget_text": "9,989만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.02",
+  "deadline_text": "D-6 12.08 10:00",
+  "open_text": "12.08 11:00",
+  "status": "입찰중",
+  "cats": [
+   "운영 및 유지관리",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01872339",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01868852",
   "order": "000",
   "title": "2027년 김해시 공간정보통합시스템 유지관리 용역",
@@ -4253,9 +4298,9 @@
   "budget_text": "4,700만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.11.26",
-  "deadline_text": "D-DAY 12.02 10:00",
+  "deadline_text": "마감 12.02 10:00",
   "open_text": "12.02 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4588,9 +4633,9 @@
   "budget_text": "1억 5,928만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.19",
-  "deadline_text": "D-DAY 12.02 10:00",
+  "deadline_text": "마감 12.02 10:00",
   "open_text": "12.02 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4923,9 +4968,9 @@
   "budget_text": "1억 816만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.11",
-  "deadline_text": "D-DAY 12.02 10:00",
+  "deadline_text": "마감 12.02 10:00",
   "open_text": "12.02 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4945,9 +4990,9 @@
   "budget_text": "1억 1,585만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.11",
-  "deadline_text": "D-DAY 12.02 10:00",
+  "deadline_text": "마감 12.02 10:00",
   "open_text": "12.02 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -5056,9 +5101,9 @@
   "budget_text": "3억 6,505만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.10",
-  "deadline_text": "D-DAY 12.02 10:00",
+  "deadline_text": "마감 12.02 10:00",
   "open_text": "12.02 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -5284,6 +5329,26 @@
    "운영 및 유지관리"
   ],
   "presignal": "https://presignal.co.kr/p/R26BK01801584",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "prespec",
+  "no": "R26BD00310113",
+  "order": "000",
+  "title": "2027년 보령시 공간정보시스템 통합 유지관리 용역",
+  "org": "충청남도 보령시",
+  "owner": "김미아",
+  "biz_type": "SM",
+  "budget_text": "5,703만",
+  "posted": "26.12.02",
+  "deadline_text": "D-3",
+  "status": "사전규격",
+  "cats": [
+   "SM"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00310113",
   "keywords": [
    "공간정보"
   ]
@@ -6003,5 +6068,72 @@
   "keywords": [
    "라이다"
   ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01844693",
+  "order": "000",
+  "title": "2027년 지하공간통합지도 수정갱신 사업",
+  "org": "한국국토정보공사",
+  "phone": "070-4056-7377",
+  "conditions": "공동수급 허용",
+  "budget_text": "16억 6,414만",
+  "contract": "제한경쟁 협상에의한계약",
+  "posted": "26.11.20",
+  "deadline_text": "D-40 12.31 10:00",
+  "open_text": "12.31 11:00",
+  "status": "입찰중",
+  "cats": [
+   "DB구축 및 자료입력",
+   "IT·정보통신"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01844693",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01844583",
+  "order": "000",
+  "title": "2027년 지하정보통합체계 운영 및 관리",
+  "org": "한국국토정보공사",
+  "phone": "070-4056-7377",
+  "conditions": "공동수급 허용",
+  "budget_text": "10억 1,875만",
+  "contract": "제한경쟁 협상에의한계약",
+  "posted": "26.11.20",
+  "deadline_text": "D-40 12.31 10:00",
+  "open_text": "12.31 11:00",
+  "status": "입찰중",
+  "cats": [
+   "운영 및 유지관리",
+   "IT·정보통신"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01844583",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01845358",
+  "order": "000",
+  "title": "(재공고) 2027년 노후계획도시정비플랫폼 운영 및 유지관리",
+  "org": "한국국토정보공사",
+  "phone": "070-4056-7377",
+  "conditions": "공동수급 허용 · 하도급 불허",
+  "budget_text": "1억 8,000만",
+  "contract": "제한경쟁 협상에의한계약",
+  "posted": "26.11.20",
+  "deadline_text": "D-10 12.01 14:00",
+  "open_text": "12.01 15:00",
+  "status": "입찰중",
+  "cats": [
+   "운영 및 유지관리",
+   "IT·정보통신"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01845358",
+  "keywords": []
  }
 ]
