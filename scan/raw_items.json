@@ -103,9 +103,9 @@
   "budget_text": "3억 284만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.12",
-  "deadline_text": "D-DAY 12.03 10:00",
+  "deadline_text": "마감 12.03 10:00",
   "open_text": "12.03 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "DB구축 및 자료입력"
   ],
@@ -2497,6 +2497,28 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01875587",
+  "order": "000",
+  "title": "백연리 농어촌마을하수도 정비사업(GIS DB구축 용역)",
+  "org": "경기도 파주시",
+  "phone": "031-940-5096",
+  "conditions": "재입찰 허용",
+  "budget_text": "1억 2,758만",
+  "contract": "제한경쟁 적격심사제",
+  "posted": "26.12.03",
+  "deadline_text": "D-6 12.09 11:00",
+  "open_text": "12.09 13:00",
+  "status": "입찰중",
+  "cats": [
+   "DB구축 및 자료입력"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01875587",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01873765",
   "order": "000",
   "title": "2026년 도봉구 하수도공사 라이다 측량 및 GIS DB 구축 용역",
@@ -4199,6 +4221,54 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01876197",
+  "order": "000",
+  "title": "가락시장 공간정보 경량화 및 Map 서비스 구축",
+  "org": "재공고",
+  "phone": "02-3435-0385",
+  "conditions": "공동수급 허용",
+  "budget_text": "1억 816만",
+  "contract": "제한경쟁 협상에의한계약",
+  "posted": "26.12.03",
+  "deadline_text": "D-11 12.14 10:00",
+  "open_text": "12.14 11:00",
+  "status": "입찰중",
+  "cats": [
+   "서울특별시농수산식품공사",
+   "운영 및 유지관리",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01876197",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01876021",
+  "order": "000",
+  "title": "2027년 공간정보플랫폼 통합 유지관리 용역",
+  "org": "재공고",
+  "phone": "032-440-2454",
+  "conditions": "공동수급 허용",
+  "budget_text": "5억 6,379만",
+  "contract": "제한경쟁 협상에의한계약",
+  "posted": "26.12.03",
+  "deadline_text": "D-12 12.15 16:00",
+  "open_text": "12.15 17:00",
+  "status": "입찰중",
+  "cats": [
+   "인천광역시",
+   "운영 및 유지관리",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01876021",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01873797",
   "order": "000",
   "title": "2027년 공간정보업무포털 유지관리 용역",
@@ -4410,9 +4480,9 @@
   "budget_text": "5,256만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.11.27",
-  "deadline_text": "D-DAY 12.03 10:00",
+  "deadline_text": "마감 12.03 10:00",
   "open_text": "12.03 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4922,9 +4992,9 @@
   "budget_text": "1억 1,439만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.18",
-  "deadline_text": "D-DAY 12.03 10:00",
+  "deadline_text": "마감 12.03 10:00",
   "open_text": "12.03 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
