@@ -11,8 +11,8 @@ from datetime import datetime, timedelta, timezone
 HERE = pathlib.Path(__file__).parent
 OUT = HERE.parent / "data.json"
 KST = timezone(timedelta(hours=9))
-NOW = datetime(2026, 12, 4, 16, 0, tzinfo=KST)
-WIN_FROM = datetime(2026, 11, 4, tzinfo=KST)
+NOW = datetime(2026, 12, 5, 9, 0, tzinfo=KST)
+WIN_FROM = datetime(2026, 11, 5, tzinfo=KST)
 # 사전규격 수작업 보강분(첨부·질의응답·나라장터 직링크) 보존 — 오래된 백업부터 읽어 최신이 덮어쓴다
 BACKUPS = [
     HERE / "data.before_20261120_prespec.json",
@@ -544,7 +544,7 @@ except Exception as _e:                                     # noqa: BLE001
 
 data = {
     "updated_at": NOW.isoformat(timespec="minutes"),
-    "updated_label": "2026-12-04(금) 16:00 KST",
+    "updated_label": "2026-12-05(토) 09:00 KST",
     "window": {"from": "2026-11-04", "to": "2026-12-04", "days": 30},
     "scan_basis": {
         "latest_scan": "2026-12-04 16:00 KST (금요일 오후 스캔 — 12-04 09:00 이후 신규 3건(입찰 3, 모두 12-04 게시·전부 웹 제외 키워드) · 남양주 참가 2개사 확인 · 국토부 수의시담 12:00 개찰완료 · 동해 평가위원회 결과 미등록)",
