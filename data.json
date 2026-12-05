@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T09:00+09:00",
+ "updated_at": "2026-12-05T16:00+09:00",
  "updated_label": "2026-12-05(토) 09:00 KST",
  "window": {
   "from": "2026-11-04",
@@ -200,7 +200,7 @@
    "count": 39,
    "bids": 27,
    "prespec": 12,
-   "urgent": 5
+   "urgent": 9
   },
   {
    "code": "서울",
@@ -248,7 +248,7 @@
    "count": 6,
    "bids": 5,
    "prespec": 1,
-   "urgent": 0
+   "urgent": 1
   },
   {
    "code": "울산",
@@ -272,7 +272,7 @@
    "count": 27,
    "bids": 18,
    "prespec": 9,
-   "urgent": 3
+   "urgent": 5
   },
   {
    "code": "강원",
@@ -280,7 +280,7 @@
    "count": 7,
    "bids": 5,
    "prespec": 2,
-   "urgent": 0
+   "urgent": 1
   },
   {
    "code": "충북",
@@ -304,7 +304,7 @@
    "count": 5,
    "bids": 3,
    "prespec": 2,
-   "urgent": 0
+   "urgent": 1
   },
   {
    "code": "전남",
@@ -312,7 +312,7 @@
    "count": 8,
    "bids": 5,
    "prespec": 3,
-   "urgent": 2
+   "urgent": 3
   },
   {
    "code": "경북",
@@ -33263,7 +33263,7 @@
   "failed": 30,
   "attachments": 111,
   "provinces": 18,
-  "urgent": 15,
+  "urgent": 25,
   "open_bids": 44,
   "open_prespec": 11,
   "won_possible": 78,
