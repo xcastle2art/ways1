@@ -2467,9 +2467,9 @@
   "budget_text": "1억 4,720만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.11.30",
-  "deadline_text": "D-DAY 12.07 10:00",
+  "deadline_text": "마감 12.07 10:00",
   "open_text": "12.07 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타",
    "기타"
@@ -2490,9 +2490,9 @@
   "budget_text": "1억 3,738만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.11.30",
-  "deadline_text": "D-DAY 12.07 10:00",
+  "deadline_text": "마감 12.07 10:00",
   "open_text": "12.07 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "DB구축 및 자료입력"
   ],
@@ -4214,9 +4214,9 @@
   "budget_text": "6,242만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.01",
-  "deadline_text": "D-DAY 12.07 10:00",
+  "deadline_text": "마감 12.07 10:00",
   "open_text": "12.07 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4391,9 +4391,9 @@
   "budget_text": "1억 1,770만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.26",
-  "deadline_text": "D-DAY 12.07 10:00",
+  "deadline_text": "마감 12.07 10:00",
   "open_text": "12.11 15:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4413,9 +4413,9 @@
   "budget_text": "4억 5,000만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.26",
-  "deadline_text": "D-DAY 12.07 10:00",
+  "deadline_text": "마감 12.07 10:00",
   "open_text": "12.07 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "국토교통부 국토지리정보원",
    "운영 및 유지관리"
