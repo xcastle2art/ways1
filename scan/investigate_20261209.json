@@ -1,0 +1,715 @@
+{
+ "R26BK01888577": {
+  "estimated_price": "3214545455",
+  "budget": "3558091080",
+  "base_amount": null,
+  "lowest_bid_rate": null,
+  "pre_spec_no": "R26BD00290521",
+  "region": null,
+  "region_limit": null,
+  "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
+  "contract_method": "일반경쟁",
+  "bid_method": "협상에의한계약",
+  "deadline": "2026-12-22T10:00:00",
+  "attachments": [
+   {
+    "name": "02.(제안요청서)  '27년 K-GeoP유지관리 및 운영지원 사업(조달청의견반영_261104).hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadRfpFile.do?rfpNo=R26DH00066865&rfpOrd=000&rfpUntyAtchFileNo=1"
+   },
+   {
+    "name": "(재공고서) 27년 국가공간정보통합플랫폼(K-GeoP) 유지관리 및 운영지원.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888577&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "27년 국가공간정보통합플랫폼(K-GeoP) 유지관리 및 운영지원",
+  "kind2": "재공고",
+  "joint": "공동이행",
+  "refNo": null,
+  "lic": "공공일감",
+  "att": [
+   "02.(제안요청서)  '27년 K-GeoP유지관리 및 운영지원 사업(조달청의견반영_261104).hwpx",
+   "(재공고서) 27년 국가공간정보통합플랫폼(K-GeoP) 유지관리 및 운영지원.pdf"
+  ]
+ },
+ "R26BK01889824": {
+  "estimated_price": "106064545",
+  "budget": "116671000",
+  "base_amount": null,
+  "lowest_bid_rate": "87.745",
+  "pre_spec_no": "R26BD00309044",
+  "region": "전남광주통합특별시 목포시,전남광주통합특별시 신안군,전남광주통합특별시 진도군,전남광주통합특별시 완도군,전남광주통합특별시 장성군,전남광주통합특별시 영광군,전남광주통합특별시 함평군,전남광주통합특별시 무안군,전남광주통합특별시 영암군,전남광주통합특별시 해남군,전남광주통합특별시 강진군,전남광주통합특별시 장흥군,전남광주통합특별시 화순군,전남광주통합특별시 보성군,전남광주통합특별시 고흥군,전남광주통합특별시 구례군,전남광주통합특별시 곡성군,전남광주통합특별시 담양군,전남광주통합특별시 광양시,전남광주통합특별시 나주시,전남광주통합특별시 순천시,전남광주통합특별시 여수시",
+  "region_limit": "전남광주통합특별시 목포시,전남광주통합특별시 신안군,전남광주통합특별시 진도군,전남광주통합특별시 완도군,전남광주통합특별시 장성군,전남광주통합특별시 영광군,전남광주통합특별시 함평군,전남광주통합특별시 무안군,전남광주통합특별시 영암군,전남광주통합특별시 해남군,전남광주통합특별시 강진군,전남광주통합특별시 장흥군,전남광주통합특별시 화순군,전남광주통합특별시 보성군,전남광주통합특별시 고흥군,전남광주통합특별시 구례군,전남광주통합특별시 곡성군,전남광주통합특별시 담양군,전남광주통합특별시 광양시,전남광주통합특별시 나주시,전남광주통합특별시 순천시,전남광주통합특별시 여수시",
+  "industry_limit": "정보통신공사업,소프트웨어사업자(컴퓨터관련서비스사업)",
+  "contract_method": "제한경쟁",
+  "bid_method": "적격심사제",
+  "deadline": "2026-12-16T12:00:00",
+  "attachments": [
+   {
+    "name": "공고문-2027년 공간정보시스템 통합 유지보수 용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889824&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "공고문-2027년 공간정보시스템 통합 유지보수 용역.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889824&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "(붙임) 과업지시서 (2027년 공간정보시스템 통합 유지보수 용역).hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889824&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   },
+   {
+    "name": "기술지원협약서(공간정보시스템).zip",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889824&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "2027년 공간정보시스템 통합 유지보수 용역",
+  "kind2": "등록공고",
+  "joint": "공동수급불허",
+  "refNo": "순천시재무관 공고 제2026-2258호",
+  "lic": "공공일감",
+  "att": [
+   "공고문-2027년 공간정보시스템 통합 유지보수 용역.hwpx",
+   "공고문-2027년 공간정보시스템 통합 유지보수 용역.pdf",
+   "(붙임) 과업지시서 (2027년 공간정보시스템 통합 유지보수 용역).hwpx",
+   "기술지원협약서(공간정보시스템).zip"
+  ]
+ },
+ "R26BK01889360": {
+  "estimated_price": "37272727",
+  "budget": "41000000",
+  "base_amount": null,
+  "lowest_bid_rate": "88",
+  "pre_spec_no": null,
+  "region": "경상남도",
+  "region_limit": "경상남도",
+  "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
+  "contract_method": "수의계약",
+  "bid_method": "소액수의견적",
+  "deadline": "2026-12-14T10:00:00",
+  "attachments": [
+   {
+    "name": "공고문(2027년 공간정보시스템 소프트웨어 유지보수 용역).hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889360&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "공고문(2027년 공간정보시스템 소프트웨어 유지보수 용역).pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889360&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "과업지시서(2027년 공간정보시스템 소프트웨어 유지보수 용역).hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889360&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   },
+   {
+    "name": "물품공급기술지원 협약서(2027년 공간정보시스템 소프트웨어 유지보수 용역).pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889360&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   },
+   {
+    "name": "공내역서(2027년 공간정보시스템 소프트웨어 유지보수 용역).xlsx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889360&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "2027년 공간정보시스템 소프트웨어 유지보수 용역",
+  "kind2": "등록공고",
+  "joint": "공동수급불허",
+  "refNo": "사천시 공고 제2026-559호",
+  "lic": "공공일감",
+  "att": [
+   "공고문(2027년 공간정보시스템 소프트웨어 유지보수 용역).hwpx",
+   "공고문(2027년 공간정보시스템 소프트웨어 유지보수 용역).pdf",
+   "과업지시서(2027년 공간정보시스템 소프트웨어 유지보수 용역).hwpx",
+   "물품공급기술지원 협약서(2027년 공간정보시스템 소프트웨어 유지보수 용역).pdf",
+   "공내역서(2027년 공간정보시스템 소프트웨어 유지보수 용역).xlsx"
+  ]
+ },
+ "R26BK01888463": {
+  "estimated_price": "519818182",
+  "budget": "571800000",
+  "base_amount": null,
+  "lowest_bid_rate": "85.495",
+  "pre_spec_no": "R26BD00308661",
+  "region": null,
+  "region_limit": null,
+  "industry_limit": null,
+  "contract_method": "일반경쟁",
+  "bid_method": "적격심사제",
+  "deadline": "2026-12-15T12:00:00",
+  "attachments": [
+   {
+    "name": "○공고문_거족안촌지구 하수관로 정비사업 GIS DB구축 용역(재공고).hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888463&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   },
+   {
+    "name": "○공고문_거족안촌지구 하수관로 정비사업 GIS DB구축 용역(재공고).pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888463&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+   },
+   {
+    "name": "○거족안촌지구 설계설명서(GIS-DB구축)(수정).hwp",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888463&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+   }
+  ],
+  "title": "거족안촌지구 하수관로 정비사업 GIS DB구축 용역 재공고(긴급)",
+  "kind2": "등록공고",
+  "joint": "공동이행",
+  "refNo": "밀양시 공고 제2026-2889호",
+  "lic": "공공일감",
+  "att": [
+   "○공고문_거족안촌지구 하수관로 정비사업 GIS DB구축 용역(재공고).hwpx",
+   "○공고문_거족안촌지구 하수관로 정비사업 GIS DB구축 용역(재공고).pdf",
+   "○거족안촌지구 설계설명서(GIS-DB구축)(수정).hwp"
+  ]
+ },
+ "R26BK01888372": {
+  "estimated_price": "182309091",
+  "budget": "200540000",
+  "base_amount": null,
+  "lowest_bid_rate": "87.745",
+  "pre_spec_no": "R26BD00312072",
+  "region": "경상남도",
+  "region_limit": "경상남도",
+  "industry_limit": null,
+  "contract_method": "제한경쟁",
+  "bid_method": "적격심사제",
+  "deadline": "2026-12-15T12:00:00",
+  "attachments": [
+   {
+    "name": "공고문_내금대흥 마을하수도 설치사업 GIS DB 구축 용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888372&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   },
+   {
+    "name": "공고문_내금대흥 마을하수도 설치사업 GIS DB 구축 용역.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888372&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+   },
+   {
+    "name": "○내금대흥 마을하수도 설치사업 GIS DB구축용역 설계예산서 (수정)-본공고.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888372&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+   }
+  ],
+  "title": "내금대흥 마을하수도 설치사업 GIS DB 구축 용역(긴급)",
+  "kind2": "등록공고",
+  "joint": "공동수급불허",
+  "refNo": "밀양시 공고 제2026-2855호",
+  "lic": "공공일감",
+  "att": [
+   "공고문_내금대흥 마을하수도 설치사업 GIS DB 구축 용역.hwpx",
+   "공고문_내금대흥 마을하수도 설치사업 GIS DB 구축 용역.pdf",
+   "○내금대흥 마을하수도 설치사업 GIS DB구축용역 설계예산서 (수정)-본공고.hwpx"
+  ]
+ },
+ "R26BK01887565": {
+  "estimated_price": "92267091",
+  "budget": "101493800",
+  "base_amount": null,
+  "lowest_bid_rate": "87.745",
+  "pre_spec_no": null,
+  "region": null,
+  "region_limit": null,
+  "industry_limit": "여객자동차운수사업(자동차대여사업)",
+  "contract_method": "제한경쟁",
+  "bid_method": "적격심사제",
+  "deadline": "2026-12-14T10:00:00",
+  "attachments": [
+   {
+    "name": "(과업지시서) 2027년 울산광역시 북구 공원녹지과 차량 임차 용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01887565&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   },
+   {
+    "name": "(산출내역서) 2027년 울산광역시 북구 공원녹지과 차량 임차 용역.xlsx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01887565&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   },
+   {
+    "name": "(공고문) 2027년 울산광역시 북구 공원녹지과 차량 임차 용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01887565&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+   },
+   {
+    "name": "(공고문) 2027년 울산광역시 북구 공원녹지과 차량 임차 용역.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01887565&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "2027년 울산광역시 북구 공원녹지과 차량 임차 용역",
+  "kind2": "등록공고",
+  "joint": "분담이행",
+  "refNo": "울산광역시 북구 공고 제2026-1733호",
+  "lic": "공공일감",
+  "att": [
+   "(과업지시서) 2027년 울산광역시 북구 공원녹지과 차량 임차 용역.hwpx",
+   "(산출내역서) 2027년 울산광역시 북구 공원녹지과 차량 임차 용역.xlsx",
+   "(공고문) 2027년 울산광역시 북구 공원녹지과 차량 임차 용역.hwpx",
+   "(공고문) 2027년 울산광역시 북구 공원녹지과 차량 임차 용역.pdf"
+  ]
+ },
+ "R26BK01888774": {
+  "estimated_price": "22290000",
+  "budget": "24519000",
+  "base_amount": null,
+  "lowest_bid_rate": "88",
+  "pre_spec_no": null,
+  "region": "충청남도 천안시",
+  "region_limit": "충청남도 천안시",
+  "industry_limit": "건설폐기물 중간처리업,건설폐기물 수집·운반업,건설폐기물 중간처리업",
+  "contract_method": "수의계약",
+  "bid_method": "소액수의견적",
+  "deadline": "2026-12-15T10:00:00",
+  "attachments": [
+   {
+    "name": "[공고문(원본)] 태학산 자연휴양림 확장사업(숲속의집) 건설폐기물 처리용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888774&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "[과업지시서] 태학산 자연휴양림 확장사업(숲속의집) 건설폐기물 처리용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888774&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "[공고문(변환본)] 태학산 자연휴양림 확장사업(숲속의집) 건설폐기물 처리용역.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888774&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "태학산 자연휴양림 확장사업(숲속의집) 건설폐기물 처리용역",
+  "kind2": "등록공고",
+  "joint": "공동수급불허",
+  "refNo": "천안시 공원녹지사업본부 공고 제2026-193호",
+  "lic": "공공일감",
+  "att": [
+   "[공고문(원본)] 태학산 자연휴양림 확장사업(숲속의집) 건설폐기물 처리용역.hwpx",
+   "[과업지시서] 태학산 자연휴양림 확장사업(숲속의집) 건설폐기물 처리용역.hwpx",
+   "[공고문(변환본)] 태학산 자연휴양림 확장사업(숲속의집) 건설폐기물 처리용역.pdf"
+  ]
+ },
+ "R26BK01888842": {
+  "estimated_price": "51810000",
+  "budget": "56991000",
+  "base_amount": null,
+  "lowest_bid_rate": "88",
+  "pre_spec_no": null,
+  "region": "충청남도 천안시",
+  "region_limit": "충청남도 천안시",
+  "industry_limit": "건설폐기물 중간처리업,건설폐기물 수집·운반업,건설폐기물 중간처리업",
+  "contract_method": "수의계약",
+  "bid_method": "소액수의견적",
+  "deadline": "2026-12-15T10:00:00",
+  "attachments": [
+   {
+    "name": "[공고문(원본)] 한들공원 리모델링사업 건설폐기물(폐토석)처리용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888842&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "[공내역서] 한들공원 리모델링사업 건설폐기물(폐토석)처리용역.xlsx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888842&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "[공고문(변환본)] 한들공원 리모델링사업 건설폐기물(폐토석)처리용역.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888842&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "한들공원 리모델링사업 건설폐기물(폐토석)처리용역",
+  "kind2": "등록공고",
+  "joint": "공동수급불허",
+  "refNo": "천안시 공원녹지사업본부 공고 제 2026-194호",
+  "lic": "공공일감",
+  "att": [
+   "[공고문(원본)] 한들공원 리모델링사업 건설폐기물(폐토석)처리용역.hwpx",
+   "[공내역서] 한들공원 리모델링사업 건설폐기물(폐토석)처리용역.xlsx",
+   "[공고문(변환본)] 한들공원 리모델링사업 건설폐기물(폐토석)처리용역.pdf"
+  ]
+ },
+ "R26BK01887325": {
+  "progress": "개찰완료",
+  "participants": 1.0,
+  "opened_at": "2026-12-08T16:00:00",
+  "winner_name": null,
+  "winner_amount": null,
+  "winner_rate": null,
+  "estimated_price": "186272727",
+  "budget": "204900000",
+  "base_amount": null,
+  "lowest_bid_rate": null,
+  "pre_spec_no": null,
+  "region": null,
+  "region_limit": null,
+  "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
+  "contract_method": "수의계약",
+  "bid_method": "수의시담",
+  "deadline": "2026-12-08T15:00:00",
+  "attachments": [],
+  "title": "2027년 토지적성평가 표준프로그램 운영 및 유지관리",
+  "kind2": "재공고",
+  "joint": "공동이행",
+  "refNo": "국토도시사업처-3774",
+  "lic": "공공일감",
+  "att": []
+ },
+ "R26BK01885676": {
+  "estimated_price": "145454545",
+  "budget": "161526000",
+  "base_amount": null,
+  "lowest_bid_rate": null,
+  "pre_spec_no": "R26BD00282235",
+  "region": null,
+  "region_limit": null,
+  "industry_limit": "학술.연구용역",
+  "contract_method": "수의계약",
+  "bid_method": "수의시담",
+  "deadline": "2026-12-09T11:00:00",
+  "attachments": [],
+  "title": "자율주행 자동차 상용화를 위한 보험체계 연구",
+  "kind2": "재공고",
+  "joint": "공동이행",
+  "refNo": null,
+  "lic": "공공일감",
+  "att": []
+ },
+ "R26BK01857601": {
+  "progress": "유찰",
+  "participants": 0.0,
+  "opened_at": "2026-12-08T17:00:00",
+  "winner_name": null,
+  "winner_amount": null,
+  "winner_rate": null,
+  "estimated_price": "1618181818",
+  "budget": "1780000000",
+  "base_amount": null,
+  "lowest_bid_rate": null,
+  "pre_spec_no": "R26BD00302321",
+  "region": null,
+  "region_limit": null,
+  "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
+  "contract_method": "제한경쟁",
+  "bid_method": "협상에의한계약",
+  "deadline": "2026-12-08T16:00:00",
+  "attachments": [
+   {
+    "name": "☆용역 입찰공고[제2026_3888호] 화성시 자율주행 시범서비스 구축 운영 용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857601&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "과업지시서(화성시 자율주행 시범서비스 구축 운영 용역).hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857601&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "제안요청서(화성시 자율주행 시범서비스 구축 운영 용역).hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857601&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   },
+   {
+    "name": "☆용역 입찰공고[제2026_3888호] 화성시 자율주행 시범서비스 구축 운영 용역.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857601&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "화성시 자율주행 시범서비스 구축·운영 용역",
+  "kind2": "등록공고",
+  "joint": "공동이행",
+  "refNo": "첨단산업과-10299",
+  "lic": "공공일감",
+  "att": [
+   "☆용역 입찰공고[제2026_3888호] 화성시 자율주행 시범서비스 구축 운영 용역.hwpx",
+   "과업지시서(화성시 자율주행 시범서비스 구축 운영 용역).hwpx",
+   "제안요청서(화성시 자율주행 시범서비스 구축 운영 용역).hwpx",
+   "☆용역 입찰공고[제2026_3888호] 화성시 자율주행 시범서비스 구축 운영 용역.pdf"
+  ]
+ },
+ "R26BK01856498": {
+  "progress": "유찰",
+  "participants": 0.0,
+  "opened_at": "2026-12-08T16:00:00",
+  "winner_name": null,
+  "winner_amount": null,
+  "winner_rate": null,
+  "estimated_price": "52200000",
+  "budget": "57420000",
+  "base_amount": null,
+  "lowest_bid_rate": null,
+  "pre_spec_no": "R26BD00296406",
+  "region": null,
+  "region_limit": null,
+  "industry_limit": "전기자동차충전사업",
+  "contract_method": "제한경쟁",
+  "bid_method": "협상에의한계약",
+  "deadline": "2026-12-07T16:00:00",
+  "attachments": [
+   {
+    "name": "0. 공고문(2026-43호)_261125_v1.hwp",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856498&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "붙임1. 충전시설 운엉사 선정 제안서_V6(최종) (1).hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856498&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "붙임2. 자율주행 전기차량 충전기 설치 도면 (2).zip",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856498&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   },
+   {
+    "name": "0. 공고문(2026-43호)_261125_v1.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856498&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "자율주행 전기차 충전기 전문위탁운영 및 유지관리 용역",
+  "kind2": "등록공고",
+  "joint": "공동이행",
+  "refNo": "혁신전략추진단-1828",
+  "lic": "공공일감",
+  "att": [
+   "0. 공고문(2026-43호)_261125_v1.hwp",
+   "붙임1. 충전시설 운엉사 선정 제안서_V6(최종) (1).hwpx",
+   "붙임2. 자율주행 전기차량 충전기 설치 도면 (2).zip",
+   "0. 공고문(2026-43호)_261125_v1.pdf"
+  ]
+ },
+ "R26BK01873492": {
+  "progress": "개찰완료",
+  "participants": 7.0,
+  "opened_at": "2026-12-08T13:00:00",
+  "winner_name": null,
+  "winner_amount": null,
+  "winner_rate": null,
+  "estimated_price": "40090909",
+  "budget": "44100000",
+  "base_amount": null,
+  "lowest_bid_rate": "88",
+  "pre_spec_no": null,
+  "region": "전북특별자치도 전주시",
+  "region_limit": "전북특별자치도 전주시",
+  "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
+  "contract_method": "수의계약",
+  "bid_method": "소액수의견적",
+  "deadline": "2026-12-08T12:00:00",
+  "attachments": [
+   {
+    "name": "공고문[2027년 전주시 공간정보시스템 유지관리 용역].hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01873492&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "공고문[2027년 전주시 공간정보시스템 유지관리 용역].pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01873492&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "과업지시서(2027년 전주시 공간정보시스템 유지관리).hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01873492&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   },
+   {
+    "name": "기술지원협약서(2027년 전주시 공간정보시스템 유지관리).pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01873492&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "2027년 전주시 공간정보시스템 유지관리 용역",
+  "kind2": "등록공고",
+  "joint": "공동수급불허",
+  "refNo": "전주시 공고 제2026-2577호",
+  "lic": "공공일감",
+  "att": [
+   "공고문[2027년 전주시 공간정보시스템 유지관리 용역].hwpx",
+   "공고문[2027년 전주시 공간정보시스템 유지관리 용역].pdf",
+   "과업지시서(2027년 전주시 공간정보시스템 유지관리).hwpx",
+   "기술지원협약서(2027년 전주시 공간정보시스템 유지관리).pdf"
+  ]
+ },
+ "R26BK01867080": {
+  "progress": "개찰완료",
+  "participants": 3.0,
+  "opened_at": "2026-12-08T11:00:00",
+  "winner_name": null,
+  "winner_amount": null,
+  "winner_rate": null,
+  "estimated_price": "38291818",
+  "budget": "42121000",
+  "base_amount": null,
+  "lowest_bid_rate": "87.745",
+  "pre_spec_no": null,
+  "region": null,
+  "region_limit": null,
+  "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
+  "contract_method": "일반경쟁",
+  "bid_method": "적격심사제",
+  "deadline": "2026-12-08T10:00:00",
+  "attachments": [
+   {
+    "name": "공고문.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867080&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "공고문.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867080&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "과업지시서.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867080&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   },
+   {
+    "name": "★계약이행 통합서약서(용역).hwp",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867080&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "2027년 공간정보시스템 및 생활지리정보시스템 클라우드 서비스 이용",
+  "kind2": "등록공고",
+  "joint": "공동이행",
+  "refNo": "광양시 공고 제2026-2560호",
+  "lic": "공공일감",
+  "att": [
+   "공고문.hwpx",
+   "공고문.pdf",
+   "과업지시서.hwpx",
+   "★계약이행 통합서약서(용역).hwp"
+  ]
+ },
+ "R26BK01861308": {
+  "estimated_price": "407363636",
+  "budget": "448100000",
+  "base_amount": null,
+  "lowest_bid_rate": null,
+  "pre_spec_no": "R26BD00303729",
+  "region": null,
+  "region_limit": null,
+  "industry_limit": null,
+  "contract_method": "일반경쟁",
+  "bid_method": "협상에의한계약",
+  "deadline": "2026-12-08T17:00:00",
+  "attachments": [
+   {
+    "name": "1. 공고문_여주시 하수관로 정비사업 GIS DB구축 용역(입찰대행).pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861308&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "2. 과업지시서_여주시 하수관로 정비사업 GIS DB구축 용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861308&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "3. 제안요청서_여주시 하수관로 정비사업 GIS DB구축 용역.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861308&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   },
+   {
+    "name": "4. 물량내역서_여주시 하수관로 정비사업 GIS DB구축 용역.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861308&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "여주시 하수관로 정비사업 GIS DB구축 용역[협상에 의한 계약](입찰대행)",
+  "kind2": "등록공고",
+  "joint": "공동이행",
+  "refNo": "여주시 공고 제2026-0646호",
+  "lic": "공공일감",
+  "att": [
+   "1. 공고문_여주시 하수관로 정비사업 GIS DB구축 용역(입찰대행).pdf",
+   "2. 과업지시서_여주시 하수관로 정비사업 GIS DB구축 용역.hwpx",
+   "3. 제안요청서_여주시 하수관로 정비사업 GIS DB구축 용역.hwpx",
+   "4. 물량내역서_여주시 하수관로 정비사업 GIS DB구축 용역.pdf"
+  ]
+ },
+ "R26BK01861841": {
+  "progress": "개찰완료",
+  "participants": 40.0,
+  "opened_at": "2026-12-08T11:00:00",
+  "winner_name": null,
+  "winner_amount": null,
+  "winner_rate": null,
+  "estimated_price": "118654545",
+  "budget": "130520000",
+  "base_amount": null,
+  "lowest_bid_rate": "87.745",
+  "pre_spec_no": "R26BD00305300",
+  "region": "경상북도",
+  "region_limit": "경상북도",
+  "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업),측량업(기타-지하시설물측량업),측량업(기타-지하시설물측량업),측량업(기타-수치지도제작업),측량업(기타-수치지도제작업),측량업(기타-공공측량업),측량업(측지측량업),소프트웨어사업자(컴퓨터관련서비스사업)",
+  "contract_method": "제한경쟁",
+  "bid_method": "적격심사제",
+  "deadline": "2026-12-08T10:00:00",
+  "attachments": [
+   {
+    "name": "칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역 전자입찰 공고문.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861841&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+   },
+   {
+    "name": "과업지시서[칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역].hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861841&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+   },
+   {
+    "name": "설계예산서[칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역].xlsx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861841&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+   },
+   {
+    "name": "칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역 전자입찰 공고문.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861841&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+   }
+  ],
+  "title": "칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역",
+  "kind2": "등록공고",
+  "joint": "공동수급불허",
+  "refNo": "칠곡군 수도사업소 공고 제2026-61호",
+  "lic": "공공일감",
+  "att": [
+   "칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역 전자입찰 공고문.hwpx",
+   "과업지시서[칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역].hwpx",
+   "설계예산서[칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역].xlsx",
+   "칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역 전자입찰 공고문.pdf"
+  ]
+ },
+ "R26BK01886786": {
+  "progress": "개찰완료",
+  "participants": 1.0,
+  "opened_at": "2026-12-08T12:00:00",
+  "winner_name": "나무ENC",
+  "winner_amount": 37210500.0,
+  "winner_rate": 91.836,
+  "estimated_price": "37586364",
+  "budget": "41345000",
+  "base_amount": null,
+  "lowest_bid_rate": null,
+  "pre_spec_no": null,
+  "region": null,
+  "region_limit": null,
+  "industry_limit": null,
+  "contract_method": "수의계약",
+  "bid_method": "수의시담",
+  "deadline": "2026-12-08T11:00:00",
+  "attachments": [],
+  "title": "백족문화공원 도시계획도로(중로3-71호선 외 1) 개설공사 GIS DB 구축 용역",
+  "kind2": "등록공고",
+  "joint": "공동수급불허",
+  "refNo": "공원녹지과",
+  "lic": "공공일감",
+  "att": []
+ },
+ "R26BK01857441": {
+  "progress": "유찰",
+  "participants": 0.0,
+  "opened_at": "2026-12-07T10:04:00",
+  "winner_name": null,
+  "winner_amount": null,
+  "winner_rate": null,
+  "estimated_price": "409090909",
+  "budget": "450000000",
+  "base_amount": null,
+  "lowest_bid_rate": null,
+  "pre_spec_no": "R26BD00282544",
+  "region": null,
+  "region_limit": null,
+  "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업),측량업(기타-수치지도제작업),측량업(기타-공간영상도화업)",
+  "contract_method": "제한경쟁",
+  "bid_method": "협상에의한계약",
+  "deadline": "2026-12-07T10:00:00",
+  "attachments": [
+   {
+    "name": "[제안요청서] 2027년 지도 인쇄·공급 및 공간정보 활용도움터 운영.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadRfpFile.do?rfpNo=R26DH00065755&rfpOrd=000&rfpUntyAtchFileNo=1"
+   },
+   {
+    "name": "[재공고] 2027년 지도인쇄·공급 및 공간정보 활용도움터 운영.pdf",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857441&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+   },
+   {
+    "name": "[제안요청서] 2027년 지도 인쇄·공급 및 공간정보 활용도움터 운영.hwpx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857441&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+   },
+   {
+    "name": "[예산설계서-공고용] 2027년 지도인쇄·공급 및 공간정보 활용도움터 운영.xlsx",
+    "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857441&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+   }
+  ],
+  "title": "2027년 지도 인쇄·공급 공간정보 활용도움터 운영",
+  "kind2": "재공고",
+  "joint": "혼합방식",
+  "refNo": "국토지리정보원 공고 제2026-320호",
+  "lic": "공공일감",
+  "att": [
+   "[제안요청서] 2027년 지도 인쇄·공급 및 공간정보 활용도움터 운영.hwpx",
+   "[재공고] 2027년 지도인쇄·공급 및 공간정보 활용도움터 운영.pdf",
+   "[제안요청서] 2027년 지도 인쇄·공급 및 공간정보 활용도움터 운영.hwpx",
+   "[예산설계서-공고용] 2027년 지도인쇄·공급 및 공간정보 활용도움터 운영.xlsx"
+  ]
+ }
+}
