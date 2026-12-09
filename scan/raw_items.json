@@ -255,9 +255,9 @@
   "budget_text": "1억 6,152만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.08",
-  "deadline_text": "D-DAY 12.09 11:00",
+  "deadline_text": "마감 12.09 11:00",
   "open_text": "12.09 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "국토교통부",
    "학술연구서비스"
@@ -825,6 +825,26 @@
  },
  {
   "kind": "prespec",
+  "no": "R26BD00313778",
+  "order": "000",
+  "title": "2027년 자율주행 관제시스템 유지관리 용역",
+  "org": "부산광역시",
+  "owner": "임명근",
+  "biz_type": "SM",
+  "budget_text": "3억 3,721만",
+  "posted": "26.12.09",
+  "deadline_text": "D-5",
+  "status": "사전규격",
+  "cats": [
+   "SM"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00313778",
+  "keywords": [
+   "자율주행"
+  ]
+ },
+ {
+  "kind": "prespec",
   "no": "R26BD00310683",
   "order": "000",
   "title": "2027년 화성시 자율주행 전기차 충전기 운영 및 유지관리 용역",
@@ -1136,9 +1156,9 @@
   "budget_text": "3,157만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.03",
-  "deadline_text": "D-DAY 12.09 10:00",
+  "deadline_text": "마감 12.09 10:00",
   "open_text": "12.09 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "폐기물 처리"
   ],
@@ -1158,9 +1178,9 @@
   "budget_text": "4,680만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.03",
-  "deadline_text": "D-DAY 12.09 10:00",
+  "deadline_text": "마감 12.09 10:00",
   "open_text": "12.09 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "폐기물 처리"
   ],
@@ -1180,9 +1200,9 @@
   "budget_text": "1억 6,079만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.01",
-  "deadline_text": "D-DAY 12.09 10:00",
+  "deadline_text": "마감 12.09 10:00",
   "open_text": "12.09 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "시설물관리, 청소 등"
   ],
@@ -1202,9 +1222,9 @@
   "budget_text": "3억 3,920만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.01",
-  "deadline_text": "D-DAY 12.09 10:00",
+  "deadline_text": "마감 12.09 10:00",
   "open_text": "12.09 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "시설물관리, 청소 등"
   ],
@@ -1678,9 +1698,9 @@
   "budget_text": "1억 7,873만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.01",
-  "deadline_text": "D-DAY 12.09 10:00",
+  "deadline_text": "마감 12.09 10:00",
   "open_text": "12.09 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "시설물관리, 청소 등"
   ],
@@ -1700,9 +1720,9 @@
   "budget_text": "2억 854만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.01",
-  "deadline_text": "D-DAY 12.09 10:00",
+  "deadline_text": "마감 12.09 10:00",
   "open_text": "12.09 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "시설물관리, 청소 등"
   ],
@@ -2664,9 +2684,9 @@
   "budget_text": "9,930만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.03",
-  "deadline_text": "D-DAY 12.09 10:00",
+  "deadline_text": "마감 12.09 10:00",
   "open_text": "12.09 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -2708,9 +2728,9 @@
   "budget_text": "2억 3,278만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.03",
-  "deadline_text": "D-DAY 12.09 12:00",
+  "deadline_text": "마감 12.09 12:00",
   "open_text": "12.09 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -2730,9 +2750,9 @@
   "budget_text": "1억 2,758만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.03",
-  "deadline_text": "D-DAY 12.09 11:00",
+  "deadline_text": "마감 12.09 11:00",
   "open_text": "12.09 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "DB구축 및 자료입력"
   ],
@@ -3723,6 +3743,26 @@
  },
  {
   "kind": "prespec",
+  "no": "R26BD00313851",
+  "order": "000",
+  "title": "진북2처리분구 일원 하수관로 정비공사 GIS DB구축용역",
+  "org": "경상남도 창원시 하수도사업소",
+  "owner": "김련주",
+  "biz_type": "SI",
+  "budget_text": "2억 5,570만",
+  "posted": "26.12.09",
+  "deadline_text": "D-5",
+  "status": "사전규격",
+  "cats": [
+   "SI"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00313851",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "prespec",
   "no": "R26BD00313320",
   "order": "000",
   "title": "SK하이닉스 추가공장 생활용수 공급사업 GIS DB구축 용역",
@@ -4280,6 +4320,30 @@
   "presignal": "https://presignal.co.kr/p/s/R26BD00297810",
   "keywords": [
    "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01890422",
+  "order": "000",
+  "title": "2027-2028년 환경공간정보시스템 통합유지관리사업",
+  "org": "재공고",
+  "phone": "042-724-7262",
+  "conditions": "공동수급 허용 · 재입찰 허용",
+  "budget_text": "13억 3,748만",
+  "contract": "수의계약 수의시담",
+  "posted": "26.12.09",
+  "deadline_text": "D-1 12.10 11:00",
+  "open_text": "12.10 12:00",
+  "status": "입찰중",
+  "cats": [
+   "기후에너지환경부",
+   "운영 및 유지관리",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01890422",
+  "keywords": [
+   "공간정보"
   ]
  },
  {
@@ -5731,6 +5795,26 @@
    "운영 및 유지관리"
   ],
   "presignal": "https://presignal.co.kr/p/R26BK01818949",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "prespec",
+  "no": "R26BD00313801",
+  "order": "000",
+  "title": "2027년 공간정보 오픈플랫폼 유지보수사업",
+  "org": "공간정보산업진흥원",
+  "owner": "박정웅",
+  "biz_type": "SM",
+  "budget_text": "23억 8,951만",
+  "posted": "26.12.09",
+  "deadline_text": "D-5",
+  "status": "사전규격",
+  "cats": [
+   "SM"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00313801",
   "keywords": [
    "공간정보"
   ]
