@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-09T16:00:00+09:00",
- "asof": "2026-12-09",
+ "built_at": "2026-12-10T09:00:00+09:00",
+ "asof": "2026-12-10",
  "count": 141,
  "companies": [
   {
@@ -5036,15 +5036,7 @@
    "win_amount_unknown": 0,
    "share_unknown_wins": 0,
    "fields": {
-    "3y": {
-     "UPIS·KLIP DB": {
-      "n": 1,
-      "amount": 41256000,
-      "max_single": 41256000,
-      "amount_unknown": 0,
-      "n_unknown": 0
-     }
-    },
+    "3y": {},
     "5y": {
      "UPIS·KLIP DB": {
       "n": 1,
