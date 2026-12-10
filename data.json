@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-10T16:00+09:00",
- "updated_label": "2026-12-10(목) 16:00 KST",
+ "updated_at": "2026-12-11T09:00+09:00",
+ "updated_label": "2026-12-11(금) 09:00 KST",
  "window": {
-  "from": "2026-11-10",
-  "to": "2026-12-10",
+  "from": "2026-11-11",
+  "to": "2026-12-11",
   "days": 30
  },
  "scan_basis": {
-  "latest_scan": "2026-12-10 16:00 KST (목요일 오후 스캔 — 신규·정정·취소 0건(12-10 게시 신규 없음, presignal 재수집 295건 09:00과 동일). 오늘·최근 개찰결과 확정 6건: 환경공간정보 01890422 1순위 이노지오텍 13억680만(99.902%)·양양군 01876954 1순위 지오큐브 4,985만(96.758%)·도봉 라이다 01873765 1순위 내가시스템 1억7,450만(87.897%)·두류공원 01874240 11개사 유찰·한전KDN 01874417 유찰·광양 GTMAP 01881667 재입찰. 남해군 01838165 낙찰 브이앤지 5,598만. 경산 사전규격 00312065 답변·본공고 변동 없음.)",
-  "round_note": "신규·변경 0건 — 12-10 게시 신규 없음(09:00 신규 8건 모두 12-09 게시분). 개찰결과만 갱신: ★환경공간정보 R26BK01890422 이노지오텍 1,306,800,000원(99.902%, 참가 1)·양양군 R26BK01876954 지오큐브 49,850,000원(96.758%)·도봉 라이다 R26BK01873765 내가시스템 174,500,000원(87.897%)·K-GeoP 운영위탁 R26BK01892330 D-1(12-11 10:00~11:00 전자시담, 참가자격등록 오늘 18:00 마감)·경산 토적 사전규격 의견 4건·답변 없음",
+  "latest_scan": "2026-12-11 09:00 KST (금요일 오전 스캔 — 신규 8건(입찰 7·사전규격 1, 모두 12-10 저녁 게시) · 정정·취소 0건 · 사전규격 의견 변동 1건(태백 00314746 신규 0건). 새 개찰결과 4건: 아산 01870501 1순위 대웅엔지니어링 1억3,954만(87.774%, 참가 32)·하동 01881633 1순위 테라엔지니어링 5,871만(88.001%, 참가 39)·용인 01880146 1순위 신일지리정보 1,968만(88.416%, 참가 7)·달성공원 01874163 참가 14 재입찰. 화성 자율주행 01889424 (긴급)재공고(12-22 16:00)·한전KDN 01895800 재공고(12-16 11:00)·보령 00310113 → 본공고 01896367 전환.)",
+  "round_note": "신규 8건 — 모두 12-10 저녁 게시분(12-10 16:00 스캔 이후): ★화성 자율주행 (긴급)재공고 R26BK01889424(1.78억·12-22 16:00)·한전KDN 재공고 R26BK01895800(6.98억·12-16 11:00)·★공간정보품질관리원-공간정보산업진흥원 기관통합 구축 R26BK01896358(3억·2027-01-20)·나주 공간정보 R26BK01894799(9,129만)·★보령 공간정보 R26BK01896367(5,703만, 사전규격 00310113 본공고 전환)·가평 공간정보 R26BK01893555(3,511만)·두류공원 재공고 R26BK01894188 / 사전규격 태백 R26BD00314746(6,171만·의견 12-13). 신규 개찰결과 4건 + K-GeoP 운영위탁 R26BK01892330 오늘 11:00 마감(지명 LX 단독, 참여 불가 확정)",
   "sources": "presignal.co.kr 14개 키워드 검색(입찰공고·사전규격) + work.00data.kr(공공일감) 상세(첨부·개찰결과) + 나라장터 개찰결과상세조회 직접 확인",
-  "note": "공고일 기준 최근 30일(2026-11-10~12-10). 12-10 16:00 스캔: 14개 키워드 신규·정정·취소 0건(최신 게시 12-09분까지, 12-10 게시 신규 없음). 【개찰결과】환경공간정보 01890422 실제개찰 12:50:14 참가 1 — 1순위 이노지오텍 1,306,800,000원(99.902%) / 양양군 01876954 참가 2 — 지오큐브 4,985만(96.758%)·에스비텍 5,030만(97.632%) / 도봉 라이다 01873765 참가 9 — 내가시스템 1억7,450만(87.897%), 웨이버스 4위 1억7,590만(88.602%) / 두류공원 01874240 참가 11 유찰 / 한전KDN 01874417 유찰 / 광양 01881667 재입찰 / 남해군 01838165 낙찰 브이앤지 5,598만(총 1억1,197만의 50% 지분). 【사전규격】경산 00312065 의견 4건·답변 미등록·본공고 미전환. 【추적 건】영월 01840743·동해 01842043·경남 3차원 01855103·제천 01869019·국토부 01862541 결과 미등록 / 강릉시 토적 미게시 39일째 / K-GeoP 운영위탁 01892330 내일 11:00 마감(참가자격등록 오늘 18:00)."
+  "note": "공고일 기준 최근 30일(2026-11-11~12-11). 12-11 09:00 스캔: 14개 키워드 신규 8건(입찰 7·사전규격 1, 모두 12-10 저녁 게시)·정정·취소 0건. 【신규】★화성 자율주행 (긴급)재공고 01889424(사업금액 17.8억/추정 16.18억·협상·12-22 16:00 마감·17:00 개찰·입찰서 12-11 10:00 개시·참가자격등록 12-21 18:00·SW 1468·전자공동이행) / ★공간정보품질관리원-공간정보산업진흥원 기관통합 및 통합운영체계 구축 01896358(3억·협상·2027-01-20) / 한전KDN [재공고] 송변전 운영·GIS DB 인력지원 01895800(6.98억·규격가격동시·12-16 11:00) / ★보령 공간정보 01896367(5,703만·충남·12-16 10:00, 사전규격 00310113 본공고) / 나주 공간정보 01894799(9,129만·전남광주·12-16 10:00) / 가평 공간정보 01893555(3,511만·지역제한 없음·12-16 14:00) / 두류공원 재공고 01894188(12-17 16:30) / 사전규격 태백 00314746(6,171만·의견 12-13 23:59·SW 비대상). 【개찰결과】아산 01870501 참가 32 1순위 대웅엔지니어링 1억3,954만(87.774%) / 하동 01881633 참가 39 1순위 테라엔지니어링 5,871만(88.001%) / 용인 01880146 참가 7 1순위 신일지리정보 1,968만(88.416%) / 달성공원 01874163 참가 14 재입찰. 【추적 건】경산 사전규격 00312065 의견 4건·답변 미등록·본공고 미전환 / 영월 01840743·동해 01842043·경남 3차원 01855103·제천 01869019·국토부 01862541 결과 미등록 / 국토지리정보원 01857441·광주 EV 01856498 재공고 미게시 / 보령 00310113은 본공고 전환 / 강릉시 토적 미게시 40일째 / K-GeoP 운영위탁 01892330 오늘 11:00 마감(지명 LX 단독). 이전 12-10 16:00 스캔: 14개 키워드 신규·정정·취소 0건(최신 게시 12-09분까지, 12-10 게시 신규 없음). 【개찰결과】환경공간정보 01890422 실제개찰 12:50:14 참가 1 — 1순위 이노지오텍 1,306,800,000원(99.902%) / 양양군 01876954 참가 2 — 지오큐브 4,985만(96.758%)·에스비텍 5,030만(97.632%) / 도봉 라이다 01873765 참가 9 — 내가시스템 1억7,450만(87.897%), 웨이버스 4위 1억7,590만(88.602%) / 두류공원 01874240 참가 11 유찰 / 한전KDN 01874417 유찰 / 광양 01881667 재입찰 / 남해군 01838165 낙찰 브이앤지 5,598만(총 1억1,197만의 50% 지분). 【사전규격】경산 00312065 의견 4건·답변 미등록·본공고 미전환. 【추적 건】영월 01840743·동해 01842043·경남 3차원 01855103·제천 01869019·국토부 01862541 결과 미등록 / 강릉시 토적 미게시 39일째 / K-GeoP 운영위탁 01892330 내일 11:00 마감(참가자격등록 오늘 18:00)."
  },
  "watchlist": [
   {
@@ -199,8 +199,8 @@
    "code": "전국",
    "name": "전국·중앙부처",
    "count": 39,
-   "bids": 27,
-   "prespec": 12,
+   "bids": 28,
+   "prespec": 11,
    "urgent": 1
   },
   {
@@ -222,8 +222,8 @@
   {
    "code": "대구",
    "name": "대구",
-   "count": 2,
-   "bids": 2,
+   "count": 3,
+   "bids": 3,
    "prespec": 0,
    "urgent": 0
   },
@@ -270,18 +270,18 @@
   {
    "code": "경기",
    "name": "경기",
-   "count": 30,
-   "bids": 20,
+   "count": 31,
+   "bids": 21,
    "prespec": 10,
-   "urgent": 0
+   "urgent": 2
   },
   {
    "code": "강원",
    "name": "강원",
-   "count": 8,
+   "count": 9,
    "bids": 5,
-   "prespec": 3,
-   "urgent": 0
+   "prespec": 4,
+   "urgent": 2
   },
   {
    "code": "충북",
@@ -294,8 +294,8 @@
   {
    "code": "충남",
    "name": "충남",
-   "count": 9,
-   "bids": 5,
+   "count": 10,
+   "bids": 6,
    "prespec": 4,
    "urgent": 1
   },
@@ -310,32 +310,32 @@
   {
    "code": "전남",
    "name": "전남",
-   "count": 9,
-   "bids": 7,
+   "count": 10,
+   "bids": 8,
    "prespec": 2,
    "urgent": 1
   },
   {
    "code": "경북",
    "name": "경북",
-   "count": 9,
-   "bids": 7,
+   "count": 8,
+   "bids": 6,
    "prespec": 2,
    "urgent": 0
   },
   {
    "code": "경남",
    "name": "경남",
-   "count": 15,
+   "count": 13,
    "bids": 12,
-   "prespec": 3,
+   "prespec": 1,
    "urgent": 1
   },
   {
    "code": "제주",
    "name": "제주",
-   "count": 3,
-   "bids": 3,
+   "count": 2,
+   "bids": 2,
    "prespec": 0,
    "urgent": 0
   }
@@ -348,7 +348,7 @@
   },
   {
    "keyword": "재해취약성",
-   "bids": 6,
+   "bids": 5,
    "prespec": 1
   },
   {
@@ -363,8 +363,8 @@
   },
   {
    "keyword": "자율주행",
-   "bids": 23,
-   "prespec": 14
+   "bids": 24,
+   "prespec": 13
   },
   {
    "keyword": "정밀지도",
@@ -373,7 +373,7 @@
   },
   {
    "keyword": "공원관리",
-   "bids": 7,
+   "bids": 8,
    "prespec": 4
   },
   {
@@ -388,8 +388,8 @@
   },
   {
    "keyword": "공간정보",
-   "bids": 70,
-   "prespec": 22
+   "bids": 72,
+   "prespec": 21
   }
  ],
  "items": [
@@ -3019,48 +3019,52 @@
    }
   },
   {
-   "id": "b-R26BK01822074",
+   "id": "b-R26BK01889424",
    "kind": "bid",
-   "title": "구미 도시 기후변화 재해취약성분석 용역",
-   "no": "R26BK01822074",
+   "title": "화성시 자율주행 시범서비스 구축·운영 용역",
+   "no": "R26BK01889424",
    "order": "000",
-   "org": "경상북도 구미시",
-   "region": "경북",
-   "sido": "경북",
-   "region_detail": "경상북도 구미시",
-   "posted": "2026-11-10T00:00+09:00",
-   "posted_label": "11-10",
-   "deadline": "2026-11-17T10:00+09:00",
-   "deadline_label": "2026-11-17(화) 10:00",
-   "deadline_short": "11.17(화) 10:00",
+   "org": "경기도 화성시",
+   "region": "경기",
+   "sido": "경기",
+   "region_detail": "경기도 화성시",
+   "posted": "2026-12-10T00:00+09:00",
+   "posted_label": "12-10",
+   "deadline": "2026-12-22T16:00+09:00",
+   "deadline_label": "2026-12-22(화) 16:00",
+   "deadline_short": "12.22(화) 16:00",
    "deadline_kind": "입찰 마감",
    "deadline_note": null,
-   "open_at": "2026-11-17T11:00+09:00",
-   "open_label": "11.17 11:00",
-   "status": "개찰완료",
-   "progress": "개찰완료",
-   "budget": 50000000,
-   "budget_text": "5,000만",
-   "price_est": "45454545",
+   "open_at": "2026-12-22T17:00+09:00",
+   "open_label": "12.22 17:00",
+   "status": "입찰중",
+   "progress": null,
+   "budget": 1780000000,
+   "budget_text": "17억 8,000만",
+   "price_est": "1618181818",
    "base_amount": null,
-   "lowest_rate": "88",
-   "contract": "수의계약 소액수의견적",
+   "lowest_rate": null,
+   "contract": "제한경쟁 협상에의한계약",
    "biz": "용역",
-   "conditions": "재입찰 허용",
+   "conditions": "공동수급 허용",
    "region_limit": null,
-   "industry_limit": "기술사사무소(도시계획),엔지니어링사업(도시계획),소프트웨어사업자(컴퓨터관련서비스사업),소프트웨어사업자(컴퓨터관련서비스사업)",
+   "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
    "attachments": [
     {
-     "name": "★공고문_구미 도시 기후변화 재해취약성분석 용역.hwpx",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01822074&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+     "name": "☆용역 입찰 재공고[제2026_4104호] 화성시 자율주행 시범서비스 구축 운영 용역.hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889424&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
     },
     {
-     "name": "★공고문_구미 도시 기후변화 재해취약성분석 용역.pdf",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01822074&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+     "name": "과업지시서(화성시 자율주행 시범서비스 구축 운영 용역).hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889424&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
     },
     {
-     "name": "★과업지시서_구미 도시 기후변화 재해취약성분석 용역.hwpx",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01822074&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+     "name": "제안요청서(화성시 자율주행 시범서비스 구축 운영 용역).hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889424&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+    },
+    {
+     "name": "☆용역 입찰 재공고[제2026_4104호] 화성시 자율주행 시범서비스 구축 운영 용역.pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889424&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
     }
    ],
    "qna": {
@@ -3069,24 +3073,19 @@
     "items": []
    },
    "result": {
-    "state": "opened",
-    "participants": 14,
-    "winner": "성원기술개발 주식회사",
-    "amount": 48400000.0,
-    "rate": 96.129,
-    "opened_at": "2026-11-17T11:00+09:00",
-    "note": null
+    "state": "before",
+    "note": "마감 전"
    },
    "links": {
-    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01822074&bidPbancOrd=000",
+    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01889424&bidPbancOrd=000",
     "g2b_kind": "입찰공고 상세",
-    "presignal": "https://presignal.co.kr/p/R26BK01822074",
-    "data00": "https://work.00data.kr/projects/R26BK01822074"
+    "presignal": "https://presignal.co.kr/p/R26BK01889424",
+    "data00": "https://work.00data.kr/projects/R26BK01889424"
    },
    "keywords": [
-    "재해취약성"
+    "자율주행"
    ],
-   "note": "공고일 기준 최근 30일 — 2026-11-08~12-08 스캔 결과(신규·개찰결과·첨부·참가자격 반영).",
+   "note": "★화성시 자율주행 시범서비스 구축·운영 용역 **(긴급)재공고**(경기도 화성시 첨단산업과·공고 제2026-4104호) — 12-10 18:18 게시. 원공고 R26BK01857601은 12-08 16:00 참가 0 유찰. 사업금액·배정 1,780,000,000/추정 1,618,181,818(변동 없음). 협상에의한계약(SW사업)·제한경쟁·전자공동이행·기술 90:가격 10. **입찰서 12-11 10:00~12-22 16:00, 개찰 12-22 17:00, 참가자격등록·공동수급협정 12-21 18:00**. 제안서는 수기 제출(평가일시 발주기관 문의). 업종 SW 1468, 지역제한 '공고서참조'. 사전규격 R26BD00302321·발주계획 R26DD20934901.",
    "owner": "",
    "elig": {
     "verdict": "가능",
@@ -3095,18 +3094,18 @@
     ],
     "req": {
      "industries": [
-      "엔지니어링·도시계획 또는 SW사업자 신고"
+      "SW사업자 신고"
      ],
      "region": [],
-     "consortium": "미확인",
+     "consortium": "허용",
      "extras": [],
      "sources": [
       "field"
      ],
      "parsed": true
     },
-    "eligibility_count": 125,
-    "eligible_count": 125,
+    "eligibility_count": 121,
+    "eligible_count": 121,
     "complement_count": 0,
     "eligible": [
      {
@@ -3114,7 +3113,6 @@
       "name": "주식회사 우대칼스",
       "area": "경기도 성남",
       "inds": [
-       "엔지니어링:도시계획",
        "SW사업자"
       ],
       "wins": 14,
@@ -3126,7 +3124,6 @@
       "name": "(주)정도유아이티",
       "area": "서울특별시 강남구",
       "inds": [
-       "엔지니어링:도시계획",
        "SW사업자"
       ],
       "wins": 10,
@@ -3138,7 +3135,6 @@
       "name": "주식회사 일신이앤씨",
       "area": "강원특별자치도 원주",
       "inds": [
-       "엔지니어링:도시계획",
        "SW사업자"
       ],
       "wins": 10,
@@ -3172,7 +3168,6 @@
       "name": "주식회사 신영이에스디",
       "area": "강원특별자치도 춘천",
       "inds": [
-       "엔지니어링:도시계획",
        "SW사업자"
       ],
       "wins": 7,
@@ -3195,7 +3190,6 @@
       "name": "웨이즈원 주식회사",
       "area": "경기도 의왕",
       "inds": [
-       "엔지니어링:도시계획",
        "SW사업자"
       ],
       "wins": 6,
@@ -3211,7 +3205,7 @@
     "quant": {
      "state": "unparsed",
      "status": "no_attachment",
-     "kind": "소액수의",
+     "kind": "협상",
      "total": null,
      "items": [],
      "perf": null,
@@ -8655,68 +8649,84 @@
    }
   },
   {
-   "id": "ps-R26BD00297485",
-   "kind": "prespec",
-   "title": "자율주행자동차 시범운행지구 자율주행 물류 서비스 통합 관제용 플랫폼 업데이트 및 차량 시스템 운영 용역",
-   "no": "R26BD00297485",
+   "id": "b-R26BK01894188",
+   "kind": "bid",
+   "title": "2027년 두류공원 사업장생활계폐기물 처리용역",
+   "no": "R26BK01894188",
    "order": "000",
-   "org": "(재)지능형자동차부품진흥원",
-   "region": "전국",
-   "sido": "전국·중앙부처",
-   "region_detail": "(재)지능형자동차부품진흥원",
-   "posted": "2026-11-10T00:00+09:00",
-   "posted_label": "11-10",
-   "deadline": "2026-11-15T23:59+09:00",
-   "deadline_label": "2026-11-15(일) 23:59",
-   "deadline_short": "11.15(일) 23:59",
-   "deadline_kind": "의견등록 마감",
+   "org": "대구광역시 도시공원관리사무소",
+   "region": "대구",
+   "sido": "대구",
+   "region_detail": "대구광역시 도시공원관리사무소",
+   "posted": "2026-12-10T00:00+09:00",
+   "posted_label": "12-10",
+   "deadline": "2026-12-17T16:30+09:00",
+   "deadline_label": "2026-12-17(목) 16:30",
+   "deadline_short": "12.17(목) 16:30",
+   "deadline_kind": "입찰 마감",
    "deadline_note": null,
-   "open_at": null,
-   "open_label": "",
-   "status": "의견마감",
+   "open_at": "2026-12-17T17:30+09:00",
+   "open_label": "12.17 17:30",
+   "status": "입찰중",
    "progress": null,
-   "budget": 95000000,
-   "budget_text": "9,500만",
-   "price_est": null,
+   "budget": 270000,
+   "budget_text": "27만",
+   "price_est": "250000",
    "base_amount": null,
-   "lowest_rate": null,
-   "contract": "",
+   "lowest_rate": "88",
+   "contract": "수의계약 소액수의견적",
    "biz": "용역",
-   "conditions": "",
-   "region_limit": null,
-   "industry_limit": null,
-   "attachments": [],
+   "conditions": "재입찰 허용",
+   "region_limit": "대구광역시",
+   "industry_limit": "폐기물종합처분업,폐기물종합재활용업(지정폐기물외 폐기물),폐기물중간재활용업(지정폐기물외 폐기물),폐기물중간처분업(지정폐기물외 폐기물-소각전문),폐기물중간처분업(지정폐기물외 폐기물-기계적처리전문)",
+   "attachments": [
+    {
+     "name": "2027년 두류공원 사업장생활폐기물 처리 과업지시서.pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01894188&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+    },
+    {
+     "name": "소액수의 견적제출 안내 재공고(안)(제2026-23호).pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01894188&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+    }
+   ],
    "qna": {
     "state": "unknown",
-    "summary": "의견등록이 마감된 사전규격입니다. 등록된 질의·답변 요약은 나라장터 사전규격 상세(로그인)에서 확인해야 하며, 공개 수집원에는 없습니다.",
+    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
     "items": []
    },
    "result": {
-    "state": "none"
+    "state": "before",
+    "note": "마감 전"
    },
    "links": {
-    "g2b": "https://www.g2b.go.kr/link/PRVA004_02/?bfSpecRegNo=R26BD00297485",
-    "g2b_kind": "나라장터 사전규격 상세",
-    "presignal": "https://presignal.co.kr/p/s/R26BD00297485",
-    "data00": ""
+    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01894188&bidPbancOrd=000",
+    "g2b_kind": "입찰공고 상세",
+    "presignal": "https://presignal.co.kr/p/R26BK01894188",
+    "data00": "https://work.00data.kr/projects/R26BK01894188"
    },
    "keywords": [
-    "자율주행"
+    "공원관리"
    ],
-   "note": "공고일 기준 최근 30일 — 2026-11-08~12-08 스캔 결과(신규·개찰결과·첨부·참가자격 반영).",
-   "owner": "김세희",
+   "note": "2027년 두류공원 사업장생활계폐기물 처리용역 **재공고**(대구광역시 도시공원관리사무소·제2026-23호) — 12-10 게시, 배정 275,000/추정 250,000, 소액수의견적(하한 88%), **12-17 16:30 마감·17:30 개찰**, 지역제한 대구광역시, 폐기물처리업. 원공고 R26BK01874240은 12-09 참가 11개사 유찰.",
+   "owner": "",
    "elig": {
-    "verdict": "요건미확인",
+    "verdict": "불가",
     "reasons": [
-     "공고문·메타에서 입찰참가자격 업종을 확인하지 못함"
+     "지역제한(대구광역시) — 당사 소재지 미해당 (공동수급 여부 미확인)"
     ],
     "req": {
-     "industries": [],
-     "region": [],
+     "industries": [
+      "업종요건 아님(사업 유형)"
+     ],
+     "region": [
+      "대구광역시"
+     ],
      "consortium": "미확인",
      "extras": [],
-     "sources": [],
-     "parsed": false
+     "sources": [
+      "field"
+     ],
+     "parsed": true
     },
     "eligibility_count": 0,
     "eligible_count": 0,
@@ -8727,7 +8737,26 @@
     "qual_only_count": 0,
     "qual_only": [],
     "quant_unknown_count": 0,
-    "quant": null
+    "quant": {
+     "state": "unparsed",
+     "status": "no_attachment",
+     "kind": "소액수의",
+     "total": null,
+     "items": [],
+     "perf": null,
+     "people": null,
+     "region": null,
+     "credit": null,
+     "sources": [],
+     "region_local": null,
+     "counts": {
+      "fit": 0,
+      "near": 0,
+      "low": 0,
+      "unknown": 141,
+      "cap": 0
+     }
+    }
    }
   },
   {
@@ -8868,8 +8897,8 @@
    "deadline_note": null,
    "open_at": "2026-12-09T11:00+09:00",
    "open_label": "12.09 11:00",
-   "status": "개찰대기",
-   "progress": null,
+   "status": "유찰",
+   "progress": "재입찰",
    "budget": 31570000,
    "budget_text": "3,157만",
    "price_est": "28700000",
@@ -8896,9 +8925,9 @@
     "items": []
    },
    "result": {
-    "state": "pending",
-    "participants": null,
-    "note": "마감 후 개찰결과 미등록"
+    "state": "failed",
+    "participants": 14,
+    "note": "재입찰 — 12-09 11:00 개찰, **참가 14개사**(공공일감 개찰결과). 유효 견적 부족으로 재입찰 처리(하한 88%·지역제한 대구광역시·경상북도, 폐기물 운반·처리업)"
    },
    "links": {
     "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874163&bidPbancOrd=000",
@@ -11405,6 +11434,664 @@
    }
   },
   {
+   "id": "b-R26BK01894799",
+   "kind": "bid",
+   "title": "2027년 나주시 공간정보시스템(HW포함) 유지보수 용역",
+   "no": "R26BK01894799",
+   "order": "000",
+   "org": "전남광주통합특별시 나주시",
+   "region": "전남",
+   "sido": "전남",
+   "region_detail": "전남광주통합특별시 나주시",
+   "posted": "2026-12-10T00:00+09:00",
+   "posted_label": "12-10",
+   "deadline": "2026-12-16T10:00+09:00",
+   "deadline_label": "2026-12-16(수) 10:00",
+   "deadline_short": "12.16(수) 10:00",
+   "deadline_kind": "입찰 마감",
+   "deadline_note": null,
+   "open_at": "2026-12-16T11:00+09:00",
+   "open_label": "12.16 11:00",
+   "status": "입찰중",
+   "progress": null,
+   "budget": 91290000,
+   "budget_text": "9,129만",
+   "price_est": "82990909",
+   "base_amount": null,
+   "lowest_rate": "88",
+   "contract": "수의계약 소액수의견적",
+   "biz": "용역",
+   "conditions": "재입찰 허용",
+   "region_limit": "전남광주통합특별시 나주시",
+   "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
+   "attachments": [
+    {
+     "name": "공고문(2027년도 나주시 공간정보시스템 유지보수 용역).hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01894799&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+    },
+    {
+     "name": "공고문(2027년도 나주시 공간정보시스템 유지보수 용역).pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01894799&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+    },
+    {
+     "name": "과업지시서(2027년도 나주시 공간정보시스템 유지보수 용역).hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01894799&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+    },
+    {
+     "name": "기술지원협약서(2027년 나주시 공간정보시스템 유지보수 용역).pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01894799&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+    },
+    {
+     "name": "산출내역서(2027년 나주시 공간정보시스템 유지보수 용역).xlsx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01894799&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+    }
+   ],
+   "qna": {
+    "state": "unknown",
+    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
+    "items": []
+   },
+   "result": {
+    "state": "before",
+    "note": "마감 전"
+   },
+   "links": {
+    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01894799&bidPbancOrd=000",
+    "g2b_kind": "입찰공고 상세",
+    "presignal": "https://presignal.co.kr/p/R26BK01894799",
+    "data00": "https://work.00data.kr/projects/R26BK01894799"
+   },
+   "keywords": [
+    "공간정보"
+   ],
+   "note": "2027년 나주시 공간정보시스템(HW포함) 유지보수 용역(전남광주통합특별시 나주시) — 12-10 게시, 배정 91,290,000/추정 82,990,909, 소액수의견적(하한 88%), **12-16 10:00 마감·11:00 개찰**, 지역제한 전남광주통합특별시 나주시, SW 1468. 첨부 5종(공고문·과업지시서·기술지원협약서·산출내역서).",
+   "owner": "",
+   "elig": {
+    "verdict": "불가",
+    "reasons": [
+     "지역제한(전남광주통합특별시 나주시) — 당사 소재지 미해당 (공동수급 여부 미확인)"
+    ],
+    "req": {
+     "industries": [
+      "SW사업자 신고"
+     ],
+     "region": [
+      "전남광주통합특별시 나주시"
+     ],
+     "consortium": "미확인",
+     "extras": [],
+     "sources": [
+      "field"
+     ],
+     "parsed": true
+    },
+    "eligibility_count": 0,
+    "eligible_count": 0,
+    "complement_count": 0,
+    "eligible": [],
+    "near_count": 0,
+    "near": [],
+    "qual_only_count": 0,
+    "qual_only": [],
+    "quant_unknown_count": 0,
+    "quant": {
+     "state": "unparsed",
+     "status": "no_attachment",
+     "kind": "소액수의",
+     "total": null,
+     "items": [],
+     "perf": null,
+     "people": null,
+     "region": null,
+     "credit": null,
+     "sources": [],
+     "region_local": null,
+     "counts": {
+      "fit": 0,
+      "near": 0,
+      "low": 0,
+      "unknown": 141,
+      "cap": 0
+     }
+    }
+   }
+  },
+  {
+   "id": "b-R26BK01896367",
+   "kind": "bid",
+   "title": "2027년 보령시 공간정보시스템 통합 유지관리 용역",
+   "no": "R26BK01896367",
+   "order": "000",
+   "org": "충청남도 보령시",
+   "region": "충남",
+   "sido": "충남",
+   "region_detail": "충청남도 보령시",
+   "posted": "2026-12-10T00:00+09:00",
+   "posted_label": "12-10",
+   "deadline": "2026-12-16T10:00+09:00",
+   "deadline_label": "2026-12-16(수) 10:00",
+   "deadline_short": "12.16(수) 10:00",
+   "deadline_kind": "입찰 마감",
+   "deadline_note": null,
+   "open_at": "2026-12-16T11:00+09:00",
+   "open_label": "12.16 11:00",
+   "status": "입찰중",
+   "progress": null,
+   "budget": 57030000,
+   "budget_text": "5,703만",
+   "price_est": "51847272",
+   "base_amount": null,
+   "lowest_rate": "88",
+   "contract": "수의계약 소액수의견적",
+   "biz": "용역",
+   "conditions": "재입찰 허용",
+   "region_limit": "충청남도",
+   "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
+   "attachments": [
+    {
+     "name": "(공고문)2027년 보령시 공간정보시스템 통합 유지관리 용역.hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896367&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+    },
+    {
+     "name": "(공고문)2027년 보령시 공간정보시스템 통합 유지관리 용역.pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896367&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+    },
+    {
+     "name": "과업지시서(2027년 보령시 공간정보시스템 통합 유지관리 용역).hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896367&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+    },
+    {
+     "name": "(공)산출내역서(2027년 보령시 공간정보시스템 통합 유지관리 용역).xlsx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896367&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+    },
+    {
+     "name": "물품공급, 기술지원 협약서(2027년 공간정보시스템 유지관리 용역).pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896367&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+    }
+   ],
+   "qna": {
+    "state": "unknown",
+    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
+    "items": []
+   },
+   "result": {
+    "state": "before",
+    "note": "마감 전"
+   },
+   "links": {
+    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896367&bidPbancOrd=000",
+    "g2b_kind": "입찰공고 상세",
+    "presignal": "https://presignal.co.kr/p/R26BK01896367",
+    "data00": "https://work.00data.kr/projects/R26BK01896367"
+   },
+   "keywords": [
+    "공간정보"
+   ],
+   "note": "★2027년 보령시 공간정보시스템 통합 유지관리 용역(충청남도 보령시) — 12-10 게시, 배정 57,032,000/추정 51,847,272, 소액수의견적(하한 88%), **12-16 10:00 마감·11:00 개찰**, 지역제한 충청남도, SW 1468. **사전규격 R26BD00310113(11-25 공개·의견 12-08 마감)의 본공고 전환** — 그동안 '미전환' 추적 건.",
+   "owner": "",
+   "elig": {
+    "verdict": "불가",
+    "reasons": [
+     "지역제한(충청남도) — 당사 소재지 미해당 (공동수급 여부 미확인)"
+    ],
+    "req": {
+     "industries": [
+      "SW사업자 신고"
+     ],
+     "region": [
+      "충청남도"
+     ],
+     "consortium": "미확인",
+     "extras": [],
+     "sources": [
+      "field"
+     ],
+     "parsed": true
+    },
+    "eligibility_count": 9,
+    "eligible_count": 9,
+    "complement_count": 0,
+    "eligible": [
+     {
+      "key": "랜드정보기술",
+      "name": "주식회사 랜드정보기술",
+      "area": "충청남도 아산",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 4,
+      "field": "UPIS·KLIP DB",
+      "last": "2026-02-23"
+     },
+     {
+      "key": "태영정보시스템",
+      "name": "(주)태영정보시스템",
+      "area": "충청남도 서산",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 3,
+      "field": "도로대장",
+      "last": "2025-06-04"
+     },
+     {
+      "key": "디엔아이시스템",
+      "name": "주식회사 디엔아이시스템",
+      "area": "충청남도 천안",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 3,
+      "field": "UPIS·KLIP DB",
+      "last": "2026-05-29"
+     },
+     {
+      "key": "디엘아이티",
+      "name": "주식회사 디엘아이티",
+      "area": "충청남도 보령",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 1,
+      "field": "도로대장",
+      "last": "2024-03-12"
+     },
+     {
+      "key": "예스공간정보",
+      "name": "주식회사 예스공간정보",
+      "area": "충청남도 아산",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 1,
+      "field": "도로대장",
+      "last": "2026-10-13"
+     },
+     {
+      "key": "우리강산시스템",
+      "name": "주식회사 우리강산시스템",
+      "area": "충청남도 홍성",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 1,
+      "field": "도로대장",
+      "last": "2026-07-27"
+     },
+     {
+      "key": "위로",
+      "name": "주식회사 위로",
+      "area": "충청남도 홍성",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 1,
+      "field": "토적·재취",
+      "last": "2026-02-04"
+     },
+     {
+      "key": "정안",
+      "name": "주식회사 정안",
+      "area": "충청남도 논산",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 1,
+      "field": "도로대장",
+      "last": "2026-05-07"
+     }
+    ],
+    "near_count": 0,
+    "near": [],
+    "qual_only_count": 0,
+    "qual_only": [],
+    "quant_unknown_count": 0,
+    "quant": {
+     "state": "unparsed",
+     "status": "no_attachment",
+     "kind": "소액수의",
+     "total": null,
+     "items": [],
+     "perf": null,
+     "people": null,
+     "region": null,
+     "credit": null,
+     "sources": [],
+     "region_local": null,
+     "counts": {
+      "fit": 0,
+      "near": 0,
+      "low": 0,
+      "unknown": 141,
+      "cap": 0
+     }
+    }
+   }
+  },
+  {
+   "id": "b-R26BK01896358",
+   "kind": "bid",
+   "title": "공간정보품질관리원-공간정보산업진흥원기관통합 및 통합운영체계 구축 용역",
+   "no": "R26BK01896358",
+   "order": "000",
+   "org": "(재)공간정보품질관리원",
+   "region": "전국",
+   "sido": "전국·중앙부처",
+   "region_detail": "(재)공간정보품질관리원",
+   "posted": "2026-12-10T00:00+09:00",
+   "posted_label": "12-10",
+   "deadline": "2027-01-20T14:00+09:00",
+   "deadline_label": "2027-01-20(수) 14:00",
+   "deadline_short": "01.20(수) 14:00",
+   "deadline_kind": "입찰 마감",
+   "deadline_note": null,
+   "open_at": "2027-01-20T15:00+09:00",
+   "open_label": "01.20 15:00",
+   "status": "입찰중",
+   "progress": null,
+   "budget": 300000000,
+   "budget_text": "3억",
+   "price_est": "272727273",
+   "base_amount": null,
+   "lowest_rate": null,
+   "contract": "일반경쟁 협상에의한계약",
+   "biz": "용역",
+   "conditions": "공동수급 허용",
+   "region_limit": null,
+   "industry_limit": "학술.연구용역",
+   "attachments": [
+    {
+     "name": "1. 입찰공고문.hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896358&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+    },
+    {
+     "name": "1. 입찰공고문.pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896358&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+    },
+    {
+     "name": "2. 제안요청서.hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896358&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+    },
+    {
+     "name": "3. 과업지시서.hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896358&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+    }
+   ],
+   "qna": {
+    "state": "unknown",
+    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
+    "items": []
+   },
+   "result": {
+    "state": "before",
+    "note": "마감 전"
+   },
+   "links": {
+    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896358&bidPbancOrd=000",
+    "g2b_kind": "입찰공고 상세",
+    "presignal": "https://presignal.co.kr/p/R26BK01896358",
+    "data00": "https://work.00data.kr/projects/R26BK01896358"
+   },
+   "keywords": [
+    "공간정보"
+   ],
+   "note": "공간정보품질관리원-공간정보산업진흥원 기관통합 및 통합운영체계 구축 용역((재)공간정보품질관리원) — 12-10 게시, 사업금액·배정 300,000,000/추정 272,727,273, 일반경쟁·협상에의한계약, **2027-01-20 14:00 마감·15:00 개찰**(제안서 평가 후), 업종 학술·연구용역, 공동수급 허용, 사전규격 R26BD00306913. 첨부 4종(공고문·제안요청서·과업지시서).",
+   "owner": "",
+   "elig": {
+    "verdict": "요건미확인",
+    "reasons": [
+     "원부로 확인되지 않는 업종: 업종요건 아님(사업 유형)"
+    ],
+    "req": {
+     "industries": [
+      "업종요건 아님(사업 유형)"
+     ],
+     "region": [],
+     "consortium": "허용",
+     "extras": [],
+     "sources": [
+      "field"
+     ],
+     "parsed": true
+    },
+    "eligibility_count": 0,
+    "eligible_count": 0,
+    "complement_count": 0,
+    "eligible": [],
+    "near_count": 0,
+    "near": [],
+    "qual_only_count": 0,
+    "qual_only": [],
+    "quant_unknown_count": 0,
+    "quant": {
+     "state": "unparsed",
+     "status": "no_attachment",
+     "kind": "협상",
+     "total": null,
+     "items": [],
+     "perf": null,
+     "people": null,
+     "region": null,
+     "credit": null,
+     "sources": [],
+     "region_local": null,
+     "counts": {
+      "fit": 0,
+      "near": 0,
+      "low": 0,
+      "unknown": 141,
+      "cap": 0
+     }
+    }
+   }
+  },
+  {
+   "id": "b-R26BK01893555",
+   "kind": "bid",
+   "title": "2027년 가평군 공간정보통합관리시스템 SW 유지관리 용역",
+   "no": "R26BK01893555",
+   "order": "000",
+   "org": "경기도 가평군",
+   "region": "경기",
+   "sido": "경기",
+   "region_detail": "경기도 가평군",
+   "posted": "2026-12-10T00:00+09:00",
+   "posted_label": "12-10",
+   "deadline": "2026-12-16T14:00+09:00",
+   "deadline_label": "2026-12-16(수) 14:00",
+   "deadline_short": "12.16(수) 14:00",
+   "deadline_kind": "입찰 마감",
+   "deadline_note": null,
+   "open_at": "2026-12-16T15:00+09:00",
+   "open_label": "12.16 15:00",
+   "status": "입찰중",
+   "progress": null,
+   "budget": 35110000,
+   "budget_text": "3,511만",
+   "price_est": "31918182",
+   "base_amount": null,
+   "lowest_rate": "88",
+   "contract": "수의계약 소액수의견적",
+   "biz": "용역",
+   "conditions": "재입찰 허용",
+   "region_limit": null,
+   "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
+   "attachments": [
+    {
+     "name": "공고문(2027년 가평군 공간정보통합관리시스템 SW 유지관리 용역).hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01893555&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+    },
+    {
+     "name": "과업지시서(2027년 가평군 공간정보통합관리시스템 SW 유지관리 용역).hwpx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01893555&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+    },
+    {
+     "name": "산출내역서(2027년 가평군 공간정보통합관리시스템 SW 유지관리 용역).xlsx",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01893555&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+    },
+    {
+     "name": "공고문(2027년 가평군 공간정보통합관리시스템 SW 유지관리 용역).pdf",
+     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01893555&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+    }
+   ],
+   "qna": {
+    "state": "unknown",
+    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
+    "items": []
+   },
+   "result": {
+    "state": "before",
+    "note": "마감 전"
+   },
+   "links": {
+    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01893555&bidPbancOrd=000",
+    "g2b_kind": "입찰공고 상세",
+    "presignal": "https://presignal.co.kr/p/R26BK01893555",
+    "data00": "https://work.00data.kr/projects/R26BK01893555"
+   },
+   "keywords": [
+    "공간정보"
+   ],
+   "note": "2027년 가평군 공간정보통합관리시스템 SW 유지관리 용역(경기도 가평군) — 12-10 게시, 배정 35,110,000/추정 31,918,182, 소액수의견적(하한 88%), **12-16 14:00 마감·15:00 개찰**, 지역제한 없음, SW 1468. 첨부 4종.",
+   "owner": "",
+   "elig": {
+    "verdict": "가능",
+    "reasons": [
+     "업종·지역 요건 충족"
+    ],
+    "req": {
+     "industries": [
+      "SW사업자 신고"
+     ],
+     "region": [],
+     "consortium": "미확인",
+     "extras": [],
+     "sources": [
+      "field"
+     ],
+     "parsed": true
+    },
+    "eligibility_count": 121,
+    "eligible_count": 121,
+    "complement_count": 0,
+    "eligible": [
+     {
+      "key": "우대칼스",
+      "name": "주식회사 우대칼스",
+      "area": "경기도 성남",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 14,
+      "field": "토적·재취",
+      "last": "2026-06-24"
+     },
+     {
+      "key": "정도유아이티",
+      "name": "(주)정도유아이티",
+      "area": "서울특별시 강남구",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 10,
+      "field": "토적·재취",
+      "last": "2026-05-18"
+     },
+     {
+      "key": "일신이앤씨",
+      "name": "주식회사 일신이앤씨",
+      "area": "강원특별자치도 원주",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 10,
+      "field": "도로대장",
+      "last": "2026-06-18"
+     },
+     {
+      "key": "지오스토리",
+      "name": "주식회사 지오스토리",
+      "area": "서울특별시 강서구",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 8,
+      "field": "도로대장",
+      "last": "2026-08-19"
+     },
+     {
+      "key": "사방정보기술",
+      "name": "주식회사 사방정보기술",
+      "area": "경상남도 함안",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 7,
+      "field": "UPIS·KLIP DB",
+      "last": "2026-05-26"
+     },
+     {
+      "key": "신영이에스디",
+      "name": "주식회사 신영이에스디",
+      "area": "강원특별자치도 춘천",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 7,
+      "field": "토적·재취",
+      "last": "2026-07-28"
+     },
+     {
+      "key": "테라엔지니어링",
+      "name": "주식회사 테라엔지니어링",
+      "area": "경상남도 양산",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 7,
+      "field": "도로대장",
+      "last": "2026-10-29"
+     },
+     {
+      "key": "웨이즈원",
+      "name": "웨이즈원 주식회사",
+      "area": "경기도 의왕",
+      "inds": [
+       "SW사업자"
+      ],
+      "wins": 6,
+      "field": "토적·재취",
+      "last": "2026-05-26"
+     }
+    ],
+    "near_count": 0,
+    "near": [],
+    "qual_only_count": 0,
+    "qual_only": [],
+    "quant_unknown_count": 0,
+    "quant": {
+     "state": "unparsed",
+     "status": "no_attachment",
+     "kind": "소액수의",
+     "total": null,
+     "items": [],
+     "perf": null,
+     "people": null,
+     "region": null,
+     "credit": null,
+     "sources": [],
+     "region_local": null,
+     "counts": {
+      "fit": 0,
+      "near": 0,
+      "low": 0,
+      "unknown": 141,
+      "cap": 0
+     }
+    }
+   }
+  },
+  {
    "id": "b-R26BK01892948",
    "kind": "bid",
    "title": "2027년 공간정보시스템 통합 유지보수 용역",
@@ -12405,7 +13092,7 @@
    "open_at": "2026-12-10T12:00+09:00",
    "open_label": "12.10 12:00",
    "status": "개찰완료",
-   "progress": null,
+   "progress": "개찰완료",
    "budget": 1337480000,
    "budget_text": "13억 3,748만",
    "price_est": "1207272727",
@@ -13918,7 +14605,7 @@
    "open_at": "2026-12-10T11:00+09:00",
    "open_label": "12.10 11:00",
    "status": "유찰",
-   "progress": null,
+   "progress": "재입찰",
    "budget": 52560000,
    "budget_text": "5,256만",
    "price_est": "47781818",
@@ -14732,7 +15419,7 @@
    "open_at": "2026-12-10T11:00+09:00",
    "open_label": "12.10 11:00",
    "status": "개찰완료",
-   "progress": null,
+   "progress": "개찰완료",
    "budget": 51400000,
    "budget_text": "5,140만",
    "price_est": "46727273",
@@ -25630,511 +26317,79 @@
    }
   },
   {
-   "id": "b-R26BK01819793",
-   "kind": "bid",
-   "title": "2027년 화성시 공간정보시스템 통합 유지관리 용역",
-   "no": "R26BK01819793",
+   "id": "ps-R26BD00314746",
+   "kind": "prespec",
+   "title": "2027년 공간정보 및 백업 등 정보시스템 유지관리 용역",
+   "no": "R26BD00314746",
    "order": "000",
-   "org": "경기도 화성시",
-   "region": "경기",
-   "sido": "경기",
-   "region_detail": "경기도 화성시",
-   "posted": "2026-11-10T00:00+09:00",
-   "posted_label": "11-10",
-   "deadline": "2026-12-04T10:00+09:00",
-   "deadline_label": "2026-12-04(금) 10:00",
-   "deadline_short": "12.04(금) 10:00",
-   "deadline_kind": "입찰 마감",
+   "org": "강원특별자치도 태백시",
+   "region": "강원",
+   "sido": "강원",
+   "region_detail": "강원특별자치도 태백시",
+   "posted": "2026-12-10T00:00+09:00",
+   "posted_label": "12-10",
+   "deadline": "2026-12-13T23:59+09:00",
+   "deadline_label": "2026-12-13(일) 23:59",
+   "deadline_short": "12.13(일) 23:59",
+   "deadline_kind": "의견등록 마감",
    "deadline_note": null,
-   "open_at": "2026-12-04T11:00+09:00",
-   "open_label": "12.04 11:00",
-   "status": "유찰",
-   "progress": "유찰",
-   "budget": 395220000,
-   "budget_text": "3억 9,522만",
-   "price_est": "356011818",
+   "open_at": null,
+   "open_label": "",
+   "status": "의견등록중",
+   "progress": null,
+   "budget": 61710000,
+   "budget_text": "6,171만",
+   "price_est": null,
    "base_amount": null,
    "lowest_rate": null,
-   "contract": "제한경쟁 협상에의한계약",
+   "contract": "",
    "biz": "용역",
-   "conditions": "공동수급 허용",
+   "conditions": "",
    "region_limit": null,
-   "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
-   "attachments": [
-    {
-     "name": "★ 제안요청서(2027년 공간정보시스템 통합 유지관리)_일상감사의견서 반영 수정.hwpx",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadRfpFile.do?rfpNo=R26DH00062749&rfpOrd=000&rfpUntyAtchFileNo=3"
-    },
-    {
-     "name": "붙임4-1 기술지원협약서(2027 공간정보시스템 통합 유지관리)-티맥스 소프트.pdf",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadRfpFile.do?rfpNo=R26DH00062749&rfpOrd=000&rfpUntyAtchFileNo=5"
-    },
-    {
-     "name": "붙임4-2 기술지원협약서(2027 공간정보시스템 통합 유지관리)-하우리.pdf",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadRfpFile.do?rfpNo=R26DH00062749&rfpOrd=000&rfpUntyAtchFileNo=6"
-    },
-    {
-     "name": "붙임4-3 기술지원협약서(2027 공간정보시스템 통합 유지관리)-이니텍.pdf",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadRfpFile.do?rfpNo=R26DH00062749&rfpOrd=000&rfpUntyAtchFileNo=7"
-    },
-    {
-     "name": "입찰공고문(지방,협상,1468.20억미만,유지,서면,기술지원).hwpx",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01819793&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-    },
-    {
-     "name": "입찰공고문(지방,협상,1468.20억미만,유지,서면,기술지원).pdf",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01819793&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-    },
-    {
-     "name": "공내역서.xlsx",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01819793&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-    }
-   ],
+   "industry_limit": null,
+   "attachments": [],
    "qna": {
     "state": "unknown",
     "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
     "items": []
    },
    "result": {
-    "state": "failed",
-    "participants": 0,
-    "note": "유찰 (참가 0)"
+    "state": "none"
    },
    "links": {
-    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01819793&bidPbancOrd=000",
-    "g2b_kind": "입찰공고 상세",
-    "presignal": "https://presignal.co.kr/p/R26BK01819793",
-    "data00": "https://work.00data.kr/projects/R26BK01819793"
+    "g2b": "https://www.g2b.go.kr/link/PRVA004_02/?bfSpecRegNo=R26BD00314746",
+    "g2b_kind": "나라장터 사전규격 상세",
+    "presignal": "https://presignal.co.kr/p/s/R26BD00314746",
+    "data00": ""
    },
    "keywords": [
     "공간정보"
    ],
-   "note": "공고일 기준 최근 30일 — 2026-11-08~12-08 스캔 결과(신규·개찰결과·첨부·참가자격 반영).",
-   "owner": "",
+   "note": "★2027년 공간정보 및 백업 등 정보시스템 유지관리 용역 사전규격(강원특별자치도 태백시·담당 백정동) — 12-10 17:04 공개, 배정 61,714,000(VAT 포함), 납품 2027-12-31, **의견등록 12-13 23:59**, SW사업 비대상, 규격서 의견 0건, 첨부 5건(산출내역 xlsx·계약서안 hwpx·과업이행요청서 hwpx 등). 강원 권역.",
+   "owner": "백정동",
    "elig": {
-    "verdict": "가능",
+    "verdict": "요건미확인",
     "reasons": [
-     "업종·지역 요건 충족"
+     "공고문·메타에서 입찰참가자격 업종을 확인하지 못함"
     ],
     "req": {
-     "industries": [
-      "SW사업자 신고"
-     ],
+     "industries": [],
      "region": [],
-     "consortium": "허용",
+     "consortium": "미확인",
      "extras": [],
-     "sources": [
-      "field"
-     ],
-     "parsed": true
+     "sources": [],
+     "parsed": false
     },
-    "eligibility_count": 121,
-    "eligible_count": 121,
+    "eligibility_count": 0,
+    "eligible_count": 0,
     "complement_count": 0,
-    "eligible": [
-     {
-      "key": "우대칼스",
-      "name": "주식회사 우대칼스",
-      "area": "경기도 성남",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 14,
-      "field": "토적·재취",
-      "last": "2026-06-24"
-     },
-     {
-      "key": "정도유아이티",
-      "name": "(주)정도유아이티",
-      "area": "서울특별시 강남구",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 10,
-      "field": "토적·재취",
-      "last": "2026-05-18"
-     },
-     {
-      "key": "일신이앤씨",
-      "name": "주식회사 일신이앤씨",
-      "area": "강원특별자치도 원주",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 10,
-      "field": "도로대장",
-      "last": "2026-06-18"
-     },
-     {
-      "key": "지오스토리",
-      "name": "주식회사 지오스토리",
-      "area": "서울특별시 강서구",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 8,
-      "field": "도로대장",
-      "last": "2026-08-19"
-     },
-     {
-      "key": "사방정보기술",
-      "name": "주식회사 사방정보기술",
-      "area": "경상남도 함안",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 7,
-      "field": "UPIS·KLIP DB",
-      "last": "2026-05-26"
-     },
-     {
-      "key": "신영이에스디",
-      "name": "주식회사 신영이에스디",
-      "area": "강원특별자치도 춘천",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 7,
-      "field": "토적·재취",
-      "last": "2026-07-28"
-     },
-     {
-      "key": "테라엔지니어링",
-      "name": "주식회사 테라엔지니어링",
-      "area": "경상남도 양산",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 7,
-      "field": "도로대장",
-      "last": "2026-10-29"
-     },
-     {
-      "key": "웨이즈원",
-      "name": "웨이즈원 주식회사",
-      "area": "경기도 의왕",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 6,
-      "field": "토적·재취",
-      "last": "2026-05-26"
-     }
-    ],
+    "eligible": [],
     "near_count": 0,
     "near": [],
     "qual_only_count": 0,
     "qual_only": [],
     "quant_unknown_count": 0,
-    "quant": {
-     "state": "parsed_out",
-     "status": "parsed",
-     "kind": "협상",
-     "total": 20,
-     "items": [],
-     "perf": {
-      "window": 3,
-      "denom": 356011818,
-      "denom_src": "추정가격",
-      "fields": [],
-      "bands": [
-       {
-        "min": 100,
-        "max": null,
-        "pct": 100.0,
-        "score": null
-       },
-       {
-        "min": 70,
-        "max": 100,
-        "pct": 90.0,
-        "score": null
-       },
-       {
-        "min": 40,
-        "max": 70,
-        "pct": 80.0,
-        "score": null
-       },
-       {
-        "min": 0,
-        "max": 40,
-        "pct": 70.0,
-        "score": null
-       }
-      ],
-      "top_min": 100,
-      "top_score": 0,
-      "max_score": null,
-      "mode": null,
-      "in_scope": false,
-      "note": " 기준 소속업체(입찰참여업체)에 재직하고 있는 자로 GIS관련 경력보유 기술자만 인정한다. 2. 한국소프트웨어산업협회에서 발급하는 기술경력증 사본 또는 GIS경력을 증빙할 수 있는 서류를 제출한다. (증빙서류 미제출 시 최하점을 부여한다) 3. 4대 보험(국민연금,건강보험,고용보험,산재보험) 중 택 1 제출한다. 4. 공동수급체의 경우 구성원별 해당 점수에 지분율을 곱한 후 그 점수들을 합산하여 최종 평가 ‘평가점수 = ∑(개"
-     },
-     "people": null,
-     "region": null,
-     "credit": null,
-     "sources": [
-      "★ 제안요청서(2027년 공간정보시스템 통합 유지관리)_일상감사의견서 반영 수정.hwpx"
-     ],
-     "region_local": null,
-     "counts": {
-      "fit": 0,
-      "near": 0,
-      "low": 0,
-      "unknown": 141,
-      "cap": 0
-     }
-    }
-   }
-  },
-  {
-   "id": "b-R26BK01819419",
-   "kind": "bid",
-   "title": "2027년 공간정보업무포털 유지관리 용역",
-   "no": "R26BK01819419",
-   "order": "000",
-   "org": "제주특별자치도",
-   "region": "제주",
-   "sido": "제주",
-   "region_detail": "제주특별자치도",
-   "posted": "2026-11-10T00:00+09:00",
-   "posted_label": "11-10",
-   "deadline": "2026-12-02T10:00+09:00",
-   "deadline_label": "2026-12-02(수) 10:00",
-   "deadline_short": "12.02(수) 10:00",
-   "deadline_kind": "입찰 마감",
-   "deadline_note": null,
-   "open_at": "2026-12-02T11:00+09:00",
-   "open_label": "12.02 11:00",
-   "status": "유찰",
-   "progress": "유찰",
-   "budget": 365050000,
-   "budget_text": "3억 6,505만",
-   "price_est": "328805455",
-   "base_amount": null,
-   "lowest_rate": null,
-   "contract": "제한경쟁 협상에의한계약",
-   "biz": "용역",
-   "conditions": "공동수급 허용",
-   "region_limit": null,
-   "industry_limit": "소프트웨어사업자(컴퓨터관련서비스사업)",
-   "attachments": [
-    {
-     "name": "(제안요청서) 2027년 공간정보업무포털 유지관리 용역_수정.hwpx",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadRfpFile.do?rfpNo=R26DH00061165&rfpOrd=000&rfpUntyAtchFileNo=4"
-    },
-    {
-     "name": "제안요청서 7",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadRfpFile.do?rfpNo=R26DH00061165&rfpOrd=000&rfpUntyAtchFileNo=7"
-    },
-    {
-     "name": "네트워크 장비 구축·운영사업 추가특수조건(조달청지침)(제8258호)(20210615).hwpx",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01819419&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-    },
-    {
-     "name": "제안요청서 및 기술원협약서.Zip",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01819419&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-    },
-    {
-     "name": "(공고서) 용역_협상_SWO_국가_제한_국내_유지관리_1468_5억미만_공동,하도X,차등X,부정당위탁_서면(수정).hwpx",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01819419&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-    },
-    {
-     "name": "(공고서) 용역_협상_SWO_국가_제한_국내_유지관리_1468_5억미만_공동,하도X,차등X,부정당위탁_서면(수정).pdf",
-     "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01819419&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
-    }
-   ],
-   "qna": {
-    "state": "unknown",
-    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
-    "items": []
-   },
-   "result": {
-    "state": "failed",
-    "participants": 0,
-    "note": "유찰 (참가 0)"
-   },
-   "links": {
-    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01819419&bidPbancOrd=000",
-    "g2b_kind": "입찰공고 상세",
-    "presignal": "https://presignal.co.kr/p/R26BK01819419",
-    "data00": "https://work.00data.kr/projects/R26BK01819419"
-   },
-   "keywords": [
-    "공간정보"
-   ],
-   "note": "공고일 기준 최근 30일 — 2026-11-08~12-08 스캔 결과(신규·개찰결과·첨부·참가자격 반영).",
-   "owner": "",
-   "elig": {
-    "verdict": "가능",
-    "reasons": [
-     "업종·지역 요건 충족"
-    ],
-    "req": {
-     "industries": [
-      "SW사업자 신고"
-     ],
-     "region": [],
-     "consortium": "허용",
-     "extras": [],
-     "sources": [
-      "field"
-     ],
-     "parsed": true
-    },
-    "eligibility_count": 121,
-    "eligible_count": 121,
-    "complement_count": 0,
-    "eligible": [
-     {
-      "key": "우대칼스",
-      "name": "주식회사 우대칼스",
-      "area": "경기도 성남",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 14,
-      "field": "토적·재취",
-      "last": "2026-06-24"
-     },
-     {
-      "key": "정도유아이티",
-      "name": "(주)정도유아이티",
-      "area": "서울특별시 강남구",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 10,
-      "field": "토적·재취",
-      "last": "2026-05-18"
-     },
-     {
-      "key": "일신이앤씨",
-      "name": "주식회사 일신이앤씨",
-      "area": "강원특별자치도 원주",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 10,
-      "field": "도로대장",
-      "last": "2026-06-18"
-     },
-     {
-      "key": "지오스토리",
-      "name": "주식회사 지오스토리",
-      "area": "서울특별시 강서구",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 8,
-      "field": "도로대장",
-      "last": "2026-08-19"
-     },
-     {
-      "key": "사방정보기술",
-      "name": "주식회사 사방정보기술",
-      "area": "경상남도 함안",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 7,
-      "field": "UPIS·KLIP DB",
-      "last": "2026-05-26"
-     },
-     {
-      "key": "신영이에스디",
-      "name": "주식회사 신영이에스디",
-      "area": "강원특별자치도 춘천",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 7,
-      "field": "토적·재취",
-      "last": "2026-07-28"
-     },
-     {
-      "key": "테라엔지니어링",
-      "name": "주식회사 테라엔지니어링",
-      "area": "경상남도 양산",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 7,
-      "field": "도로대장",
-      "last": "2026-10-29"
-     },
-     {
-      "key": "웨이즈원",
-      "name": "웨이즈원 주식회사",
-      "area": "경기도 의왕",
-      "inds": [
-       "SW사업자"
-      ],
-      "wins": 6,
-      "field": "토적·재취",
-      "last": "2026-05-26"
-     }
-    ],
-    "near_count": 0,
-    "near": [],
-    "qual_only_count": 0,
-    "qual_only": [],
-    "quant_unknown_count": 0,
-    "quant": {
-     "state": "parsed_out",
-     "status": "parsed",
-     "kind": "협상",
-     "total": 20,
-     "items": [],
-     "perf": {
-      "window": 3,
-      "denom": 328805455,
-      "denom_src": "추정가격",
-      "fields": [],
-      "bands": [
-       {
-        "min": 100,
-        "max": null,
-        "score": 6.0
-       },
-       {
-        "min": 70,
-        "max": 100,
-        "score": 5.4
-       },
-       {
-        "min": 40,
-        "max": 70,
-        "score": 4.8
-       },
-       {
-        "min": 0,
-        "max": 40,
-        "score": 4.2
-       }
-      ],
-      "top_min": 100,
-      "top_score": 6.0,
-      "max_score": 6.0,
-      "mode": null,
-      "in_scope": false,
-      "note": "https://www.moel.go.kr/info/defaulter/defaulterList.do) 확인 후 평가) 7. ②고용개선조치 미이행 평가는 입찰공고일을 기준으로 최근 2년 이내에 고용노동부장관이 공표한 적극적 고용개선조치 미이행 사업주 명단의 자료에 표시된 사업장을 기준으로 적용한다. 다만, 2017년 5월 1일 이후 공표된 자부터 적용한다. (고용노동부 홈페이지 고용개선 조치 미이행 사업장 공표 자료 확인 후 평가"
-     },
-     "people": null,
-     "region": null,
-     "credit": null,
-     "sources": [
-      "(제안요청서) 2027년 공간정보업무포털 유지관리 용역_수정.hwpx"
-     ],
-     "region_local": null,
-     "counts": {
-      "fit": 0,
-      "near": 0,
-      "low": 0,
-      "unknown": 141,
-      "cap": 0
-     }
-    }
+    "quant": null
    }
   },
   {
@@ -27698,178 +27953,26 @@
     "quant_unknown_count": 0,
     "quant": null
    }
-  },
-  {
-   "id": "ps-R26BD00297958",
-   "kind": "prespec",
-   "title": "2027~2028년 남해군 공간정보플랫폼 유지보수 용역",
-   "no": "R26BD00297958",
-   "order": "000",
-   "org": "경상남도 남해군",
-   "region": "경남",
-   "sido": "경남",
-   "region_detail": "경상남도 남해군",
-   "posted": "2026-11-10T00:00+09:00",
-   "posted_label": "11-10",
-   "deadline": "2026-11-13T23:59+09:00",
-   "deadline_label": "2026-11-13(금) 23:59",
-   "deadline_short": "11.13(금) 23:59",
-   "deadline_kind": "의견등록 마감",
-   "deadline_note": null,
-   "open_at": null,
-   "open_label": "",
-   "status": "의견마감",
-   "progress": null,
-   "budget": 114390000,
-   "budget_text": "1억 1,439만",
-   "price_est": null,
-   "base_amount": null,
-   "lowest_rate": null,
-   "contract": "",
-   "biz": "용역",
-   "conditions": "",
-   "region_limit": null,
-   "industry_limit": null,
-   "attachments": [],
-   "qna": {
-    "state": "unknown",
-    "summary": "의견등록이 마감된 사전규격입니다. 등록된 질의·답변 요약은 나라장터 사전규격 상세(로그인)에서 확인해야 하며, 공개 수집원에는 없습니다.",
-    "items": []
-   },
-   "result": {
-    "state": "none"
-   },
-   "links": {
-    "g2b": "https://www.g2b.go.kr/link/PRVA004_02/?bfSpecRegNo=R26BD00297958",
-    "g2b_kind": "나라장터 사전규격 상세",
-    "presignal": "https://presignal.co.kr/p/s/R26BD00297958",
-    "data00": ""
-   },
-   "keywords": [
-    "공간정보"
-   ],
-   "note": "공고일 기준 최근 30일 — 2026-11-08~12-08 스캔 결과(신규·개찰결과·첨부·참가자격 반영).",
-   "owner": "송윤수",
-   "elig": {
-    "verdict": "요건미확인",
-    "reasons": [
-     "공고문·메타에서 입찰참가자격 업종을 확인하지 못함"
-    ],
-    "req": {
-     "industries": [],
-     "region": [],
-     "consortium": "미확인",
-     "extras": [],
-     "sources": [],
-     "parsed": false
-    },
-    "eligibility_count": 0,
-    "eligible_count": 0,
-    "complement_count": 0,
-    "eligible": [],
-    "near_count": 0,
-    "near": [],
-    "qual_only_count": 0,
-    "qual_only": [],
-    "quant_unknown_count": 0,
-    "quant": null
-   }
-  },
-  {
-   "id": "ps-R26BD00297554",
-   "kind": "prespec",
-   "title": "2027년 김해시 공간정보통합시스템 유지관리 용역",
-   "no": "R26BD00297554",
-   "order": "000",
-   "org": "경상남도 김해시",
-   "region": "경남",
-   "sido": "경남",
-   "region_detail": "경상남도 김해시",
-   "posted": "2026-11-10T00:00+09:00",
-   "posted_label": "11-10",
-   "deadline": "2026-11-13T23:59+09:00",
-   "deadline_label": "2026-11-13(금) 23:59",
-   "deadline_short": "11.13(금) 23:59",
-   "deadline_kind": "의견등록 마감",
-   "deadline_note": null,
-   "open_at": null,
-   "open_label": "",
-   "status": "의견마감",
-   "progress": null,
-   "budget": 180260000,
-   "budget_text": "1억 8,026만",
-   "price_est": null,
-   "base_amount": null,
-   "lowest_rate": null,
-   "contract": "",
-   "biz": "용역",
-   "conditions": "",
-   "region_limit": null,
-   "industry_limit": null,
-   "attachments": [],
-   "qna": {
-    "state": "unknown",
-    "summary": "의견등록이 마감된 사전규격입니다. 등록된 질의·답변 요약은 나라장터 사전규격 상세(로그인)에서 확인해야 하며, 공개 수집원에는 없습니다.",
-    "items": []
-   },
-   "result": {
-    "state": "none"
-   },
-   "links": {
-    "g2b": "https://www.g2b.go.kr/link/PRVA004_02/?bfSpecRegNo=R26BD00297554",
-    "g2b_kind": "나라장터 사전규격 상세",
-    "presignal": "https://presignal.co.kr/p/s/R26BD00297554",
-    "data00": ""
-   },
-   "keywords": [
-    "공간정보"
-   ],
-   "note": "공고일 기준 최근 30일 — 2026-11-08~12-08 스캔 결과(신규·개찰결과·첨부·참가자격 반영).",
-   "owner": "서정욱",
-   "elig": {
-    "verdict": "요건미확인",
-    "reasons": [
-     "공고문·메타에서 입찰참가자격 업종을 확인하지 못함"
-    ],
-    "req": {
-     "industries": [],
-     "region": [],
-     "consortium": "미확인",
-     "extras": [],
-     "sources": [],
-     "parsed": false
-    },
-    "eligibility_count": 0,
-    "eligible_count": 0,
-    "complement_count": 0,
-    "eligible": [],
-    "near_count": 0,
-    "near": [],
-    "qual_only_count": 0,
-    "qual_only": [],
-    "quant_unknown_count": 0,
-    "quant": null
-   }
   }
  ],
  "eligibility": {
-  "items": 155,
-  "parsed": 111,
+  "items": 156,
+  "parsed": 114,
   "verdicts": {
-   "가능": 75,
+   "가능": 74,
    "조건부": 3,
-   "불가": 23,
-   "요건미확인": 54
+   "불가": 26,
+   "요건미확인": 53
   },
   "requirement_sources": {
-   "field": 111,
+   "field": 114,
    "note": 4
   },
   "registry_companies": 141,
   "quant": {
    "fit": 5,
-   "parsed_out": 35,
-   "unparsed": 71
+   "parsed_out": 33,
+   "unparsed": 76
   },
   "quant_fit_items": 4,
   "profiles": 141
@@ -32169,17 +32272,17 @@
   ]
  },
  "counts": {
-  "total": 155,
-  "bids": 111,
-  "prespec": 44,
-  "opened": 28,
-  "failed": 31,
-  "attachments": 109,
+  "total": 156,
+  "bids": 114,
+  "prespec": 42,
+  "opened": 27,
+  "failed": 30,
+  "attachments": 112,
   "provinces": 18,
-  "urgent": 7,
-  "open_bids": 35,
-  "open_prespec": 6,
-  "won_possible": 75,
+  "urgent": 11,
+  "open_bids": 41,
+  "open_prespec": 7,
+  "won_possible": 74,
   "won_conditional": 3
  }
 }
