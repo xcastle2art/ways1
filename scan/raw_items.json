@@ -2510,9 +2510,9 @@
   "budget_text": "6,714만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.04",
-  "deadline_text": "D-DAY 12.10 10:00",
+  "deadline_text": "마감 12.10 10:00",
   "open_text": "12.10 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -2554,9 +2554,9 @@
   "budget_text": "2,240만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.04",
-  "deadline_text": "D-DAY 12.10 11:00",
+  "deadline_text": "마감 12.10 11:00",
   "open_text": "12.10 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -2708,9 +2708,9 @@
   "budget_text": "1억 9,956만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.02",
-  "deadline_text": "D-DAY 12.10 10:00",
+  "deadline_text": "마감 12.10 10:00",
   "open_text": "12.10 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
@@ -2731,9 +2731,9 @@
   "budget_text": "6억 9,832만",
   "contract": "일반경쟁 규격가격동시입찰",
   "posted": "26.12.02",
-  "deadline_text": "D-DAY 12.10 11:00",
+  "deadline_text": "마감 12.10 11:00",
   "open_text": "12.10 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -2753,9 +2753,9 @@
   "budget_text": "1억 5,826만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.02",
-  "deadline_text": "D-DAY 12.10 12:00",
+  "deadline_text": "마감 12.10 12:00",
   "open_text": "12.10 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타",
    "기타"
@@ -4291,9 +4291,9 @@
   "budget_text": "13억 3,748만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.09",
-  "deadline_text": "D-DAY 12.10 11:00",
+  "deadline_text": "마감 12.10 11:00",
   "open_text": "12.10 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기후에너지환경부",
    "운영 및 유지관리"
@@ -4471,9 +4471,9 @@
   "budget_text": "5,256만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.04",
-  "deadline_text": "D-DAY 12.10 10:00",
+  "deadline_text": "마감 12.10 10:00",
   "open_text": "12.10 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "전라남도 광양시",
    "운영 및 유지관리"
@@ -4561,9 +4561,9 @@
   "budget_text": "5,140만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.03",
-  "deadline_text": "D-DAY 12.10 10:00",
+  "deadline_text": "마감 12.10 10:00",
   "open_text": "12.10 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
