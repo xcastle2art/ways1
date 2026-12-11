@@ -11,8 +11,8 @@ from datetime import datetime, timedelta, timezone
 HERE = pathlib.Path(__file__).parent
 OUT = HERE.parent / "data.json"
 KST = timezone(timedelta(hours=9))
-NOW = datetime(2026, 12, 11, 16, 0, tzinfo=KST)
-WIN_FROM = datetime(2026, 11, 11, tzinfo=KST)
+NOW = datetime(2026, 12, 12, 9, 0, tzinfo=KST)
+WIN_FROM = datetime(2026, 11, 12, tzinfo=KST)
 # 사전규격 수작업 보강분(첨부·질의응답·나라장터 직링크) 보존 — 오래된 백업부터 읽어 최신이 덮어쓴다
 BACKUPS = [
     HERE / "data.before_20261120_prespec.json",
@@ -624,8 +624,8 @@ except Exception as _e:                                     # noqa: BLE001
 
 data = {
     "updated_at": NOW.isoformat(timespec="minutes"),
-    "updated_label": "2026-12-11(금) 16:00 KST",
-    "window": {"from": "2026-11-11", "to": "2026-12-11", "days": 30},
+    "updated_label": "2026-12-12(토) 09:00 KST",
+    "window": {"from": "2026-11-12", "to": "2026-12-12", "days": 30},
     "scan_basis": {
         "latest_scan": "2026-12-11 16:00 KST (금요일 오후 스캔 — 신규·정정·취소 0건, presignal 289건 09:00판과 동일 · 새 개찰결과 4건: K-GeoP 01892330 참가 1 — 1순위 한국국토정보공사 40억1,600만(99.89%) · 전남광주 01853325 참가 2 — 1순위 시스넷(금액 미공개) · 양산 01882112 참가 2 — 1순위 이엔디테크 9,870만(92.298%) · 동대문 01877102 참가 10 — 1순위 대한항업 1억1,052만(88.144%) / 유찰 2건: 목포 01885530·울산 자율주행버스 01867066. 경산 토적 사전규격 의견 4건·본공고 미전환, 오픈플랫폼 의견 12-14 23:59.)",
         "round_note": "신규 8건 — 모두 12-10 저녁 게시분(12-10 16:00 스캔 이후): ★화성 자율주행 (긴급)재공고 R26BK01889424(1.78억·12-22 16:00)·한전KDN 재공고 R26BK01895800(6.98억·12-16 11:00)·★공간정보품질관리원-공간정보산업진흥원 기관통합 구축 R26BK01896358(3억·2027-01-20)·나주 공간정보 R26BK01894799(9,129만)·★보령 공간정보 R26BK01896367(5,703만, 사전규격 00310113 본공고 전환)·가평 공간정보 R26BK01893555(3,511만)·두류공원 재공고 R26BK01894188 / 사전규격 태백 R26BD00314746(6,171만·의견 12-13). 신규 개찰결과 4건 + K-GeoP 운영위탁 R26BK01892330 오늘 11:00 마감(지명 LX 단독, 참여 불가 확정)",
