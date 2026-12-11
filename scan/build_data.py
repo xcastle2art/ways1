@@ -596,6 +596,17 @@ try:
     _elig, _summary = ME.attach(items, _companies, _self, NOTES, ME.att_texts(), qc=QC)
     for it in items:
         it["elig"] = _elig.get(it["id"])
+
+    # 수의시담 지명 공고 — 업종 요건만 보고 '참가가능'으로 잘못 판정되는 건 보정
+    ELIG_OVERRIDE = {
+        "R26BK01892330": ("불가", "수의시담(지명업체: 한국국토정보공사 단독) — 계약대상자 외 참가 불가(12-10 나라장터 지명업체 표 확인)"),
+    }
+    for it in items:
+        _ov = ELIG_OVERRIDE.get(it["no"])
+        if _ov and isinstance(it.get("elig"), dict):
+            it["elig"]["verdict"] = _ov[0]
+            it["elig"]["reasons"] = [_ov[1]] + [r for r in it["elig"].get("reasons", []) if r != _ov[1]]
+            it["elig"]["override"] = True
     _registry = ME.registry_block(_regdoc)
     _registry["self_inds"] = _self.get("inds", [])
     # 낙찰사 정량 역량 프로필(분야별 3·5년 실적) — 웹 참고용 요약
