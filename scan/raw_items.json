@@ -413,9 +413,9 @@
   "budget_text": "7억",
   "contract": "일반경쟁 협상에의한계약",
   "posted": "26.11.30",
-  "deadline_text": "D-DAY 12.11 10:00",
+  "deadline_text": "마감 12.11 10:00",
   "open_text": "12.11 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -568,9 +568,9 @@
   "budget_text": "8억 8,860만",
   "contract": "일반경쟁 협상에의한계약",
   "posted": "26.11.20",
-  "deadline_text": "D-DAY 12.11 10:00",
+  "deadline_text": "마감 12.11 10:00",
   "open_text": "12.11 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운송서비스"
   ],
@@ -2448,9 +2448,9 @@
   "budget_text": "7,112만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.07",
-  "deadline_text": "D-DAY 12.11 12:00",
+  "deadline_text": "마감 12.11 12:00",
   "open_text": "12.11 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "전라남도 보성군",
    "기타"
@@ -2493,9 +2493,9 @@
   "budget_text": "8,336만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.04",
-  "deadline_text": "D-DAY 12.11 10:00",
+  "deadline_text": "마감 12.11 10:00",
   "open_text": "12.11 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
@@ -2603,9 +2603,9 @@
   "budget_text": "1억 2,467만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.03",
-  "deadline_text": "D-DAY 12.11 14:00",
+  "deadline_text": "마감 12.11 14:00",
   "open_text": "12.11 15:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
@@ -3555,7 +3555,7 @@
   "biz_type": "SI",
   "budget_text": "1억 8,003만",
   "posted": "26.12.04",
-  "deadline_text": "D-DAY",
+  "deadline_text": "마감",
   "status": "사전규격",
   "cats": [
    "SI"
@@ -4214,9 +4214,9 @@
   "budget_text": "40억 6,100만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.09",
-  "deadline_text": "D-DAY 12.11 11:00",
+  "deadline_text": "마감 12.11 11:00",
   "open_text": "12.11 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -4349,9 +4349,9 @@
   "budget_text": "2,239만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.07",
-  "deadline_text": "D-DAY 12.11 10:00",
+  "deadline_text": "마감 12.11 10:00",
   "open_text": "12.11 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4394,9 +4394,9 @@
   "budget_text": "1억 672만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.07",
-  "deadline_text": "D-DAY 12.11 10:00",
+  "deadline_text": "마감 12.11 10:00",
   "open_text": "12.11 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],

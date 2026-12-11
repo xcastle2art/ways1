@@ -11,7 +11,7 @@ from datetime import datetime, timedelta, timezone
 HERE = pathlib.Path(__file__).parent
 OUT = HERE.parent / "data.json"
 KST = timezone(timedelta(hours=9))
-NOW = datetime(2026, 12, 11, 9, 0, tzinfo=KST)
+NOW = datetime(2026, 12, 11, 16, 0, tzinfo=KST)
 WIN_FROM = datetime(2026, 11, 11, tzinfo=KST)
 # 사전규격 수작업 보강분(첨부·질의응답·나라장터 직링크) 보존 — 오래된 백업부터 읽어 최신이 덮어쓴다
 BACKUPS = [
@@ -624,7 +624,7 @@ except Exception as _e:                                     # noqa: BLE001
 
 data = {
     "updated_at": NOW.isoformat(timespec="minutes"),
-    "updated_label": "2026-12-11(금) 09:00 KST",
+    "updated_label": "2026-12-11(금) 16:00 KST",
     "window": {"from": "2026-11-11", "to": "2026-12-11", "days": 30},
     "scan_basis": {
         "latest_scan": "2026-12-11 09:00 KST (금요일 오전 스캔 — 신규 8건(입찰 7·사전규격 1, 모두 12-10 저녁 게시) · 정정·취소 0건 · 사전규격 의견 변동 1건(태백 00314746 신규 0건). 새 개찰결과 4건: 아산 01870501 1순위 대웅엔지니어링 1억3,954만(87.774%, 참가 32)·하동 01881633 1순위 테라엔지니어링 5,871만(88.001%, 참가 39)·용인 01880146 1순위 신일지리정보 1,968만(88.416%, 참가 7)·달성공원 01874163 참가 14 재입찰. 화성 자율주행 01889424 (긴급)재공고(12-22 16:00)·한전KDN 01895800 재공고(12-16 11:00)·보령 00310113 → 본공고 01896367 전환.)",

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T09:00+09:00",
- "updated_label": "2026-12-11(금) 09:00 KST",
+ "updated_at": "2026-12-11T16:00+09:00",
+ "updated_label": "2026-12-11(금) 16:00 KST",
  "window": {
   "from": "2026-11-11",
   "to": "2026-12-11",
@@ -209,7 +209,7 @@
    "count": 2,
    "bids": 2,
    "prespec": 0,
-   "urgent": 0
+   "urgent": 1
   },
   {
    "code": "부산",
@@ -217,7 +217,7 @@
    "count": 2,
    "bids": 1,
    "prespec": 1,
-   "urgent": 1
+   "urgent": 0
   },
   {
    "code": "대구",
@@ -273,7 +273,7 @@
    "count": 31,
    "bids": 21,
    "prespec": 10,
-   "urgent": 2
+   "urgent": 5
   },
   {
    "code": "강원",
@@ -313,7 +313,7 @@
    "count": 10,
    "bids": 8,
    "prespec": 2,
-   "urgent": 1
+   "urgent": 0
   },
   {
    "code": "경북",
@@ -4612,7 +4612,7 @@
    "deadline_note": null,
    "open_at": "2026-12-11T11:00+09:00",
    "open_label": "12.11 11:00",
-   "status": "입찰중",
+   "status": "개찰대기",
    "progress": null,
    "budget": 700000000,
    "budget_text": "7억",
@@ -4652,8 +4652,9 @@
     "items": []
    },
    "result": {
-    "state": "before",
-    "note": "마감 전"
+    "state": "pending",
+    "participants": null,
+    "note": "마감 후 개찰결과 미등록"
    },
    "links": {
     "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867066&bidPbancOrd=000",
@@ -6023,7 +6024,7 @@
    "deadline_note": null,
    "open_at": "2026-12-11T11:00+09:00",
    "open_label": "12.11 11:00",
-   "status": "입찰중",
+   "status": "개찰대기",
    "progress": null,
    "budget": 888600000,
    "budget_text": "8억 8,860만",
@@ -6067,8 +6068,9 @@
     "items": []
    },
    "result": {
-    "state": "before",
-    "note": "마감 전"
+    "state": "pending",
+    "participants": null,
+    "note": "마감 후 개찰결과 미등록"
    },
    "links": {
     "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845405&bidPbancOrd=000",
@@ -12904,7 +12906,7 @@
    "deadline_note": null,
    "open_at": "2026-12-11T12:00+09:00",
    "open_label": "12.11 12:00",
-   "status": "입찰중",
+   "status": "개찰대기",
    "progress": null,
    "budget": 4061000000,
    "budget_text": "40억 6,100만",
@@ -12923,8 +12925,9 @@
     "items": []
    },
    "result": {
-    "state": "before",
-    "note": "마감 전"
+    "state": "pending",
+    "participants": null,
+    "note": "마감 후 개찰결과 미등록"
    },
    "links": {
     "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01892330&bidPbancOrd=000",
@@ -14133,7 +14136,7 @@
    "deadline_note": null,
    "open_at": "2026-12-11T11:00+09:00",
    "open_label": "12.11 11:00",
-   "status": "입찰중",
+   "status": "개찰대기",
    "progress": null,
    "budget": 22390000,
    "budget_text": "2,239만",
@@ -14173,8 +14176,9 @@
     "items": []
    },
    "result": {
-    "state": "before",
-    "note": "마감 전"
+    "state": "pending",
+    "participants": null,
+    "note": "마감 후 개찰결과 미등록"
    },
    "links": {
     "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885530&bidPbancOrd=000",
@@ -14464,7 +14468,7 @@
    "deadline_note": null,
    "open_at": "2026-12-11T11:00+09:00",
    "open_label": "12.11 11:00",
-   "status": "입찰중",
+   "status": "개찰대기",
    "progress": null,
    "budget": 106720000,
    "budget_text": "1억 672만",
@@ -14500,8 +14504,9 @@
     "items": []
    },
    "result": {
-    "state": "before",
-    "note": "마감 전"
+    "state": "pending",
+    "participants": null,
+    "note": "마감 후 개찰결과 미등록"
    },
    "links": {
     "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01882112&bidPbancOrd=000",
@@ -32281,8 +32286,8 @@
   "failed": 30,
   "attachments": 112,
   "provinces": 18,
-  "urgent": 11,
-  "open_bids": 41,
+  "urgent": 13,
+  "open_bids": 36,
   "open_prespec": 7,
   "won_possible": 73,
   "won_conditional": 3
