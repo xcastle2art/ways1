@@ -11,7 +11,7 @@ from datetime import datetime, timedelta, timezone
 HERE = pathlib.Path(__file__).parent
 OUT = HERE.parent / "data.json"
 KST = timezone(timedelta(hours=9))
-NOW = datetime(2026, 12, 12, 9, 0, tzinfo=KST)
+NOW = datetime(2026, 12, 12, 16, 0, tzinfo=KST)
 WIN_FROM = datetime(2026, 11, 12, tzinfo=KST)
 # 사전규격 수작업 보강분(첨부·질의응답·나라장터 직링크) 보존 — 오래된 백업부터 읽어 최신이 덮어쓴다
 BACKUPS = [
@@ -624,7 +624,7 @@ except Exception as _e:                                     # noqa: BLE001
 
 data = {
     "updated_at": NOW.isoformat(timespec="minutes"),
-    "updated_label": "2026-12-12(토) 09:00 KST",
+    "updated_label": "2026-12-12(토) 16:00 KST",
     "window": {"from": "2026-11-12", "to": "2026-12-12", "days": 30},
     "scan_basis": {
         "latest_scan": "2026-12-11 16:00 KST (금요일 오후 스캔 — 신규·정정·취소 0건, presignal 289건 09:00판과 동일 · 새 개찰결과 4건: K-GeoP 01892330 참가 1 — 1순위 한국국토정보공사 40억1,600만(99.89%) · 전남광주 01853325 참가 2 — 1순위 시스넷(금액 미공개) · 양산 01882112 참가 2 — 1순위 이엔디테크 9,870만(92.298%) · 동대문 01877102 참가 10 — 1순위 대한항업 1억1,052만(88.144%) / 유찰 2건: 목포 01885530·울산 자율주행버스 01867066. 경산 토적 사전규격 의견 4건·본공고 미전환, 오픈플랫폼 의견 12-14 23:59.)",
