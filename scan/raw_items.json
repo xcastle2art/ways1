@@ -2172,6 +2172,29 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01894740",
+  "order": "000",
+  "title": "용역 전자입찰 공고[충주시 노후하수관로 정비사업(2단계) GISDB 구축 용역]",
+  "org": "충청북도 충주시",
+  "phone": "043-850-5623",
+  "conditions": "재입찰 허용 · 업종 제한 없음",
+  "budget_text": "2억 7,892만",
+  "contract": "제한경쟁 적격심사제",
+  "posted": "26.12.10",
+  "deadline_text": "D-3 12.16 12:00",
+  "open_text": "12.16 13:00",
+  "status": "입찰중",
+  "cats": [
+   "기타",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01894740",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01895800",
   "order": "000",
   "title": "[재공고]송변전 운영 및 GIS DB 관리 인력지원",
@@ -2189,6 +2212,28 @@
    "기타"
   ],
   "presignal": "https://presignal.co.kr/p/R26BK01895800",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01892776",
+  "order": "000",
+  "title": "가평군 운악상판 하수관로 정비사업 GIS-DB 구축용역",
+  "org": "한국환경공단 수도권동부환경본부",
+  "phone": "070-4056-8881",
+  "conditions": "공동수급 허용",
+  "budget_text": "1억 9,163만",
+  "contract": "제한경쟁 협상에의한계약",
+  "posted": "26.12.10",
+  "deadline_text": "D-18 12.31 10:00",
+  "open_text": "12.31 11:00",
+  "status": "입찰중",
+  "cats": [
+   "DB구축 및 자료입력"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01892776",
   "keywords": [
    "GIS DB"
   ]
@@ -2351,6 +2396,28 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01884023",
+  "order": "000",
+  "title": "월남지구 농어촌생활용수개발사업 GIS-DB 구축용역",
+  "org": "전라남도 강진군",
+  "phone": "061-430-3485",
+  "conditions": "재입찰 허용 · 업종 제한 없음",
+  "budget_text": "1억 3,341만",
+  "contract": "제한경쟁 적격심사제",
+  "posted": "26.12.07",
+  "deadline_text": "D-2 12.15 10:00",
+  "open_text": "12.15 11:00",
+  "status": "입찰중",
+  "cats": [
+   "측량"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01884023",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01883890",
   "order": "001",
   "title": "용산지구 농어촌마을하수도 정비사업 GIS DB 구축 용역",
@@ -2368,6 +2435,28 @@
    "기타"
   ],
   "presignal": "https://presignal.co.kr/p/R26BK01883890",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01883610",
+  "order": "000",
+  "title": "영순 달지 및 신전 농어촌마을하수도 정비사업 지하매설물(GIS) DB 구축 용역(1구역)",
+  "org": "경상북도 문경시 상하수도사업소",
+  "phone": "054-550-8423",
+  "conditions": "재입찰 허용",
+  "budget_text": "1억 920만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.07",
+  "deadline_text": "마감 12.11 10:00",
+  "open_text": "12.11 11:00",
+  "status": "개찰완료 참가 2",
+  "cats": [
+   "측량"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01883610",
   "keywords": [
    "GIS DB"
   ]
@@ -2657,6 +2746,50 @@
    "기타"
   ],
   "presignal": "https://presignal.co.kr/p/R26BK01866965",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01860740",
+  "order": "000",
+  "title": "청도군하수도정비중점관리사업GISDB구축용역",
+  "org": "경상북도 청도군",
+  "phone": "054-370-6132",
+  "conditions": "재입찰 허용",
+  "budget_text": "1억 6,637만",
+  "contract": "제한경쟁 적격심사제",
+  "posted": "26.11.30",
+  "deadline_text": "마감 12.08 10:00",
+  "open_text": "12.08 11:00",
+  "status": "개찰완료 참가 41",
+  "cats": [
+   "학술연구서비스"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01860740",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01866077",
+  "order": "000",
+  "title": "광양항 북측배후단지 조성공사 GIS-DB 구축 용역",
+  "org": "여수광양항만공사",
+  "phone": "061-797-4363",
+  "conditions": "재입찰 허용",
+  "budget_text": "5,819만",
+  "contract": "제한경쟁 적격심사제",
+  "posted": "26.11.30",
+  "deadline_text": "마감 12.08 17:00",
+  "open_text": "12.08 18:00",
+  "status": "개찰완료 참가 44",
+  "cats": [
+   "측량"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01866077",
   "keywords": [
    "GIS DB"
   ]
@@ -3409,6 +3542,26 @@
  },
  {
   "kind": "prespec",
+  "no": "R26BD00312022",
+  "order": "000",
+  "title": "충주시 노후하수관로 정비사업(2단계) GISDB 구축 용역",
+  "org": "충청북도 충주시",
+  "owner": "윤대성",
+  "biz_type": "SI",
+  "budget_text": "2억 7,892만",
+  "posted": "26.12.04",
+  "deadline_text": "마감",
+  "status": "사전규격",
+  "cats": [
+   "SI"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00312022",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "prespec",
   "no": "R26BD00311793",
   "order": "000",
   "title": "‘25년 김제시 노후 상수관망 정비사업 노후재질관 교체공사 GIS DB 구축용역",
@@ -3469,6 +3622,26 @@
  },
  {
   "kind": "prespec",
+  "no": "R26BD00308797",
+  "order": "000",
+  "title": "월남지구 농어촌생활용수개발사업 GIS-DB 구축용역",
+  "org": "전남광주통합특별시 강진군",
+  "owner": "강민선",
+  "biz_type": "SI",
+  "budget_text": "1억 3,341만",
+  "posted": "26.11.30",
+  "deadline_text": "마감",
+  "status": "사전규격",
+  "cats": [
+   "SI"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00308797",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "prespec",
   "no": "R26BD00308661",
   "order": "000",
   "title": "거족안촌지구 하수관로 정비사업 GIS DB구축 용역(긴급) (상하수도과 055-359-5421)",
@@ -3503,6 +3676,26 @@
    "SI"
   ],
   "presignal": "https://presignal.co.kr/p/s/R26BD00308190",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "prespec",
+  "no": "R26BD00308150",
+  "order": "000",
+  "title": "가평군 운악상판 하수관로 정비사업 GIS-DB 구축용역",
+  "org": "한국환경공단 수도권동부환경본부",
+  "owner": "임한빈",
+  "biz_type": "SI",
+  "budget_text": "1억 9,163만",
+  "posted": "26.11.27",
+  "deadline_text": "마감",
+  "status": "사전규격",
+  "cats": [
+   "SI"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00308150",
   "keywords": [
    "GIS DB"
   ]
@@ -3563,6 +3756,46 @@
    "SI"
   ],
   "presignal": "https://presignal.co.kr/p/s/R26BD00306705",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "prespec",
+  "no": "R26BD00306315",
+  "order": "000",
+  "title": "광양항 북측배후단지 조성공사 GIS-DB 구축 용역",
+  "org": "여수광양항만공사",
+  "owner": "주정민",
+  "biz_type": "SI",
+  "budget_text": "5,819만",
+  "posted": "26.11.25",
+  "deadline_text": "마감",
+  "status": "사전규격",
+  "cats": [
+   "SI"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00306315",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "prespec",
+  "no": "R26BD00306050",
+  "order": "000",
+  "title": "청도군하수도정비중점관리사업GISDB구축용역",
+  "org": "경상북도 청도군",
+  "owner": "김창묵",
+  "biz_type": "SI",
+  "budget_text": "1억 6,637만",
+  "posted": "26.11.24",
+  "deadline_text": "마감",
+  "status": "사전규격",
+  "cats": [
+   "SI"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00306050",
   "keywords": [
    "GIS DB"
   ]
