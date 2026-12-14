@@ -11,8 +11,8 @@ from datetime import datetime, timedelta, timezone
 HERE = pathlib.Path(__file__).parent
 OUT = HERE.parent / "data.json"
 KST = timezone(timedelta(hours=9))
-NOW = datetime(2026, 12, 14, 16, 0, tzinfo=KST)
-WIN_FROM = datetime(2026, 11, 14, tzinfo=KST)
+NOW = datetime(2026, 12, 15, 9, 0, tzinfo=KST)
+WIN_FROM = datetime(2026, 11, 15, tzinfo=KST)
 # 사전규격 수작업 보강분(첨부·질의응답·나라장터 직링크) 보존 — 오래된 백업부터 읽어 최신이 덮어쓴다
 BACKUPS = [
     HERE / "data.before_20261120_prespec.json",
