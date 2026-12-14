@@ -680,7 +680,7 @@
   "biz_type": "SM",
   "budget_text": "3,500만",
   "posted": "26.12.11",
-  "deadline_text": "D-DAY",
+  "deadline_text": "마감",
   "status": "사전규격",
   "cats": [
    "SM"
@@ -912,6 +912,29 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01900523",
+  "order": "000",
+  "title": "2027년 갑천생태호수공원 수질정화시설 통합관리 용역",
+  "org": "대전광역시 공원관리사업소",
+  "phone": "042-270-4353",
+  "conditions": "재입찰 허용",
+  "budget_text": "2억 4,991만",
+  "contract": "제한경쟁 적격심사제",
+  "posted": "26.12.14",
+  "deadline_text": "D-8 12.22 10:00",
+  "open_text": "12.22 11:00",
+  "status": "입찰중",
+  "cats": [
+   "시설물관리, 청소 등",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01900523",
+  "keywords": [
+   "공원관리"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01894188",
   "order": "000",
   "title": "2027년 두류공원 사업장생활계폐기물 처리용역",
@@ -944,9 +967,9 @@
   "budget_text": "1억 3,959만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.08",
-  "deadline_text": "D-DAY 12.14 11:00",
+  "deadline_text": "마감 12.14 11:00",
   "open_text": "12.14 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "시설물관리, 청소 등"
   ],
@@ -1202,9 +1225,9 @@
   "budget_text": "1억 149만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.08",
-  "deadline_text": "D-DAY 12.14 10:00",
+  "deadline_text": "마감 12.14 10:00",
   "open_text": "12.14 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "임대"
   ],
@@ -2132,6 +2155,28 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01900171",
+  "order": "000",
+  "title": "안성천 생태수변공간 진입도로 개설사업 GIS DB구축 용역",
+  "org": "충청남도 아산시",
+  "phone": "041-540-2272",
+  "conditions": "재입찰 허용",
+  "budget_text": "7,362만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.14",
+  "deadline_text": "D-4 12.18 12:00",
+  "open_text": "12.18 13:00",
+  "status": "입찰중",
+  "cats": [
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01900171",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01894740",
   "order": "000",
   "title": "용역 전자입찰 공고[충주시 노후하수관로 정비사업(2단계) GISDB 구축 용역]",
@@ -2275,9 +2320,9 @@
   "budget_text": "2,818만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.08",
-  "deadline_text": "D-DAY 12.14 10:00",
+  "deadline_text": "마감 12.14 10:00",
   "open_text": "12.14 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "설계"
   ],
@@ -3921,6 +3966,29 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01901232",
+  "order": "000",
+  "title": "2027년 스마트공간정보플랫폼 유지관리",
+  "org": "경상남도 진주시",
+  "phone": "055-749-8382",
+  "conditions": "재입찰 허용",
+  "budget_text": "4,926만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.14",
+  "deadline_text": "D-4 12.18 10:00",
+  "open_text": "12.18 11:00",
+  "status": "입찰중",
+  "cats": [
+   "운영 및 유지관리",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01901232",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01900414",
   "order": "000",
   "title": "2027년 강원특별자치도 공간정보시스템 유지보수 용역",
@@ -4062,9 +4130,9 @@
   "budget_text": "1억 5,094만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.09",
-  "deadline_text": "D-DAY 12.14 15:00",
+  "deadline_text": "마감 12.14 15:00",
   "open_text": "12.14 16:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "경기도 이천시",
    "운영 및 유지관리"
@@ -4218,9 +4286,9 @@
   "budget_text": "4,100만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.08",
-  "deadline_text": "D-DAY 12.14 10:00",
+  "deadline_text": "마감 12.14 10:00",
   "open_text": "12.14 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4465,9 +4533,9 @@
   "budget_text": "3억 6,381만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.03",
-  "deadline_text": "D-DAY 12.14 10:00",
+  "deadline_text": "마감 12.14 10:00",
   "open_text": "12.14 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "울산광역시",
    "운영 및 유지관리"
@@ -4488,9 +4556,9 @@
   "budget_text": "1억 816만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.03",
-  "deadline_text": "D-DAY 12.14 10:00",
+  "deadline_text": "마감 12.14 10:00",
   "open_text": "12.14 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "서울특별시농수산식품공사",
    "운영 및 유지관리"
@@ -4579,9 +4647,9 @@
   "budget_text": "1억 5,928만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.02",
-  "deadline_text": "D-DAY 12.14 10:00",
+  "deadline_text": "마감 12.14 10:00",
   "open_text": "12.14 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "경기도 양평군",
    "운영 및 유지관리"
