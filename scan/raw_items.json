@@ -158,6 +158,29 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01907923",
+  "order": "000",
+  "title": "수원시 자율주행 DRT 서비스 고도화 및 실증사업",
+  "org": "경기도 수원시",
+  "phone": "031-5191-3250",
+  "conditions": "공동수급 허용 · 재입찰 허용 · 업종 제한 없음",
+  "budget_text": "3억 5,000만",
+  "contract": "수의계약 수의시담",
+  "posted": "26.12.16",
+  "deadline_text": "D-1 12.17 11:00",
+  "open_text": "12.17 12:00",
+  "status": "입찰중",
+  "cats": [
+   "SW 및 시스템 개발",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01907923",
+  "keywords": [
+   "자율주행"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01903722",
   "order": "000",
   "title": "2027년 화성시 자율주행 전기차 충전기 운영 및 유지관리 용역",
@@ -2271,9 +2294,9 @@
   "budget_text": "2,170만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.09",
-  "deadline_text": "D-DAY 12.16 10:00",
+  "deadline_text": "마감 12.16 10:00",
   "open_text": "12.16 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "DB구축 및 자료입력"
   ],
@@ -2445,9 +2468,9 @@
   "budget_text": "2억 7,892만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.10",
-  "deadline_text": "D-DAY 12.16 12:00",
+  "deadline_text": "마감 12.16 12:00",
   "open_text": "12.16 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타",
    "기타"
@@ -2468,9 +2491,9 @@
   "budget_text": "6억 9,832만",
   "contract": "일반경쟁 규격가격동시입찰",
   "posted": "26.12.10",
-  "deadline_text": "D-DAY 12.16 11:00",
+  "deadline_text": "마감 12.16 11:00",
   "open_text": "12.16 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "한전KDN(주)",
    "기타"
@@ -2602,9 +2625,9 @@
   "budget_text": "1억 3,793만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.08",
-  "deadline_text": "D-DAY 12.16 10:00",
+  "deadline_text": "마감 12.16 10:00",
   "open_text": "12.16 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
@@ -4434,9 +4457,9 @@
   "budget_text": "1억 5,159만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.14",
-  "deadline_text": "D-DAY 12.16 11:00",
+  "deadline_text": "마감 12.16 11:00",
   "open_text": "12.16 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "경기도 파주시",
    "운영 및 유지관리"
@@ -4567,9 +4590,9 @@
   "budget_text": "9,129만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.10",
-  "deadline_text": "D-DAY 12.16 10:00",
+  "deadline_text": "마감 12.16 10:00",
   "open_text": "12.16 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4589,9 +4612,9 @@
   "budget_text": "5,703만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.10",
-  "deadline_text": "D-DAY 12.16 10:00",
+  "deadline_text": "마감 12.16 10:00",
   "open_text": "12.16 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "DB구축 및 자료입력"
   ],
@@ -4633,9 +4656,9 @@
   "budget_text": "3,511만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.10",
-  "deadline_text": "D-DAY 12.16 14:00",
+  "deadline_text": "마감 12.16 14:00",
   "open_text": "12.16 15:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4789,9 +4812,9 @@
   "budget_text": "1억 1,667만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.08",
-  "deadline_text": "D-DAY 12.16 12:00",
+  "deadline_text": "마감 12.16 12:00",
   "open_text": "12.16 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4969,9 +4992,9 @@
   "budget_text": "1억 4,374만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.04",
-  "deadline_text": "D-DAY 12.16 10:00",
+  "deadline_text": "마감 12.16 10:00",
   "open_text": "12.16 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "시스템 운영환경 구축"
   ],
@@ -4991,9 +5014,9 @@
   "budget_text": "3억 9,522만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.04",
-  "deadline_text": "D-DAY 12.16 10:00",
+  "deadline_text": "마감 12.16 10:00",
   "open_text": "12.16 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "경기도 화성시",
    "운영 및 유지관리"
