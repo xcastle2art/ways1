@@ -167,9 +167,9 @@
   "budget_text": "4,700만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.16",
-  "deadline_text": "D-DAY 12.17 12:00",
+  "deadline_text": "마감 12.17 12:00",
   "open_text": "12.17 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "행사 기획 및 대행"
   ],
@@ -234,9 +234,9 @@
   "budget_text": "3억 5,000만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.16",
-  "deadline_text": "D-DAY 12.17 11:00",
+  "deadline_text": "마감 12.17 11:00",
   "open_text": "12.17 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "SW 및 시스템 개발"
   ],
@@ -2413,6 +2413,28 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01910791",
+  "order": "000",
+  "title": "선장면 신문리 상수도 배수지관 매설공사 GIS DB구축 용역",
+  "org": "충청남도 아산시 수도사업소",
+  "phone": "041-537-3504",
+  "conditions": "재입찰 허용",
+  "budget_text": "2,971만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.17",
+  "deadline_text": "D-6 12.23 10:00",
+  "open_text": "12.23 11:00",
+  "status": "입찰중",
+  "cats": [
+   "DB구축 및 자료입력"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01910791",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01909821",
   "order": "000",
   "title": "배봉초교, 촬영소사거리 일대 노후하수관로 정비공사 외 3건 GIS DB 구축 용역",
@@ -4286,6 +4308,30 @@
   "presignal": "https://presignal.co.kr/p/s/R26BD00301293",
   "keywords": [
    "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01910626",
+  "order": "000",
+  "title": "2027년 지도 인쇄·공급 공간정보 활용도움터 운영",
+  "org": "재공고",
+  "phone": "031-210-2626",
+  "conditions": "공동수급 허용 · 재입찰 허용",
+  "budget_text": "4억 5,000만",
+  "contract": "수의계약 수의시담",
+  "posted": "26.12.17",
+  "deadline_text": "마감 12.17 15:00",
+  "open_text": "12.17 16:00",
+  "status": "개찰대기",
+  "cats": [
+   "국토교통부 국토지리정보원",
+   "운영 및 유지관리",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01910626",
+  "keywords": [
+   "공간정보"
   ]
  },
  {
