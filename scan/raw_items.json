@@ -2487,9 +2487,9 @@
   "budget_text": "5,988만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.14",
-  "deadline_text": "D-DAY 12.18 10:00",
+  "deadline_text": "마감 12.18 10:00",
   "open_text": "12.18 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
@@ -2509,9 +2509,9 @@
   "budget_text": "7,362만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.14",
-  "deadline_text": "D-DAY 12.18 12:00",
+  "deadline_text": "마감 12.18 12:00",
   "open_text": "12.18 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -4247,6 +4247,53 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01913897",
+  "order": "000",
+  "title": "2027년 공간정보시스템 통합 유지보수용역",
+  "org": "충청북도 옥천군",
+  "phone": "043-730-3984",
+  "conditions": "재입찰 허용",
+  "budget_text": "4,040만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.18",
+  "deadline_text": "D-6 12.24 14:00",
+  "open_text": "12.24 15:00",
+  "status": "입찰중",
+  "cats": [
+   "기타",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01913897",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01913641",
+  "order": "000",
+  "title": "2027년 공간정보플랫폼 통합 유지관리 용역",
+  "org": "재공고",
+  "phone": "032-440-2454",
+  "conditions": "공동수급 허용",
+  "budget_text": "5억 6,379만",
+  "contract": "제한경쟁 협상에의한계약",
+  "posted": "26.12.18",
+  "deadline_text": "D-11 12.29 15:00",
+  "open_text": "12.29 16:00",
+  "status": "입찰중",
+  "cats": [
+   "인천광역시",
+   "운영 및 유지관리",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01913641",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01912423",
   "order": "000",
   "title": "2027년 지도 인쇄·공급 공간정보 활용도움터 운영",
@@ -4256,9 +4303,9 @@
   "budget_text": "4억 5,000만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.17",
-  "deadline_text": "D-DAY 12.18 11:00",
+  "deadline_text": "마감 12.18 11:00",
   "open_text": "12.18 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "국토교통부 국토지리정보원",
    "운영 및 유지관리"
@@ -4368,9 +4415,9 @@
   "budget_text": "2억 2,966만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.15",
-  "deadline_text": "D-DAY 12.18 12:00",
+  "deadline_text": "마감 12.18 12:00",
   "open_text": "12.18 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "제주특별자치도",
    "운영 및 유지관리"
@@ -4457,9 +4504,9 @@
   "budget_text": "1억 5,632만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.15",
-  "deadline_text": "D-DAY 12.18 11:00",
+  "deadline_text": "마감 12.18 11:00",
   "open_text": "12.18 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "경기도 의정부시",
    "운영 및 유지관리"
@@ -4480,9 +4527,9 @@
   "budget_text": "4,086만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.14",
-  "deadline_text": "D-DAY 12.18 11:00",
+  "deadline_text": "마감 12.18 11:00",
   "open_text": "12.18 12:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4502,9 +4549,9 @@
   "budget_text": "2,968만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.14",
-  "deadline_text": "D-DAY 12.18 10:00",
+  "deadline_text": "마감 12.18 10:00",
   "open_text": "12.18 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -4546,9 +4593,9 @@
   "budget_text": "6,171만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.14",
-  "deadline_text": "D-DAY 12.18 10:30",
+  "deadline_text": "마감 12.18 10:30",
   "open_text": "12.18 11:30",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4591,9 +4638,9 @@
   "budget_text": "2,239만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.14",
-  "deadline_text": "D-DAY 12.18 10:00",
+  "deadline_text": "마감 12.18 10:00",
   "open_text": "12.18 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4635,9 +4682,9 @@
   "budget_text": "4,926만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.14",
-  "deadline_text": "D-DAY 12.18 10:00",
+  "deadline_text": "마감 12.18 10:00",
   "open_text": "12.18 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -5035,9 +5082,9 @@
   "budget_text": "1억 1,770만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.07",
-  "deadline_text": "D-DAY 12.18 10:00",
+  "deadline_text": "마감 12.18 10:00",
   "open_text": "12.21 15:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "한국국토정보공사 인천경기남부지역본부",
    "운영 및 유지관리"
