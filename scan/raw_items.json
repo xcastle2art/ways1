@@ -67,6 +67,52 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01916790",
+  "order": "000",
+  "title": "[재공고] 2027년 판교 자율주행버스(판타G버스) 위탁운영 용역 입찰",
+  "org": "재공고",
+  "phone": "031-888-9008",
+  "conditions": "업종 제한 없음",
+  "budget_text": "3억 7,000만",
+  "contract": "제한경쟁 협상에의한계약",
+  "posted": "26.12.21",
+  "deadline_text": "—",
+  "open_text": "01.05 11:00",
+  "status": "입찰중",
+  "cats": [
+   "재단법인 차세대융합기술연구원",
+   "운송서비스"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01916790",
+  "keywords": [
+   "자율주행"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01916925",
+  "order": "000",
+  "title": "AX 자율주행 공동조사 차량 구축 용역",
+  "org": "재공고",
+  "phone": "02-6217-2419",
+  "conditions": "공동수급 허용",
+  "budget_text": "5억 5,500만",
+  "contract": "수의계약 수의시담",
+  "posted": "26.12.21",
+  "deadline_text": "D-DAY 12.22 18:00",
+  "open_text": "12.23 10:00",
+  "status": "입찰중",
+  "cats": [
+   "주식회사 아이리스테크놀로지",
+   "SW 및 시스템 개발"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01916925",
+  "keywords": [
+   "자율주행"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01915297",
   "order": "000",
   "title": "2027년 고양시 자율주행버스 운영 용역",
@@ -76,7 +122,7 @@
   "budget_text": "4억 8,400만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.18",
-  "deadline_text": "D-8 12.29 17:00",
+  "deadline_text": "D-7 12.29 17:00",
   "open_text": "12.29 18:00",
   "status": "입찰중",
   "cats": [
@@ -99,7 +145,7 @@
   "budget_text": "14억",
   "contract": "일반경쟁 협상에의한계약",
   "posted": "26.12.18",
-  "deadline_text": "D-8 12.29 15:00",
+  "deadline_text": "D-7 12.29 15:00",
   "open_text": "12.29 16:00",
   "status": "입찰중",
   "cats": [
@@ -122,7 +168,7 @@
   "budget_text": "8억 8,860만",
   "contract": "일반경쟁 협상에의한계약",
   "posted": "26.12.18",
-  "deadline_text": "D-9 12.30 10:00",
+  "deadline_text": "D-8 12.30 10:00",
   "open_text": "12.30 11:00",
   "status": "입찰중",
   "cats": [
@@ -190,7 +236,7 @@
   "budget_text": "3억 3,721만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.16",
-  "deadline_text": "D-16 01.06 10:00",
+  "deadline_text": "D-15 01.06 10:00",
   "open_text": "01.06 11:00",
   "status": "입찰중",
   "cats": [
@@ -234,7 +280,7 @@
   "budget_text": "2억 971만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.15",
-  "deadline_text": "D-8 12.29 16:00",
+  "deadline_text": "D-7 12.29 16:00",
   "open_text": "12.29 17:00",
   "status": "입찰중",
   "cats": [
@@ -256,7 +302,7 @@
   "budget_text": "1억 7,330만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.15",
-  "deadline_text": "D-8 12.29 16:00",
+  "deadline_text": "D-7 12.29 16:00",
   "open_text": "12.29 17:00",
   "status": "입찰중",
   "cats": [
@@ -278,7 +324,7 @@
   "budget_text": "3,500만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.14",
-  "deadline_text": "D-7 12.28 10:00",
+  "deadline_text": "D-6 12.28 10:00",
   "open_text": "12.28 11:00",
   "status": "입찰중",
   "cats": [
@@ -300,7 +346,7 @@
   "budget_text": "7억",
   "contract": "일반경쟁 협상에의한계약",
   "posted": "26.12.11",
-  "deadline_text": "D-1 12.22 10:00",
+  "deadline_text": "D-DAY 12.22 10:00",
   "open_text": "12.22 11:00",
   "status": "입찰중",
   "cats": [
@@ -323,7 +369,7 @@
   "budget_text": "5,742만",
   "contract": "일반경쟁 협상에의한계약",
   "posted": "26.12.11",
-  "deadline_text": "D-1 12.22 16:00",
+  "deadline_text": "D-DAY 12.22 16:00",
   "open_text": "12.28 11:00",
   "status": "입찰중",
   "cats": [
@@ -345,7 +391,7 @@
   "budget_text": "17억 8,000만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.10",
-  "deadline_text": "D-1 12.22 16:00",
+  "deadline_text": "D-DAY 12.22 16:00",
   "open_text": "12.22 17:00",
   "status": "입찰중",
   "cats": [
@@ -393,7 +439,7 @@
   "posted": "26.12.08",
   "deadline_text": "—",
   "open_text": "12.21 11:00",
-  "status": "입찰중",
+  "status": "유찰 참가 0",
   "cats": [
    "운송서비스"
   ],
@@ -480,7 +526,7 @@
   "budget_text": "8억 2,145만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.02",
-  "deadline_text": "D-2 12.23 10:00",
+  "deadline_text": "D-1 12.23 10:00",
   "open_text": "12.23 11:00",
   "status": "입찰중",
   "cats": [
@@ -871,6 +917,72 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01917909",
+  "order": "000",
+  "title": "삼가2지구 조성사업 공원관리사무소 통신공사 재해예방 기술지도 용역",
+  "org": "용인도시공사",
+  "phone": "031-330-3972",
+  "conditions": "재입찰 허용",
+  "budget_text": "279만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.21",
+  "deadline_text": "D-6 12.28 12:00",
+  "open_text": "12.28 13:00",
+  "status": "입찰중",
+  "cats": [
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01917909",
+  "keywords": [
+   "공원관리"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01917874",
+  "order": "000",
+  "title": "삼가2지구 조성사업 공원관리사무소 전기공사 재해예방 기술지도 용역",
+  "org": "용인도시공사",
+  "phone": "031-330-3972",
+  "conditions": "재입찰 허용",
+  "budget_text": "295만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.21",
+  "deadline_text": "D-6 12.28 12:00",
+  "open_text": "12.28 13:00",
+  "status": "입찰중",
+  "cats": [
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01917874",
+  "keywords": [
+   "공원관리"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01917790",
+  "order": "000",
+  "title": "삼가2지구 조성사업 공원관리사무소 건축공사 재해예방 기술지도 용역",
+  "org": "용인도시공사",
+  "phone": "031-330-3972",
+  "conditions": "재입찰 허용",
+  "budget_text": "429만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.21",
+  "deadline_text": "D-6 12.28 12:00",
+  "open_text": "12.28 13:00",
+  "status": "입찰중",
+  "cats": [
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01917790",
+  "keywords": [
+   "공원관리"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01910107",
   "order": "000",
   "title": "삼가2지구 조성사업 공원관리사무소 전기공사 감리용역",
@@ -880,7 +992,7 @@
   "budget_text": "6,623만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.16",
-  "deadline_text": "D-1 12.22 12:00",
+  "deadline_text": "D-DAY 12.22 12:00",
   "open_text": "12.22 13:00",
   "status": "입찰중",
   "cats": [
@@ -902,7 +1014,7 @@
   "budget_text": "2억 6,041만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.16",
-  "deadline_text": "D-8 12.29 12:00",
+  "deadline_text": "D-7 12.29 12:00",
   "open_text": "12.29 13:00",
   "status": "입찰중",
   "cats": [
@@ -924,7 +1036,7 @@
   "budget_text": "2억 4,991만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.14",
-  "deadline_text": "D-1 12.22 10:00",
+  "deadline_text": "D-DAY 12.22 10:00",
   "open_text": "12.22 11:00",
   "status": "입찰중",
   "cats": [
@@ -1152,6 +1264,29 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01917842",
+  "order": "000",
+  "title": "2027년 울산광역시 북구 공원녹지과 차량 임차 용역",
+  "org": "재공고",
+  "phone": "052-241-7308",
+  "conditions": "공동수급 허용 · 재입찰 허용",
+  "budget_text": "1억 149만",
+  "contract": "제한경쟁 적격심사제",
+  "posted": "26.12.21",
+  "deadline_text": "D-6 12.28 10:00",
+  "open_text": "12.28 11:00",
+  "status": "입찰중",
+  "cats": [
+   "울산광역시 북구",
+   "임대"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01917842",
+  "keywords": [
+   "공원녹지"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01906848",
   "order": "000",
   "title": "2040 경주시 공원녹지기본계획 전략환경영향평가 용역",
@@ -1163,7 +1298,7 @@
   "posted": "26.12.15",
   "deadline_text": "마감 12.21 10:00",
   "open_text": "12.21 11:00",
-  "status": "개찰대기",
+  "status": "재입찰 참가 0",
   "cats": [
    "기타"
   ],
@@ -1185,7 +1320,7 @@
   "posted": "26.12.15",
   "deadline_text": "마감 12.21 15:00",
   "open_text": "12.21 16:00",
-  "status": "개찰대기",
+  "status": "개찰완료 참가 339",
   "cats": [
    "시설물관리, 청소 등"
   ],
@@ -1207,7 +1342,7 @@
   "posted": "26.12.15",
   "deadline_text": "마감 12.21 15:00",
   "open_text": "12.21 16:00",
-  "status": "개찰대기",
+  "status": "개찰완료 참가 1682",
   "cats": [
    "시설물관리, 청소 등"
   ],
@@ -1229,7 +1364,7 @@
   "posted": "26.12.14",
   "deadline_text": "마감 12.21 10:00",
   "open_text": "12.21 11:00",
-  "status": "개찰대기",
+  "status": "재입찰 참가 0",
   "cats": [
    "임대"
   ],
@@ -1710,7 +1845,7 @@
   "biz_type": "SM",
   "budget_text": "6억 4,369만",
   "posted": "26.12.19",
-  "deadline_text": "D-2",
+  "deadline_text": "D-1",
   "status": "사전규격",
   "cats": [
    "SM"
@@ -1730,7 +1865,7 @@
   "biz_type": "SM",
   "budget_text": "6억 3,228만",
   "posted": "26.12.19",
-  "deadline_text": "D-2",
+  "deadline_text": "D-1",
   "status": "사전규격",
   "cats": [
    "SM"
@@ -1750,7 +1885,7 @@
   "biz_type": "SM",
   "budget_text": "2억 674만",
   "posted": "26.12.16",
-  "deadline_text": "D-DAY",
+  "deadline_text": "마감",
   "status": "사전규격",
   "cats": [
    "SM"
@@ -2113,7 +2248,7 @@
   "budget_text": "7억 7,903만",
   "contract": "일반경쟁 협상에의한계약",
   "posted": "26.12.01",
-  "deadline_text": "D-1 12.22 16:00",
+  "deadline_text": "D-DAY 12.22 16:00",
   "open_text": "12.22 17:00",
   "status": "입찰중",
   "cats": [
@@ -2155,7 +2290,7 @@
   "budget_text": "5,379만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.17",
-  "deadline_text": "D-3 12.24 10:00",
+  "deadline_text": "D-2 12.24 10:00",
   "open_text": "12.24 11:00",
   "status": "입찰중",
   "cats": [
@@ -2177,7 +2312,7 @@
   "budget_text": "2,971만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.17",
-  "deadline_text": "D-2 12.23 10:00",
+  "deadline_text": "D-1 12.23 10:00",
   "open_text": "12.23 11:00",
   "status": "입찰중",
   "cats": [
@@ -2199,7 +2334,7 @@
   "budget_text": "1억 2,467만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.16",
-  "deadline_text": "D-3 12.24 14:00",
+  "deadline_text": "D-2 12.24 14:00",
   "open_text": "12.24 15:00",
   "status": "입찰중",
   "cats": [
@@ -2221,7 +2356,7 @@
   "budget_text": "2억 54만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.15",
-  "deadline_text": "D-1 12.22 10:00",
+  "deadline_text": "D-DAY 12.22 10:00",
   "open_text": "12.22 11:00",
   "status": "입찰중",
   "cats": [
@@ -2243,7 +2378,7 @@
   "budget_text": "1억 8,186만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.15",
-  "deadline_text": "D-2 12.23 10:00",
+  "deadline_text": "D-1 12.23 10:00",
   "open_text": "12.23 11:00",
   "status": "입찰중",
   "cats": [
@@ -2355,7 +2490,7 @@
   "budget_text": "1억 9,163만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.10",
-  "deadline_text": "D-10 12.31 10:00",
+  "deadline_text": "D-9 12.31 10:00",
   "open_text": "12.31 11:00",
   "status": "입찰중",
   "cats": [
@@ -2646,7 +2781,7 @@
   "posted": "26.12.04",
   "deadline_text": "마감 12.21 15:00",
   "open_text": "12.21 16:00",
-  "status": "개찰대기",
+  "status": "개찰완료 참가 13",
   "cats": [
    "설계"
   ],
@@ -2668,7 +2803,7 @@
   "posted": "26.12.04",
   "deadline_text": "마감 12.21 14:00",
   "open_text": "12.21 15:00",
-  "status": "개찰대기",
+  "status": "개찰완료 참가 14",
   "cats": [
    "설계"
   ],
@@ -3265,7 +3400,7 @@
   "biz_type": "SI",
   "budget_text": "1억 3,480만",
   "posted": "26.12.19",
-  "deadline_text": "D-3",
+  "deadline_text": "D-2",
   "status": "사전규격",
   "cats": [
    "SI"
@@ -3717,6 +3852,95 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01918268",
+  "order": "000",
+  "title": "2027년 공간정보시스템(운영서버 등 5종) 유지관리 용역",
+  "org": "전남광주통합특별시 여수시",
+  "phone": "061-659-3183",
+  "conditions": "재입찰 허용",
+  "budget_text": "4,880만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.21",
+  "deadline_text": "D-6 12.28 12:00",
+  "open_text": "12.28 14:00",
+  "status": "입찰중",
+  "cats": [
+   "운영 및 유지관리"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01918268",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01917934",
+  "order": "000",
+  "title": "2027년 공간정보시스템 통합 유지관리 용역",
+  "org": "경상북도 영주시",
+  "phone": "054-639-6503",
+  "conditions": "재입찰 허용",
+  "budget_text": "4,500만",
+  "contract": "수의계약 소액수의견적",
+  "posted": "26.12.21",
+  "deadline_text": "D-6 12.28 10:00",
+  "open_text": "12.28 11:00",
+  "status": "입찰중",
+  "cats": [
+   "운영 및 유지관리"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01917934",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01917492",
+  "order": "000",
+  "title": "2027년 지도 인쇄·공급 공간정보 활용도움터 운영",
+  "org": "재공고",
+  "phone": "031-210-2626",
+  "conditions": "공동수급 허용 · 재입찰 허용",
+  "budget_text": "4억 5,000만",
+  "contract": "수의계약 수의시담",
+  "posted": "26.12.21",
+  "deadline_text": "D-DAY 12.22 11:00",
+  "open_text": "12.22 12:00",
+  "status": "입찰중",
+  "cats": [
+   "국토교통부 국토지리정보원",
+   "운영 및 유지관리"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01917492",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01916830",
+  "order": "000",
+  "title": "2026-7년 Q-DEEP 타지키스탄 사업 성과관리 및 공간정보 구축 시스템 설계 용역",
+  "org": "한국항공우주연구원",
+  "phone": "042-860-2614",
+  "conditions": "—",
+  "budget_text": "7,820만",
+  "contract": "제한경쟁 규격가격동시입찰",
+  "posted": "26.12.21",
+  "deadline_text": "D-14 01.05 10:00",
+  "open_text": "01.05 11:00",
+  "status": "입찰중",
+  "cats": [
+   "학술연구서비스"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01916830",
+  "keywords": [
+   "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01914217",
   "order": "000",
   "title": "2027년 공간정보통합플랫폼 응용SW 유지관리 용역",
@@ -3726,7 +3950,7 @@
   "budget_text": "4,600만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.18",
-  "deadline_text": "D-3 12.24 12:00",
+  "deadline_text": "D-2 12.24 12:00",
   "open_text": "12.24 14:00",
   "status": "입찰중",
   "cats": [
@@ -3748,7 +3972,7 @@
   "budget_text": "4,040만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.18",
-  "deadline_text": "D-3 12.24 14:00",
+  "deadline_text": "D-2 12.24 14:00",
   "open_text": "12.24 15:00",
   "status": "입찰중",
   "cats": [
@@ -3770,7 +3994,7 @@
   "budget_text": "5억 6,379만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.18",
-  "deadline_text": "D-8 12.29 15:00",
+  "deadline_text": "D-7 12.29 15:00",
   "open_text": "12.29 16:00",
   "status": "입찰중",
   "cats": [
@@ -3795,7 +4019,7 @@
   "posted": "26.12.17",
   "deadline_text": "마감 12.18 11:00",
   "open_text": "12.18 12:00",
-  "status": "개찰대기",
+  "status": "유찰 참가 0",
   "cats": [
    "국토교통부 국토지리정보원",
    "운영 및 유지관리"
@@ -3861,7 +4085,7 @@
   "budget_text": "6,500만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.16",
-  "deadline_text": "D-1 12.22 10:00",
+  "deadline_text": "D-DAY 12.22 10:00",
   "open_text": "12.22 11:00",
   "status": "입찰중",
   "cats": [
@@ -3928,7 +4152,7 @@
   "budget_text": "8,600만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.15",
-  "deadline_text": "D-1 12.22 14:00",
+  "deadline_text": "D-DAY 12.22 14:00",
   "open_text": "12.22 15:00",
   "status": "입찰중",
   "cats": [
@@ -3952,7 +4176,7 @@
   "posted": "26.12.15",
   "deadline_text": "마감 12.21 10:00",
   "open_text": "12.21 11:00",
-  "status": "개찰대기",
+  "status": "개찰완료 참가 5",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4039,7 +4263,7 @@
   "budget_text": "1억 1,003만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.14",
-  "deadline_text": "D-1 12.22 10:00",
+  "deadline_text": "D-DAY 12.22 10:00",
   "open_text": "12.22 11:00",
   "status": "입찰중",
   "cats": [
@@ -4172,7 +4396,7 @@
   "budget_text": "1억 4,091만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.13",
-  "deadline_text": "D-3 12.24 18:00",
+  "deadline_text": "D-2 12.24 18:00",
   "open_text": "12.24 19:00",
   "status": "입찰중",
   "cats": [
@@ -4196,7 +4420,7 @@
   "posted": "26.12.11",
   "deadline_text": "마감 12.21 10:00",
   "open_text": "12.21 11:00",
-  "status": "개찰대기",
+  "status": "개찰완료 참가 2",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -4260,7 +4484,7 @@
   "budget_text": "3억",
   "contract": "일반경쟁 협상에의한계약",
   "posted": "26.12.10",
-  "deadline_text": "D-30 01.20 14:00",
+  "deadline_text": "D-29 01.20 14:00",
   "open_text": "01.20 15:00",
   "status": "입찰중",
   "cats": [
@@ -4327,7 +4551,7 @@
   "budget_text": "4,000만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.09",
-  "deadline_text": "D-3 12.24 10:00",
+  "deadline_text": "D-2 12.24 10:00",
   "open_text": "12.24 11:00",
   "status": "입찰중",
   "cats": [
@@ -4482,7 +4706,7 @@
   "budget_text": "35억 5,809만",
   "contract": "일반경쟁 협상에의한계약",
   "posted": "26.12.08",
-  "deadline_text": "D-1 12.22 10:00",
+  "deadline_text": "D-DAY 12.22 10:00",
   "open_text": "12.22 11:00",
   "status": "입찰중",
   "cats": [
@@ -4552,7 +4776,7 @@
   "posted": "26.12.07",
   "deadline_text": "마감 12.18 10:00",
   "open_text": "12.21 15:00",
-  "status": "개찰대기",
+  "status": "개찰완료 참가 2",
   "cats": [
    "한국국토정보공사 인천경기남부지역본부",
    "운영 및 유지관리"
@@ -4620,7 +4844,7 @@
   "posted": "26.12.04",
   "deadline_text": "마감 12.16 10:00",
   "open_text": "12.16 11:00",
-  "status": "개찰대기",
+  "status": "개찰완료 참가 2",
   "cats": [
    "시스템 운영환경 구축"
   ],
@@ -5111,7 +5335,7 @@
   "budget_text": "5억 3,736만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.11.25",
-  "deadline_text": "D-1 12.22 10:00",
+  "deadline_text": "D-DAY 12.22 10:00",
   "open_text": "12.22 11:00",
   "status": "입찰중",
   "cats": [
@@ -5711,28 +5935,5 @@
   ],
   "presignal": "https://presignal.co.kr/p/R26BK01845358",
   "keywords": []
- },
- {
-  "kind": "bid",
-  "no": "R26BK01917492",
-  "order": "000",
-  "title": "2027년 지도 인쇄·공급 공간정보 활용도움터 운영",
-  "org": "국토교통부 국토지리정보원",
-  "phone": "",
-  "conditions": "공동수급 허용 · 재입찰 허용",
-  "budget_text": "4억 5,000만",
-  "contract": "수의계약 수의시담",
-  "posted": "26.12.21",
-  "deadline_text": "12.22 11:00",
-  "open_text": "12.22 12:00",
-  "status": "입찰중",
-  "cats": [
-   "국토교통부 국토지리정보원",
-   "운영 및 유지관리"
-  ],
-  "presignal": "",
-  "keywords": [
-   "공간정보"
-  ]
  }
 ]
