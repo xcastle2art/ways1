@@ -67,6 +67,29 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01921344",
+  "order": "000",
+  "title": "전남광주 자율주행 전기차 충전시설 전문 운영관리 용역",
+  "org": "(재)광주미래차모빌리티진흥원",
+  "phone": "062-960-9518",
+  "conditions": "공동수급 허용",
+  "budget_text": "5,742만",
+  "contract": "일반경쟁 협상에의한계약",
+  "posted": "26.12.23",
+  "deadline_text": "D-12 01.04 16:00",
+  "open_text": "01.07 11:00",
+  "status": "입찰중",
+  "cats": [
+   "사업장 위탁",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01921344",
+  "keywords": [
+   "자율주행"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01915000",
   "order": "001",
   "title": "익산시 자율주행차량 제작 및 서비스 실증 용역(2차)",
@@ -526,9 +549,9 @@
   "budget_text": "8억 2,145만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.02",
-  "deadline_text": "D-DAY 12.23 10:00",
+  "deadline_text": "마감 12.23 10:00",
   "open_text": "12.23 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -1260,6 +1283,29 @@
   "presignal": "https://presignal.co.kr/p/s/R26BD00311097",
   "keywords": [
    "공원관리"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01921101",
+  "order": "000",
+  "title": "2027년도 동탄호수공원 청소관리용역",
+  "org": "경기도 화성시 공원녹지사업소",
+  "phone": "031-5189-6231",
+  "conditions": "재입찰 허용",
+  "budget_text": "9억 9,500만",
+  "contract": "수의계약 수의시담",
+  "posted": "26.12.23",
+  "deadline_text": "마감 12.23 12:00",
+  "open_text": "12.23 13:00",
+  "status": "개찰대기",
+  "cats": [
+   "시설물관리, 청소 등",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01921101",
+  "keywords": [
+   "공원녹지"
   ]
  },
  {
@@ -2334,9 +2380,9 @@
   "budget_text": "2,971만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.17",
-  "deadline_text": "D-DAY 12.23 10:00",
+  "deadline_text": "마감 12.23 10:00",
   "open_text": "12.23 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "DB구축 및 자료입력"
   ],
@@ -2400,9 +2446,9 @@
   "budget_text": "1억 8,186만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.15",
-  "deadline_text": "D-DAY 12.23 10:00",
+  "deadline_text": "마감 12.23 10:00",
   "open_text": "12.23 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
