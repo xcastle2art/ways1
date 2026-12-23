@@ -1,0 +1,56 @@
+토지적성평가 bid 0 2
+토지적성평가 prespec 0 1
+재해취약성 bid 0 1
+재해취약성 prespec 0 0
+연속도면 bid 0 0
+연속도면 prespec 0 0
+용도지역지구 bid 0 0
+용도지역지구 prespec 0 0
+자율주행 bid 0 20
+자율주행 bid 1 9
+자율주행 prespec 0 10
+자율주행 prespec 1 10
+자율주행 prespec 2 10
+자율주행 prespec 3 10
+자율주행 prespec 4 10
+정밀지도 bid 0 0
+정밀지도 prespec 0 0
+공원관리 bid 0 13
+공원관리 bid 1 13
+공원관리 bid 2 13
+공원관리 bid 3 13
+공원관리 bid 4 13
+공원관리 prespec 0 3
+공원녹지 bid 0 20
+공원녹지 bid 1 7
+공원녹지 prespec 0 19
+공원녹지 prespec 1 19
+공원녹지 prespec 2 19
+공원녹지 prespec 3 19
+공원녹지 prespec 4 19
+도보뷰 bid 0 0
+도보뷰 prespec 0 0
+도보네트워크 bid 0 0
+도보네트워크 prespec 0 0
+도로대장 bid 0 2
+도로대장 prespec 0 1
+GIS DB bid 0 20
+GIS DB bid 1 20
+GIS DB bid 2 10
+GIS DB bid 3 10
+GIS DB bid 4 10
+GIS DB prespec 0 20
+GIS DB prespec 1 3
+공간정보 bid 0 20
+공간정보 bid 1 20
+공간정보 bid 2 20
+공간정보 bid 3 15
+공간정보 bid 4 15
+공간정보 prespec 0 14
+공간정보 prespec 1 14
+공간정보 prespec 2 14
+공간정보 prespec 3 14
+공간정보 prespec 4 14
+라이다 bid 0 4
+라이다 prespec 0 2
+total unique: 274 bids: 201 prespec: 73
