@@ -739,6 +739,26 @@
  },
  {
   "kind": "prespec",
+  "no": "R26BD00319660",
+  "order": "000",
+  "title": "자율주행실험도시(K-City) 통합관제시스템 유지관리 용역",
+  "org": "한국교통안전공단 자동차안전연구원",
+  "owner": "손문주",
+  "biz_type": "SM",
+  "budget_text": "9억 9,336만",
+  "posted": "26.12.24",
+  "deadline_text": "D-5",
+  "status": "사전규격",
+  "cats": [
+   "SM"
+  ],
+  "presignal": "https://presignal.co.kr/p/s/R26BD00319660",
+  "keywords": [
+   "자율주행"
+  ]
+ },
+ {
+  "kind": "prespec",
   "no": "R26BD00319498",
   "order": "000",
   "title": "교육용 원격주행 및 자율주행 통합관제 시스템 개발 용역",
@@ -1275,9 +1295,9 @@
   "budget_text": "2억 4,686만",
   "contract": "수의계약 수의시담",
   "posted": "26.12.23",
-  "deadline_text": "D-DAY 12.24 12:00",
+  "deadline_text": "마감 12.24 12:00",
   "open_text": "12.24 13:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "시설물관리, 청소 등"
   ],
@@ -2105,6 +2125,29 @@
  },
  {
   "kind": "bid",
+  "no": "R26BK01923489",
+  "order": "000",
+  "title": "[수의시담]송변전 운영 및 GIS DB 관리 인력지원",
+  "org": "재공고",
+  "phone": "061-931-6863",
+  "conditions": "재입찰 허용",
+  "budget_text": "6억 9,832만",
+  "contract": "수의계약 수의시담",
+  "posted": "26.12.24",
+  "deadline_text": "마감 12.24 14:00",
+  "open_text": "12.24 15:00",
+  "status": "개찰대기",
+  "cats": [
+   "한전KDN(주)",
+   "기타"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01923489",
+  "keywords": [
+   "GIS DB"
+  ]
+ },
+ {
+  "kind": "bid",
   "no": "R26BK01919407",
   "order": "000",
   "title": "2027년 하수관로(우수) GIS DB 수시측량 연간단가용역",
@@ -2136,9 +2179,9 @@
   "budget_text": "5,379만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.17",
-  "deadline_text": "D-DAY 12.24 10:00",
+  "deadline_text": "마감 12.24 10:00",
   "open_text": "12.24 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -2180,9 +2223,9 @@
   "budget_text": "1억 2,467만",
   "contract": "제한경쟁 적격심사제",
   "posted": "26.12.16",
-  "deadline_text": "D-DAY 12.24 14:00",
+  "deadline_text": "마감 12.24 14:00",
   "open_text": "12.24 15:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "측량"
   ],
@@ -3863,9 +3906,9 @@
   "budget_text": "4,600만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.18",
-  "deadline_text": "D-DAY 12.24 12:00",
+  "deadline_text": "마감 12.24 12:00",
   "open_text": "12.24 14:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -3885,9 +3928,9 @@
   "budget_text": "4,040만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.18",
-  "deadline_text": "D-DAY 12.24 14:00",
+  "deadline_text": "마감 12.24 14:00",
   "open_text": "12.24 15:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "기타"
   ],
@@ -4464,9 +4507,9 @@
   "budget_text": "4,000만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.09",
-  "deadline_text": "D-DAY 12.24 10:00",
+  "deadline_text": "마감 12.24 10:00",
   "open_text": "12.24 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
