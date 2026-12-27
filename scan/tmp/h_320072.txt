@@ -1,0 +1,21 @@
+HTTP/1.1 200 OK
+date: Sat, 26 Dec 2026 23:55:51 GMT
+content-type: application/octet-stream
+content-length: 279617
+expires: 0
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+set-cookie: JSESSIONID=MDYwY2VmYmYtMTRiMC00MjJjLWFiOTEtMGQyMmNkYTI4ZmJh; Path=/; Secure; HttpOnly; SameSite=Lax
+set-cookie: WHATAP=x992gijktbdat; path=/; Max-Age=2147483647; Expires=Fri, 14-Jan-2095 03:09:58 GMT
+set-cookie: XTVID=A2612270855511376; path=/; domain=g2b.go.kr; Max-Age=315360000; Expires=Tue, 23-Dec-2036 23:55:51 GMT
+x-xss-protection: 1; mode=block
+pragma: no-cache
+x-frame-options: SAMEORIGIN
+content-disposition: attachment;filename=2.%EC%A0%9C%EC%95%88%EC%9A%94%EC%B2%AD%EC%84%9C%28%EB%94%94%EC%A7%80%ED%84%B8%20%ED%8A%B8%EC%9C%88%EA%B5%AD%ED%86%A0%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20AX%20ISP%29.hwpx;
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000 ; includeSubDomains
+vary: Origin
+access-control-allow-origin: *
+x-txid: 4a601760-d290-4382-8ab5-51ee1edc9ade
+x-kong-upstream-latency: 29
+x-kong-proxy-latency: 1
+
