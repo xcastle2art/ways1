@@ -1,0 +1,6 @@
+  retry getBidPblancListInfoChgHstryServc02 1 URLError
+  retry getBidPblancListInfoChgHstryServc02 1 URLError
+  retry getBidPblancListInfoChgHstryServc02 1 URLError
+  retry getBidPblancListInfoChgHstryServc02 1 URLError
+  bad None
+[A] chg servc: 0/0
