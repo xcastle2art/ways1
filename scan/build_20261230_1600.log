@@ -1,0 +1,4 @@
+items 147 excluded 93 {'total': 147, 'bids': 120, 'prespec': 27, 'opened': 68, 'failed': 32, 'attachments': 88, 'provinces': 18, 'urgent': 2, 'open_bids': 13, 'open_prespec': 3, 'won_possible': 45, 'won_conditional': 1}
+[('전국', 33), ('경기', 32), ('강원', 11), ('전남', 10), ('경북', 9), ('충남', 9), ('경남', 8), ('대전', 5), ('울산', 5), ('전북', 5), ('인천', 4), ('광주', 3), ('부산', 3), ('대구', 3), ('충북', 3), ('제주', 2), ('세종', 1), ('서울', 1)]
+prespec with attachments 0
+urgent 2
