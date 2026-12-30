@@ -648,8 +648,8 @@
   {
    "code": "경기",
    "name": "경기",
-   "count": 31,
-   "bids": 24,
+   "count": 32,
+   "bids": 25,
    "prespec": 7,
    "urgent": 1
   },
@@ -766,7 +766,7 @@
   },
   {
    "keyword": "공간정보",
-   "bids": 74,
+   "bids": 75,
    "prespec": 14
   }
  ],
@@ -24787,16 +24787,113 @@
     "quant_unknown_count": 0,
     "quant": null
    }
+  },
+  {
+   "id": "b-R26BK01926357",
+   "kind": "bid",
+   "title": "2027년 공간정보 소프트웨어 연간 라이선스",
+   "no": "R26BK01926357",
+   "order": "000",
+   "org": "경기도 광주시",
+   "region": "경기",
+   "sido": "경기",
+   "region_detail": "경기도 광주시",
+   "posted": "2026-12-29T00:00+09:00",
+   "posted_label": "12-29",
+   "deadline": "2026-12-29T11:00+09:00",
+   "deadline_label": "2026-12-29(화) 11:00",
+   "deadline_short": "12.29(화) 11:00",
+   "deadline_kind": "입찰 마감",
+   "deadline_note": null,
+   "open_at": "2026-12-29T12:00+09:00",
+   "open_label": "12.29 12:00",
+   "status": "개찰완료",
+   "progress": null,
+   "budget": 76230000,
+   "budget_text": "7,623만",
+   "price_est": null,
+   "base_amount": null,
+   "lowest_rate": null,
+   "contract": "수의계약 수의시담",
+   "biz": "물품",
+   "conditions": "공동수급 불허",
+   "region_limit": null,
+   "industry_limit": null,
+   "attachments": [],
+   "qna": {
+    "state": "unknown",
+    "summary": "나라장터 사전규격 의견등록(질의·답변)은 로그인 후 상세에서 확인할 수 있어 수집 사이트에 공개되지 않았습니다.",
+    "items": []
+   },
+   "result": {
+    "state": "opened",
+    "participants": 1,
+    "note": "개찰완료 — 12-29 11:00 마감·13:49:07 개찰완료. **참가 1곳 · ㈜한국에스리 76,230,000원(100%)**(OpenAPI 낙찰정보 물품서비스 getOpengResultListInfoThng·12-30 09:00). **물품(융복합지도소프트웨어) 공고** — OpenAPI 용역서비스 조회에서 누락되던 건으로 물품 오퍼레이션에서 확인. 2027년 공간정보 소프트웨어 연간 라이선스(경기도 광주시 스마트도시과·배정 76,230,000원·추정 69,300,000원·전자시담·수의계약)"
+   },
+   "links": {
+    "g2b": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926357&bidPbancOrd=000",
+    "g2b_kind": "입찰공고 상세",
+    "presignal": "https://presignal.co.kr/p/R26BK01926357",
+    "data00": "https://work.00data.kr/projects/R26BK01926357"
+   },
+   "keywords": [
+    "공간정보"
+   ],
+   "note": "★**2027년 공간정보 소프트웨어 연간 라이선스**(경기도 광주시 스마트도시과 031-760-5617·담당 정지영·참조 스마트도시과-1529, 12-29 09:02 게시) — **수의계약·수의시담(전자시담·단일예가)**, 배정 76,230,000원·추정 69,300,000원(VAT 6,930,000), **입찰 12-29 11:00 마감·12:00 개찰**. 공동수급 불허. 과업지시서 hwpx 1건. 공간정보 키워드 — OpenAPI 스윕 확인·presignal 미색인 수동 편입. **물품 공고라 OpenAPI 용역서비스에서 결과가 조회되지 않았고, 12-30 09:00 물품서비스(getOpengResultListInfoThng)에서 개찰완료 확인 — 참가 1 · ㈜한국에스리 76,230,000원(100%)·13:49:07**.",
+   "owner": "",
+   "elig": {
+    "verdict": "요건미확인",
+    "reasons": [
+     "공고문·메타에서 입찰참가자격 업종을 확인하지 못함"
+    ],
+    "req": {
+     "industries": [],
+     "region": [],
+     "consortium": "불허",
+     "extras": [],
+     "sources": [],
+     "parsed": false
+    },
+    "eligibility_count": 0,
+    "eligible_count": 0,
+    "complement_count": 0,
+    "eligible": [],
+    "near_count": 0,
+    "near": [],
+    "qual_only_count": 0,
+    "qual_only": [],
+    "quant_unknown_count": 0,
+    "quant": {
+     "state": "unparsed",
+     "status": "no_attachment",
+     "kind": "소액수의",
+     "total": null,
+     "items": [],
+     "perf": null,
+     "people": null,
+     "region": null,
+     "credit": null,
+     "sources": [],
+     "region_local": null,
+     "counts": {
+      "fit": 0,
+      "near": 0,
+      "low": 0,
+      "unknown": 141,
+      "cap": 0
+     }
+    }
+   }
   }
  ],
  "eligibility": {
-  "items": 146,
+  "items": 147,
   "parsed": 115,
   "verdicts": {
    "가능": 58,
    "조건부": 1,
    "불가": 48,
-   "요건미확인": 39
+   "요건미확인": 40
   },
   "requirement_sources": {
    "field": 107,
@@ -24806,7 +24903,7 @@
   "quant": {
    "fit": 2,
    "parsed_out": 17,
-   "unparsed": 100
+   "unparsed": 101
   },
   "quant_fit_items": 2,
   "profiles": 141
@@ -29106,10 +29203,10 @@
   ]
  },
  "counts": {
-  "total": 146,
-  "bids": 119,
+  "total": 147,
+  "bids": 120,
   "prespec": 27,
-  "opened": 64,
+  "opened": 65,
   "failed": 32,
   "attachments": 88,
   "provinces": 18,

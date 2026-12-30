@@ -5215,5 +5215,28 @@
   "keywords": [
    "라이다"
   ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01926357",
+  "order": "000",
+  "title": "2027년 공간정보 소프트웨어 연간 라이선스",
+  "org": "경기도 광주시",
+  "phone": "031-760-5617",
+  "conditions": "공동수급 불허",
+  "budget_text": "7,623만",
+  "contract": "수의계약 수의시담",
+  "posted": "26.12.29",
+  "deadline_text": "마감 12.29 11:00",
+  "open_text": "12.29 12:00",
+  "status": "개찰완료 참가 1",
+  "cats": [
+   "스마트도시과",
+   "융복합지도소프트웨어"
+  ],
+  "presignal": "https://presignal.co.kr/p/R26BK01926357",
+  "keywords": [
+   "공간정보"
+  ]
  }
 ]
