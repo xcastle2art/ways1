@@ -1,0 +1,964 @@
+[A] chg servc: 1/1
+    R26BK01901034 000 None |  | 
+[A] chg cnstwk: 0/0
+[A] chg thng: 0/0
+[A2] bid sweep servc: 314/314
+[A2] bid sweep cnstwk: 155/155
+[A2] bid sweep thng: 88/88
+   GRAND 557
+   HIT servc R26BK01930170-000 | 2026-12-30 16:07:47 | 2027년 이천시 디지털 트윈 플랫폼 유지보수 용역 | 조달청 서울지방조달청 | 2027-01-12 10:00:00 |  | hits= loose= extra=디지털 트윈
+   HIT servc R26BK01930652-000 | 2026-12-30 16:37:25 | (26G060-H)국방 소형드론 경량화 암호모듈 적용실증 | 국방부 국군재정관리단 | 2027-01-20 10:00:00 |  | hits= loose= extra=드론
+   HIT servc R26BK01931178-000 | 2026-12-30 20:33:52 | 항만모빌리티 교육용 원격주행 및 자율주행 통합관제 시스템 개발 용역 | 인제대학교 산학협력단 |  |  | hits=자율주행 loose= extra=
+   HIT servc R26BK01931242-000 | 2026-12-30 21:01:56 | 2027년 화성시 자율주행 전기차 충전기 운영 및 유지관리 용역 | 경기도 화성시 | 2027-01-12 16:00:00 |  | hits=자율주행 loose= extra=
+   HIT servc R26BK01931247-000 | 2026-12-30 21:08:55 | 화성시 자율주행 서비스 지원 인프라 운영 및 유지관리 용역 | 경기도 화성시 | 2027-01-12 16:00:00 |  | hits=자율주행 loose= extra=
+   HIT servc R26BK01920841-001 | 2026-12-30 21:11:21 | 2027년도 강릉시 음식물류폐기물 민간대행 처리 용역 | 강원특별자치도 강릉시 | 2026-12-28 10:00:00 |  | hits= loose= extra=강릉
+   HIT servc R26BK01931242-001 | 2026-12-30 21:14:31 | 2027년 화성시 자율주행 전기차 충전기 운영 및 유지관리 용역 | 경기도 화성시 | 2027-01-12 16:00:00 |  | hits=자율주행 loose= extra=
+   HIT servc R26BK01931251-000 | 2026-12-30 22:13:48 | 2027년도 강릉시 음식물류폐기물 민간대행 처리 용역 | 강원특별자치도 강릉시 | 2027-01-05 10:00:00 |  | hits= loose= extra=강릉
+   HIT servc R26BK01931296-000 | 2026-12-30 23:02:37 | 2027년도 우주항공사이버안전세터 도입 장비 통합 유지보수 | 한국과학기술정보연구원 | 2026-12-31 10:30:00 |  | hits= loose= extra=항공
+   HIT servc R26BK01929120-001 | 2026-12-30 16:24:00 | 국방미래항공연구센터 구축사업 전략환경영향평가용역 | 국방과학연구소 | 2027-01-26 10:00:00 |  | hits= loose= extra=항공
+   HIT servc R26BK01930767-000 | 2026-12-30 16:27:53 | 국방미래항공연구센터 구축사업 전략환경영향평가용역 | 국방과학연구소 | 2027-01-26 10:00:00 |  | hits= loose= extra=항공
+   HIT servc R26BK01929240-000 | 2026-12-30 16:50:55 | 북부처리분구(팔달동 일원 외) 우오수분류화공사 GIS DB구축 용역 | 대구광역시 북구 | 2027-01-07 10:00:00 |  | hits=GIS DB loose=GIS extra=
+   HIT servc R26BK01930816-000 | 2026-12-30 16:51:56 | 2027년 JPDC 공공주택 유지보수공사(3권역) 건설재해예방 기술지도 용역 | 제주특별자치도개발공사 | 2027-01-06 10:00:00 |  | hits= loose= extra=지도
+   HIT servc R26BK01930784-000 | 2026-12-30 17:34:22 | 경남경찰청 항공대 이전 신축 건설사업관리 용역 | 조달청 | 2027-01-26 10:00:00 |  | hits= loose= extra=항공
+   HIT servc R26BK01931036-000 | 2026-12-30 18:35:05 | [기술용역 수의계약 안내공고] (가칭)오등봉초등학교(지원동) 신축 전기·정보통신·소방공사 건설재해예방 기술지도용역 | 제주특별자치도교육청 | 2027-01-06 10:00:00 |  | hits= loose= extra=지도
+   HIT servc R26BK01931338-000 | 2026-12-31 00:20:20 | 강릉시 도시바람길숲 조성사업 기본 및 실시설계용역 | 강원특별자치도 강릉시 |  |  | hits= loose= extra=강릉
+   HIT cnstwk R26BK01930056-000 | 2026-12-30 17:34:58 | 성일정보고등학교 뷰티스마트케어과 실습실 조성공사(건축) | 경기도교육청 성일정보고등학교 | 2027-01-06 10:00:00 |  | hits= loose= extra=스마트
+   HIT cnstwk R26BK01930310-000 | 2026-12-30 17:43:49 | 성일정보고등학교 뷰티스마트케어과 실습실 조성 전기 공사 | 경기도교육청 성일정보고등학교 | 2027-01-06 10:00:00 |  | hits= loose= extra=스마트
+   HIT cnstwk R26BK01930900-000 | 2026-12-30 17:54:22 | 만리포고등학교 그린스마트미래학교 석면텍스 철거공사 | 충청남도교육청 충청남도태안교육지원청 | 2027-01-08 14:00:00 |  | hits= loose= extra=스마트
+   HIT cnstwk R26BK01931285-000 | 2026-12-30 22:24:36 | 지족항 친환경 다목적 행정지도선 계류용 부잔교 설치공사 | 경상남도 남해군 | 2027-01-06 10:00:00 |  | hits= loose= extra=지도
+   HIT cnstwk R26BK01925636-000 | 2026-12-31 08:27:17 | 세종특별자치시교육청 특수교육지원센터 교육 지원공간 정보통신공사 수의계약 안내 공고 | 세종특별자치시교육청 | 2027-01-11 10:00:00 |  | hits=공간정보 loose= extra=
+   HIT thng R26BK01930950-000 | 2026-12-30 17:43:58 | 2027년도 기술지도선(경남891호) 유류구매 단가계약 | 경상남도 | 2027-01-07 10:00:00 |  | hits= loose= extra=지도
+   HIT thng R26BK01930877-000 | 2026-12-30 18:00:36 | 서남권공유대학사업 건설플랜트드론과/ 특수통신전기드론과 실험실습소모품 구입(과학재료) | 전남과학대학교 산학협력단 | 2027-01-07 14:00:00 |  | hits= loose= extra=드론
+   HIT thng R26BK01928894-000 | 2026-12-30 18:03:25 | 가창 용계리 국지도 방음벽 경관개선 사업 공사 관급자재 구매-루버 방음벽 | 대구광역시 달성군 | 2026-12-31 10:00:00 |  | hits= loose= extra=지도
+   HIT thng R26BK01931187-000 | 2026-12-30 20:12:24 | [국립대학육성사업] 미래형 인재양성 교육을 위한 인프라 구축 기자재 구입(스마트 풀리 등 3종) | 국립경국대학교 | 2027-01-06 10:00:00 |  | hits= loose= extra=스마트
+   HIT thng R26BK01931190-000 | 2026-12-30 21:16:00 | 2027년 해양수산과학원 고흥지원 기술지도선 바다사랑호 유류구매 단가계약 | 전남광주통합특별시 해양수산과학원 | 2027-01-06 10:00:00 |  | hits= loose= extra=지도
+   HIT thng R26BK01931332-000 | 2026-12-31 00:46:00 | [스마트 물류시스템 전환 지원사업(1차)] ESL 스마트랙 시스템 구매 및 설치 | 쿨스엔씨주식회사 | 2027-01-08 10:00:00 |  | hits= loose= extra=스마트
+[B] R26BK01924067-000 (servc) — 없음
+[B] R26BK01892776-000 (servc) — 없음
+[B] R26BK01913641-000 (servc) — 없음
+[B] R26BK01915000-001 (servc) — 없음
+[B] R26BK01909453-000 (servc) — 없음
+[B] R26BK01892011-000 (servc) — 없음
+[B] R26BK01903193-000 (servc) — 없음
+[B] R26BK01931242-001 (servc) — 없음
+[B] R26BK01931247-000 (servc) — 없음
+[B] R26BK01931178-000 (servc) — 없음
+[B] R26BK01929240-000 (servc) — 없음
+[B] R26BK01914889-000 (servc) — 없음
+[B] R26BK01924812-000 (servc) — 없음
+[B] R26BK01924812-001 (servc) — 없음
+[B] R26BK01924941-000 (servc) — 없음
+[B] R26BK01925774-000 (servc) — 없음
+[B] R26BK01927063-000 (servc) — 없음
+[B] R26BK01927212-000 (servc) — 없음
+[B] R26BK01916582-000 (servc) — 없음
+[B] R26BK01916582-001 (servc) — 없음
+[B] R26BK01840743-000 (servc) — 없음
+[B] R26BK01842043-000 (servc) — 없음
+[B] R26BK01928571-000 (servc) — 없음
+[B] R26BK01928023-000 (servc) — 없음
+[B] R26BK01928279-000 (servc) — 없음
+[B] R26BK01927519-000 (servc) — 없음
+[B] R26BK01916830-000 (servc) — 없음
+[B] R26BK01916790-000 (servc) — 없음
+[B] R26BK01922379-000 (servc) — 없음
+[B] R26BK01921344-000 (servc) — 없음
+[B] R26BK01924576-000 (servc) — 없음
+[B] R26BK01908863-000 (servc) — 없음
+[B] R26BK01921120-000 (servc) — 없음
+[B] R26BK01924110-000 (servc) — 없음
+[B] R26BK01896358-000 (servc) — 없음
+[B] R26BK01909456-000 (servc) | 유찰 | 단독응찰 | 참가 0 |  | 2027년 국토이용정보 통합플랫폼(KLIP) 운영 및 유지관리 용역 | 2026-12-28 18:06:16
+[B] R26BK01899593-000 (servc) | 유찰 | 단일응찰 | 참가 0 |  | 2027년 국토이용정보 통합플랫폼(KLIP) 운영지원 용역 | 2026-12-29 14:20:59
+[B] R26BK01903722-000 (servc) | 유찰 | 단독응찰 | 참가 0 |  | 2027년 화성시 자율주행 전기차 충전기 운영 및 유지관리 용역 | 2026-12-29 17:11:51
+[B] R26BK01903775-000 (servc) | 유찰 | 단독응찰 | 참가 0 |  | 화성시 자율주행 서비스 지원 인프라 운영 및 유지관리 용역 | 2026-12-29 17:33:09
+[B] R26BK01915297-000 (servc) | 유찰 | 단독응찰 | 참가 0 |  | 2027년 고양시 자율주행버스 운영 용역 | 2026-12-29 20:21:24
+[B] R26BK01870920-000 (servc) — 없음
+[B] R26BK01888919-000 (servc) — 없음
+[B] R26BK01876197-000 (servc) | 유찰 | 단독응찰 | 참가 0 |  | 가락시장 공간정보 경량화 및 Map 서비스 구축 | 2026-12-14 11:04:00
+[B] R26BK01926357-000 (thng) | 개찰완료 |  | 참가 1 | 주식회사 한국에스리^1208796816^윤리차드케이^76230000^100 | 2027년 공간정보 소프트웨어 연간 라이선스 | 2026-12-29 13:49:07
+[C] openg sweep servc: 247/247
+   C-hit servc R26BK01929036 000 None | 2027년 국토위성센터 운영 지원 | 개찰완료  1 공간정보산업진흥원^1868200033^김택진^375000000^100 2026-12-30 16:03:52
+   C-hit servc R26BK01920879 000 None | 대구불로초등학교 화장실 대수선 및 기타 전기공사 재해예방 기술지도 용역 | 개찰완료 개찰완료 4 주식회사 대한안전연구원^3588802943^유주봉^3544398^90.329 2026-12-30 16:07:21
+   C-hit servc R26BK01927315 000 None | 27년 국가위성운영센터 사용자지원시스템 운영 및 점검 용역 | 개찰완료 전자시담 개찰완료 1 주식회사 옵셋^3048802913^신동석^1674500000^99.97 2026-12-30 16:13:23
+   C-hit servc R26BK01906141 000 None | 일반국도·국지도 노선 지정 등 개선방안 연구 | 개찰완료 전자시담 개찰완료 1 한국교통연구원^1208201804^김영찬^117600000^100 2026-12-30 16:24:07
+   C-hit servc R26BK01920079 000 None | 2027년 김해공항 기술분야 재해예방기술지도 용역 | 개찰완료 개찰완료 3 주식회사 한국전기통신안전^1748100751^이현호^33500000^90.169 2026-12-30 16:29:19
+   C-hit servc R26BK01920811 000 None | 2027년 한국도로교통공단 온라인교육 위탁운영 | 개찰완료  1 (주)휴넷^2148638356^조영탁^118000000^99.915 2026-12-30 16:36:16
+   C-hit servc R26BK01905057 000 None | 두류젊코 홍보용 옥외 디지털 사이니지 제작 및 설치 용역(긴급) | 개찰완료 개찰완료 2 (주)디엔비^5028198066^정효경 2026-12-30 16:49:07
+   C-hit servc R26BK01883150 002 None | 2027년 고독사 예방 스마트 돌봄시스템 서비스 고도화 운영 사업 용역(협상에의한계약/긴급) | 개찰완료  2 넥스터 주식회사^8638801484^이명훈^999900000^0 2026-12-30 16:54:28
+   C-hit servc R26BK01868431 001 None | 피지컬AI 데이터 공동활용 플랫폼 구축 용역 | 개찰완료  12 (주)모빌씨앤씨^1168151064^황보영철^75000000^0 2026-12-30 16:58:29
+   C-hit servc R26BK01911964 000 None | 2027~2028년 디지털행정 유지보수용역(긴급) | 개찰완료  1 주식회사모빌테크^5748800585^김재승^419600000^0 2026-12-30 16:59:27
+   C-hit servc R26BK01862884 000 None | 2027년 항공교통업무자료관리시스템(ADAMS) 유지관리 용역 | 개찰완료 개찰완료 2 주식회사 이노스카이^6178700279^곽수민 2026-12-30 17:17:51
+   C-hit servc R26BK01921975 000 None | 2027년 화천군 스마트 안심셔틀 운행 용역(단가계약)(재공고) | 유찰 단독응찰 0  2026-12-30 17:58:09
+   C-hit servc R26BK01920124 000 None | 2027년도 국채보상운동기록물 디지털 아카이브 시스템 통합유지관리 | 개찰완료  3 주식회사 유아이티^1278662004^김순석^61800000^91.092 2026-12-30 18:11:03
+   C-hit servc R26BK01929327 000 None | 김포시 지역화폐 플랫폼 운영 대행 용역 | 개찰완료 전자시담 개찰완료 1 코나아이 주식회사^1098153365^조정일^806193000^99.9 2026-12-30 18:15:31
+   C-hit servc R26BK01882924 000 None | [혁신]AIㆍDX 전환 교육체제 구축 및 디지털 역량 강화 콘텐츠 개발 용역 | 개찰완료  2 미디어예담^7062600452^이상도^94500000^0 2026-12-30 19:55:29
+   C-hit servc R26BK01845888 000 None | 2027년 금천구 생활밀착형 디지털교육 운영 용역 | 개찰완료  3 잇미디어센터^2110836327^조철홍^54586000^0 2026-12-30 21:46:25
+   C-hit servc R26BK01899924 000 None | 2027년도 우주항공사이버안전세터 도입 장비 통합 유지보수 | 유찰 단일응찰 0  2026-12-30 22:27:46
+   C-hit servc R26BK01915206 000 None | 도천초등학교 후관동 그린스마트 미래학교 개축 소방공사 감리용역(PQ대상) | 재입찰 적격심사 미달 13  2026-12-30 16:48:05
+[C] openg sweep thng: 301/301
+   C-hit thng R26BK01929895 000 None | 증산~갈천 간 도시계획도로 경관시설 구입 및 설치 | 개찰완료  1 주식회사 뉴티브^2228123505^유재용^366000000^93.057 2026-12-30 16:00:56
+   C-hit thng R26BK01923181 000 None | [건축디자인과]금오시장 일원 생활밀착형 도시재생 스마트기술 관급자재 구입(디스플레이) | 개찰완료  12 예성^5656800604^이정석^30477708^88.565 2026-12-30 19:00:59
+   C-hit thng R26BK01922656 000 None | [가상입찰] 선산중학교 그린스마트스쿨 조성공사 관급자재(보차도용콘크리트블록) 구매 | 개찰완료 개찰완료 4 (주)지이티-피씨^5058131889^이대호^87850^88.269 2026-12-30 19:18:53
+   C-hit thng R26BK01922656 000 None | [가상입찰] 선산중학교 그린스마트스쿨 조성공사 관급자재(보차도용콘크리트블록) 구매 | 재입찰 낙찰하한선 미달 5  2026-12-30 16:15:48
+[D] cntrct sweep servc: 9401/9396
+   D-hit servc | None | 2027년 스마트시티 솔루션 통합 유지관리 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 빅데이터 플랫폼 통합유지관리 사업 | None | None | None | None | 수의계약
+   D-hit servc | None | 통합 바이오 데이터 분석·활용 시너지 플랫폼 구축 PMO | None | None | None | None | 일반경쟁
+   D-hit servc | None | AI 서비스 플랫폼 구축 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 디지털서비스_성산씨엔에스_성산씨엔에스 NHN Cloud 공공기관용(IaaS) | None | None | None | None | 수의계약
+   D-hit servc | None | 27년 국가위성운영센터 위성 지상시스템 운용 및 점검 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 마이데이터 지원 플랫폼 유지관리 및 운영 | None | None | None | None | 수의계약
+   D-hit servc | None | 디지털서비스_메가존클라우드_메가존 NHN G-Cloud 서비스 | None | None | None | None | 수의계약
+   D-hit servc | None | 디지털서비스_디딤_매니지드서비스 | None | None | None | None | 수의계약
+   D-hit servc | None | 디지털서비스_가비아_공공g클라우드매니지드서비스 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027~2028년 성남시 디지털기반 시설물 안전관리시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 스마트강원 영상통합지원시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 LX플랫폼 유지관리 | None | None | None | None | 수의계약
+   D-hit servc | None | 27년 국가위성운영센터 안테나시스템 운영관리 및 유지보수 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 국토안전관리원 2026 스마트 안전장비 지원사업 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 울산광역시교육청 학생용 스마트기기 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2026년 AI.디지털 활용 수업혁신 역량강화(실습형) 연수 운영 위탁 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2026년 울산광역시교육청 학생용 스마트기기 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년~2029년 계룡시 스마트시티 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 재난안전제품 인증 위탁 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 디지털서비스 이용지원시스템 운영관리 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 시설공사(달성폐수관로) GIS DB 구축 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 국가지식정보 통합플랫폼(디지털집현전) 운영 및 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None | 국회방송 디지털 인제스트 위탁 용역 사업(2027년~2029년) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 27년 장병원스톱서비스플랫폼(장병e음) 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None |  2027년 디지털튜터 운영 지원  위탁 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2026~2028년 어업관리단 전용위성망 유지보수 용역(장기계속2차) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 전기차 주행 특성 기반 탑승 편의성 분석을 위한 디지털트윈 플랫폼 구축 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 기숙사 화장실 개선 사업 재해예방기술지도 위탁 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 강서구 관내 상수도공사 건설재해예방 기술지도 용역(장기2차) | None | None | None | None | 수의계약
+   D-hit servc | None | 대전산업단지 스마트주차장(대화동435)조성사업 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공원관리과(사정공원, 목재, 치유) 정수기 및 비데 임차 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 황령산 숲길 정비사업(2차) 전기공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 건설재해예방 기술지도용역 [2022년 공공하수관로 기술진단 결과에 따른 시설보수공사(수복A)] | None | None | None | None | 수의계약
+   D-hit servc | None | 지역서점 스마트앱 고도화 개발 및 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 서해청 회전익 항공기 격납고 신축공사 설계용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 서울의료원 온라인 채용플랫폼 사용 | None | None | None | None | 수의계약
+   D-hit servc | None | 대창중학교 내진보강 부적정 개축공사 소방 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 하수관로(우수) GIS DB 수시측량 연간단가용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 국토위성센터 운영 지원 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 광명시 스마트 CCTV 통합 유지관리 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 강진 목재문화체험장 조성사업(건축) 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 동일회관 급식실 환기시설 개선공사(재해예방기술지도) | None | None | None | None | 수의계약
+   D-hit servc | None | (장기계속)서울구산초 그린스마트 미래학교 개축공사 설계의도 구현 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | '27~'28년 성북구 스마트통합관제센터 통합유지관리 용역(1차) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 다온초 유무선 네트워크 개선 정보통신공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 하반기 소나무재선충병 피해고사목 등 소구역 모두베기(사곡지구) 산업재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대호초 유무선 네트워크 개선 정보통신공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 무봉초 유무선 네트워크 개선 정보통신공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 주산면 국민체육센터 건립사업 건축공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 봉담고 유무선 네트워크 개선 정보통신공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 정밀안전진단 결과 낙생고가차도 포장공사 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 필봉초 화장실 개선 전기공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 청림중 유무선 네트워크 개선 정보통신공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대명중 외 4교 내진보강 및 기타 전기공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 포항고등학교 태양광발전장치(PV) 자재 구매 설치 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026~2027년 드론 인증센터 종합운영시스템 운영 및 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 제월지구 농어촌 취약지역 생활여건 개조사업 토목건축기계공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 영암초 학교복합시설 건립 전기공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 모바일 앱 기반 지역민 건강관리 플랫폼 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 노후위험저수지(외직) 시설보강공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 달성광산 수질정화시설 전기공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 영암초 학교복합시설 건립 통신공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 항동 국민체육센터 건립 정보통신공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 부산영락공원 제3영락원 리모델링 공사(기계) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 재난취약지구 안전시설 보강 공사 실시설계 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 재난대응 안전한국훈련 지원 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 설악산국립공원 재난예·경보시설 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 나포양수장지구 수리시설개보수사업 토목건축기계공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 디지털아카이브 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 늘푸른고 교사동 천장텍스 설치공사 건설재해예방 기술지도 용역(계속비) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 서울형 헬스케어 플랫폼 클라우드 서비스 임차운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 26년도 국지도49호선 소실티교 보수공사 폐기물처리용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 진건중 이중창 교체 및 내진보강공사 건설재해예방 기술지도용역(계속비) | None | None | None | None | 수의계약
+   D-hit servc | None | 달성광산 수질정화시설설치공사 재해예방기술지도 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 퇴계원중학교 별관 리모델링 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 교방초등학교 외 25개소 어린이보호구역 노면표시 정비공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서후면 대두서리(군도9호) 확포장공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 빅데이터 통합플랫폼 운영 및 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 파주시 자가망 연간단가 공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 지적문서 통합관리시스템 유지보수 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 시흥시 국토이용정보체계(KLIP.UPIS) DB현행화 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 보령 문화테마파크 조성사업(전기, 통신, 소방 재해예방 기술지도) | None | None | None | None | 수의계약
+   D-hit servc | None | 가조면 양기마을 지방상수도 전환사업 GIS구축용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트쓰레기통(재활용품회수기) 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부 공간정보소프트웨어 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 흥업초 교사동 강원형 학교시설 증개축 전기, 통신, 소방공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 흥업초 교사동 강원형 학교시설 증개축 기계설비공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 흥업초 교사동 강원형 학교시설 증개축공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 영월 서부시장 주차환경개선사업 재해예방 기술지도 용역(전기,통신,소방) | None | None | None | None | 수의계약
+   D-hit servc | None | 교사지구 맨홀추락방지시설 설치사업 외 2개소 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 외솔기념관 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 군위고 고교학점제 및 수요자맞춤형 공간조성공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 마을방송시스템 유지관리 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부산어린이복합문화공간 디지털 사이니지 및 XR콘텐츠 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 스마트워킹시스템 고도화(모바일화 구현, 이해충돌방지 상세설계) 및 26년 유지보수 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 이천시 교통안전시설물 신호기 유지보수 공사(단가계약) 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 영월 서부시장 주차환경개선사업 건설재해예방 기술지도 용역(건축) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 하남시립도서관(미사,디지털,일가) 공기살균기 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 경포고 실습동 내진보강공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 마을방송시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대원고등학교 교육환경개선 건축공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 선장면 신문리 상수도 배수지관 매설공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 금산시네마 프로그래밍 및 디지털사이니지 운영·관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None |  2027년 매장유산 발굴현장 측량장비 임차 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 가덕도신공항 항공물류 거점 구축 실행계획 수립 용역(장기2차) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2026학년도 디지털 전자과 교과연계(반도체코스) 학교 밖 프로그램  버스임차 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 밀양 나노융합국가산업단지 공공폐수처리시설(3단계) 설치사업 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대동면 행정복지센터 및 온누리센터 증축공사(기계) 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 건축기획 업무 혁신을 위한 디지털 기술 활용방안 수립 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 재난안전대책본부 업무용 차량 임차 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대원고등학교 교육환경개선 기계설비공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 예림지구 배수로 정비공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 항남동 일원 신설 차집관로 설치공사 GIS DB구축 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 열린캠퍼스(용봉길) 조성사업 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 가곡생활단단센터 신축공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 황전처리구역 하수관로 정비공사 GIS DB구축 용역(2차분) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 함안군 스마트 행복한 동행 경로당 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 금성초 본관동 내진보강공사 외 1건(드라이비트 제거) 시설공사 등 3건 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트도시안전망 엣지서비스 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 거창초등학교 교실천장교체 및 외벽개선공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 거창유치원 교사증축공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 창남초등학교 급식환기개선공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 국토이용정보체계 유지관리 용역 단가계약 | None | None | None | None | 수의계약
+   D-hit servc | None | 항남동 일원 신설 차집관로 설치공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 거창유치원 외 1교(남하초) 옥상방수공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 아림고등학교 내진보강 및 기타공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027 경기도청년봉사단 플랫폼 유지보수 및 운영 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트시티 통합플랫폼 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 거창승강기고 실습동 증축 통신공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공원녹지사업소 무인경비 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 창남초 외 1교(거창중) 옥상방수공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 거창승강기고 실습동 증축 기계설비공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 가북초등학교 외 1교(남상초) 창호교체공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 거창승강기고 실습동 증축 전기공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 거창승강기고 실습동 증축공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 마리초등학교 외벽개선공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 농업환경정보 통합플랫폼 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026~27년 스마트 강서 통합 플랫폼 유지보수 용역(긴급)(2차)/스마트17003 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 인의초등학교 외 1교(진평초) 지붕개체 및 기타공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 김해 동북아 물류플랫폼 구축 타당성검토 및 기본계획수립 용역(2차분) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 함안고 다목적강당 전면보수공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 감포 전동리 하이곡지 정비공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서울특별시도 도로대장 용역(강북)(장기3차) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 스마트미터링 원격검침단말기 유지관리 용역(오이도 외) | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 주차금지선 및 노면표시 정비공사(연간단가계약) 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년~27년 자가광통신망 및 공공와이파이 통합 유지보수 용역(긴급)(2차)/스마트17487 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 스마트K팩토리 운영 및 유지관리용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 스마트시티 통합플랫폼 SW(기초형) 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 재해예방기술지도 용역[2026년 서구 1구역 긴급누수복구공사(장기계속계약)] | None | None | None | None | 수의계약
+   D-hit servc | None | 국토위성 3·4호 개발사업 관리 및 운영지원 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 안산스마트허브 도로조명 연간 유지보수공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 안성시 교통안전시설(과속방지턱) 정비 연간단가공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템(KRAS) 주전산기 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 무인대출기 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026-2027년 한국공항공사 채용대행용역(1차년도) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 부동산종합공부시스템(KRAS) 소프트웨어 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 광주아이키움 플랫폼 통합유지관리(1~3월) 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서강중학교 본관동 석면해체공사 및 천장교체공사(관급자재 설치) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 국도42호선 안흥-방림 전기·소방·통신 재해예방기술지도용역(2차) | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 쌍촌시영3단지 그린리모델링공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 강남수도사업소(서초구)상수도공사 등 재해예방 기술지도 용역(건설분야) | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 스마트검침 단말기 유지관리 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 강남수도사업소(강남구) 장기사용 상수도관 정비공사 등 재해예방기술지도 용역(건설분야)  | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 강남수도사업소(강남구)장기계속단가계약 상수도공사 등 재해예방 기술지도 용역(건설분야)-장기계속단가 | None | None | None | None | 수의계약
+   D-hit servc | None | 국외출장 항공권 발권 및 부대업무 대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 상수도관 전식방지공사 건설재해예방 기술지도 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | K-브랜드 정부인증제도 플랫폼 운영 및 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 전북 AI 평가시스템, 디지털디딤돌반 및 디지털 역량강화 연수 위탁용역(수의시담) | None | None | None | None | 수의계약
+   D-hit servc | None | 2025년 강남수도사업소(강남구)장기계속단가계약 상수도공사 등 재해예방 기술지도 용역(건설분야)-장기계속단가 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026~28년 지능형 승강기안전 플랫폼 클라우드 서비스 이용 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트지역아동케어 서비스 시설물 유지관리 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 안성여행 스마트폰 사진공모전 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 서구 1구역 개보수공사 재해예방 기술지도 용역(장기계속계약)-1차분 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 밀양 디지털 공유오피스 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None | 문무대왕면 용동1리 소하천 정비 마무리공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 의정부도시교재단 평생학습통합플랫폼 G클라우드 임차 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 밀양시 지역특화 임대형 스마트팜 B동 전기안전관리자 상주대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | [보안] 2027년 국토위성영상 보안처리 | None | None | None | None | 수의계약
+   D-hit servc | None | ISABU 통합 플랫폼 외부 서비스 체계 구축 및 이전 | None | None | None | None | 수의계약
+   D-hit servc | None | 율어 대동지구 수리시설개보수사업 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난음성통보시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 화순 의과대학 옥외 계단 정비공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 첨단통합관제센터 재난안전전광판 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 과속방지턱 설치 및 보수공사(연간단가계약) 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 군포초 공간재구조화 리모델링 소방공사 재해예방 기술지도용역[장기계속계약_2차] | None | None | None | None | 수의계약
+   D-hit servc | None | 가곡생활단단센터 신축 전기공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 장애인전용주차구역 스마트 무인단속시스템 유지관리 용역] | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 단양군 스마트 마을방송 시스템 유지보수용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 월배권 하수도 기계준설공사(연간단가계약) 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 급·배수관 정비공사 GIS DB구축 용역(연간단가) | None | None | None | None | 수의계약
+   D-hit servc | None | 소로2-05-176(풍암1리 서석가정교회 옆) 개설공사 GIS DB 구축용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템 GeoDT 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 디지털전환허브 시설관리 용역   | None | None | None | None | 일반경쟁
+   D-hit servc | None | 남창5일시장 환경개선사업 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 율목공원 스마트 안전시설 구축사업 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 공영주차장 이천시스마트주차포털 유지관리 위탁 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 우동1로 어울림거리 보행환경 개선사업 전기공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 퇴계원초 방화구획 개선공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 119항공대 청사 환경미화 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 남양주월산초 외 2교(금곡중, 토평고) 샌드위치패널 안전개선공사 건설재해예방 기술지도용역(계속비) | None | None | None | None | 수의계약
+   D-hit servc | None | 우동1로 어울림거리 보행환경개선사업(2차) 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 장애인전용주차구역 스마트 무인단속시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 국외 출장 항공권 발권 및 보험 가입 대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 경주 석굴암 석굴 재해예방 계측시스템 설치공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년도 HUSS 통합교육플랫폼(LMS) 및 클라우드 유지보수 및 운영지원 연구용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 국가재난대응훈련센터 청소 및 소독 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 동대문도서관 디지털복합기 임차 용역 계약 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 고독사 예방 스마트 돌봄시스템 서비스 고도화 운영 사업 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 돌문화공원관리소 소방안전관리 업무대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 서초유스센터 청소년 미래기술 국제교류 글로벌 서초 스마트립 여행사 선정 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 화성시 재활용센터 자원순환 플랫폼 구축 및 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 서구 1구역 개보수공사 재해예방 기술지도 용역(장기계속계약)-2차분 | None | None | None | None | 수의계약
+   D-hit servc | None | 한솔초 급식실 현대화 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 행복주택 산업단지간 자전거도로 인도 개설공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 입화산 자연휴양림 일원 상하수도 설치공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 음수대 임대 및 관리 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 영종옹진지역 긴급누수복구공사(장기계속계약) 재해예방 기술지도 용역-종차분 | None | None | None | None | 수의계약
+   D-hit servc | None | AX(BIM) 기반 재난대응 및 안전관리체계 감리 용역(2차년도) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 국가어업지도선 CCTV 유지관리용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 영덕군 노인복지관 건립(세대이음공간 조성)공사 건설재해예방(건축) 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트팜 ict 융복합 통합시스템 인터넷데이터센터 코로케이션 서비스 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 영종옹진지역 개보수공사(장기계속계약) 재해예방 기술지도 용역-종차분 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템(주전산기) 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 항공기상청 위험기상 감시 CCTV 유지관리용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 교통안전시설물 긴급보수 및 설치공사(연간단가계약) 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 신장 및 현안지구(3구역) 공원녹지대 청소용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 영덕군 노인복지관 건립(세대이음공간 조성)공사 건설재해예방(전기·통신·소방) 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 내곡터널(상행선)보수보강공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부산평생학습플랫폼 홈페이지 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026~2027년 강화군 관내 2구역 누수수리 공사(장기계속계약) 재해예방기술지도 용역 종차분 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 긴급도로복구공사 연간단가계약 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 온실가스 관측 초소형 위성 개발-초소형 위성 탑재체 개발(2024~2028)(장기계속 4차) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2026년 진해구 공원녹지 및 화장실 청소용역(1구역) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 온실가스 관측 초소형 위성 개발-초소형 위성 체계종합 및 본체 개발(2024~2028)(장기계속 4차) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 온라인 플랫폼 d-drive 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 봉암서원 화차체험장 건립공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 모바일 앱 사용자 기반 걷기행태 데이터 분석 및 플랫폼 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 돌문화공원관리소 승강기 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 무주군 정화조 스마트 관리 시스템 유지 관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템 소프트웨어(지오누리스v1.0) 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None | 복현주거환경개선사업 지적확정측량용역 업무수행자 선정 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 문내 양정 선착장 연장공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 다목적 방사광가속기 전력인입공사 GIS DB 구축 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 서울특별시도 도로대장 용역(강남)(장기3차) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 용문고등학교 그린스마트 리모델링 공사 건설사업관리용역(CM) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 건천읍 모량2리 마을만들기사업(건축) 공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 전주 기린대로 BRT 구축공사(전기)-3공구 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 상당구 가로보안등 유지보수 단가공사 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 무장애 관광정보 플랫폼 클라우드 구축 및 운영 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 서초유스센터 스마트 미디어 교육 시스템 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None | 전주 기린대로 BRT 구축공사(통신)-3공구 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 여주예술인 DB 디지털아카이브 시스템 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None |  2027년 공간정보활용 감귤재배실태관리시스템 유지보수 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 전주 기린대로 BRT 구축공사(통신)-2공구 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 영양군 오리리마을 LPG배관망 구축사업 설계 및 공공측량용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지하시설물통합관리시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 전주 기린대로 BRT 구축공사(전기)-1공구 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템 주전산기 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 구성리 선착장 보수·보강 공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 하천시설물 긴급유지보수 단가계약 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 피지컬AI 데이터 공동활용 플랫폼 구축 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 예천군 벌방리마을 LPG배관망 구축사업 설계 및 공공측량용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 전주 기린대로 BRT 구축공사(통신)-1공구 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템 소프트웨어 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 전주 기린대로 BRT 구축공사(전기)-2공구 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공원녹지사업소 사무실 청소용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서울남부초등학교 그린스마트 미래학교 리모델링 공사 건설사업관리용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 스마트청사안내시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 학교 디지털기기 보급관리시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | (연간단가)2027년 강서구 스마트그린쉼터 유지보수 용역/스마트16741 | None | None | None | None | 수의계약
+   D-hit servc | None | 화천군 구운리마을 LPG배관망 구축사업 설계 및 공공측량용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 도남동 녹지공간 조성사업 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 하반기 경주 남산 일원 소나무재선충병 방제사업 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 탐라도서관 스마트도서관 유지 보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 건설재해예방 기술지도 용역 [점봉천 소규모 홍수위험지구 개량사업 ] | None | None | None | None | 수의계약
+   D-hit servc | None | [계약대행] 공주~세종 BRT 대중교통 이용지원 플랫폼 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 용산구 노후·위험시설물 스마트 안전관리시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 청양산림항공관리소 야간인력경비용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 청주형 스마트팜 원예단지 자가발전용 전기발전설비 안전관리대행용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 지역서점 스마트 기기 활용 교육 및 홍보 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템(서버 및 오라클) 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 전인학원 학생주도형 뉴질랜드 국제프로그램 항공티켓 계액 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트이장넷 및 직원소통시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 스마트 불법 주정차 실시간 단속시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대구송현초등학교 외 1교(본리초) 재난위험시설 해소 및 외부환경개선공사 건설폐기물 처리용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대구화원초등학교 외벽대수선 및 기타공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공간정보시스템 통합 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 기안중 급식실 환기개선 전기공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 제주대학교 노후분전반(공과대학2호관 외 2개동) 교체 전기공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난안전상황실 항온항습기 유지관리 | None | None | None | None | 수의계약
+   D-hit servc | None | (재)영화의전당 2027년 Barco 레이저 디지털영사기 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None | [대전앵커사업]육상 플랫폼(UGV)용 항법 센서 시제품 개발 | None | None | None | None | 수의계약
+   D-hit servc | None | 대원중 본관동 샌드위치패널 개선공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | (가칭)명지3중학교 교사신축 전기, 정보통신, 소방공사 및 관급 재해예방 기술지도용역  | None | None | None | None | 수의계약
+   D-hit servc | None | [그린스마트팜 고흥캠퍼스] 컨테이너 조경공사 실시설계 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 스마트 AI안부확인서비스 | None | None | None | None | 수의계약
+   D-hit servc | None | 성남혜은학교 생활관 창호교체공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 화순군 노후상수관망(화순광역1,2등) 누수복구공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 지천초등학교 본관동 내진보강 및 기타공사  재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트도시통합센터 정보통신설비 유지보수 관리 및 성능점검 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 상수도 검침용 스마트폰 소프트웨어 유지보수용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 무주반디행복누리플랫폼 콜센터 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 화순군 노후상수관망(화순광역1,2 등) 정비사업 GIS DB구축 용역(총괄분, 1차분) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 경기도서관 디지털 정보자원 통합운영관리 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 무주반디행복누리플랫폼 무인경비 및 CCTV 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 신풍면 쌍대리 토끼울길 급수구역 확장공사 GIS DB 구축용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안강읍 산대11리 마을만들기사업(건축) 공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 워크온(모바일 앱 기반 지역주민 건강관리 플랫폼) 운영 계 | None | None | None | None | 수의계약
+   D-hit servc | None | 학생안전체험관 증축 전기,통신,소방공사 건설재해예방 기술지도 및 기타용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 카지노 종사원 교육 플랫폼 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 아산시 물환경센터 스마트 수질오염경보시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서귀포 온성학교 급식실 및 교실증축 통신공사  건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 불곡초 교사동 석면텍스 설치공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 강서구 정보시스템 통합 유지관리 용역/스마트17771 | None | None | None | None | 수의계약
+   D-hit servc | None | 백현초 천장텍스 설치공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 전주시 불법 주정차 통합플랫폼 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 홍성교육지원청 교환기, 디지털키폰 및 팩스기기 유지관리 위탁 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | (가칭)에코스쿨 건립 전기, 통신, 소방공사 재해예방 기술지도용역(2차) | None | None | None | None | 수의계약
+   D-hit servc | None | 성남동초 외 1교(상원초) 천장 및 벽체 설치공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 북경주 생활체육시설 조성공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 도로변 빗물받이 정비사업(1권역, 연간단가) 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 김포공항 항공훈련센터 확장 설계용역 | None | None | None | None | 수의계약
+   D-hit servc | None |  내정중 교사동 교실출입문 교체공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 내장상동부전천지방하천퇴적토정비공사재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템(GeoNURIS) 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 중탑초 교사동 천장텍스 및 벽체 설치공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지적문서관리시스템(백두대간) 구축 및 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 북경주 생활체육시설 조성공사(전기) 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 분당고 교사동 화장실 개선공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 신촌지구 마을하수도 설치사업 전기 및 계측제어공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 긴급누수복구 및 수선단가공사(장기계속) GIS DB 구축용역 - 2차분 | None | None | None | None | 수의계약
+   D-hit servc | None | 금상초 외부환경 개선공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2025년 급경사지 붕괴위험지구 정비사업 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 긴급도로정비 차선도색공사 연간단가계약(2구역) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 낙원중 교사동 화장실 개선공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027 하소생활문화센터 산책 스마트 가든 시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 가술천 재해복구사업(2공구) 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 남부지하도상가사업소 스마트매니저시스템(NFC) 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 금연 지도 차량 임차 | None | None | None | None | 수의계약
+   D-hit servc | None | 청소년 힐링문화 복합센터 및 내일이U센터 건립사업 전기, 통신, 소방공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 양영중 교사동 화장실 개선공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 상상플랫폼 건물 및 시설 관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 긴급도로정비 소규모포장공사 연간단가계약(2구역) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지적재조사 업무 추진용 차량 임차 | None | None | None | None | 수의계약
+   D-hit servc | None | 충남 지휘역량강화센터 신축공사(건축) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 한솔고 신관동 화장실 개선공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 충남 지휘역량강화센터 건립 전기공사 및 관급자재 설치 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 레저케이션 관광스테이 조성사업 재해예방기술지도(건축) 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 긴급도로정비 배수로정비 및 준설공사 연간단가계약(2구역) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대구사수초등학교 냉난방기 구입 설치 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 충남 지휘역량강화센터 건립 통신공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026학년도 학교운동부(축구부)  동계 전지훈련 항공권 구입 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 긴급도로정비 보차도 안전시설물공사 연간단가계약(2구역) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 분당경영고 교사1동 석면해체 제거 및 천장텍스 설치공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 레저케이션 관광스테이 조성사업 재해예방기술지도(전기, 통신, 소방) 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 디지털이미지 원격검침 시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026 디지털아트 컬처랩 운영 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 전기차 충전구역 스마트 관리시스템 유지관리 | None | None | None | None | 수의계약
+   D-hit servc | None | 의성군먹거리통합지원센터건립공사 건설재해예방기술지도용역(전기) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 긴급도로정비 차선도색공사 연간단가계약(1구역) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 서구아미드림도서관 들락날락 디지털콘텐츠 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 긴급도로정비 소규모포장공사 연간단가계약(1구역) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 긴급도로정비 보차도 안전시설물공사 연간단가계약(1구역) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 드론영상기반 디지털 공간맵 구축 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난예방 안전전광판 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난 예·경보시설 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 군남 용촌천 재해복구사업 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 긴급도로정비 배수로정비 및 준설공사 연간단가계약(1구역) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 노지스마트농업 시범사업 전기안전관리대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 마산합포구 공원녹지 및 화장실 청소 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 평택시 강소형 스마트시티 그린빌딩 현장지원 IoT 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 재난예경보시스템 유지보수 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 청소년적십자(RCY) 지도교사 해외봉사활동 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트커넥트센터 자가용전기설비 전기안전관리대행 계약 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 건설재해예방 기술지도용역(금남면 축산리 하수관로 정비사업) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 기흥구 하천시설물 유지보수 연간단가공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 교통신호기 신설 및 보수공사(A구역) 재해예방 기술지도 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 정읍장애인론볼장확충건립전기공사재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 국지도69호선 삼계~온정간 도로확포장공사 실시설계용역에 따른 소규모재해영향평가 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 정읍장애인론볼장확충건립소방공사재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서천초 외 1교 내진보강 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 교통신호기 신설 및 보수공사(B구역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 신흥, 석동지구 하수관로 정비사업 GIS DB구축 용역(3차분) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 김해시복지재단 경남 클라우드존 디지털서비스 이용 및 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 안골마을 창작플랫폼 무인경비 용역 시행 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 마을방송 시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 강천산 힐링 오솔길 조성사업(3차분) 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 통합관제센터 청소 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 도담유치원 식생활관 환기설비 개선 및 기타 기계설비공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 감곡면오단소하천정비공사재해예방기술지도용역(장기계속,1차) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 교통신호기 신설 및 보수공사(E구역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 군산서초 식생활관 환기설비 개선 및 기타 기계설비공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 군산구암초 식생활관 환기설비 개선 및 기타 기계설비공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 시립도서관 스마트라이브러리 시스템 유지 관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 탄천센터 재해예방 기술지도용역(건설) | None | None | None | None | 수의계약
+   D-hit servc | None | 유휴자원활용 지역활력사업(게스트하우스 건축) 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 교통신호기 신설 및 보수공사(C구역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 농수산물검사소 스마트건물관리솔루션·무인경비시스템 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 영덕군 스마트 통합관제센터 유지보수 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년도 교통신호기 신설 및 보수공사(D구역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 건강채움센터 승강기 유지보수 계약 | None | None | None | None | 수의계약
+   D-hit servc | None | 대야초 식생활관 환기설비 개선공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 로컬브랜딩 활성화사업(페달스테이션 건축)  건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 군산미장초 식생활관 환기설비 개선공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서울남부초 그린스마트 미래학교 리모델링 전기, 통신, 소방공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 강우량 계측시설 및 재난예경보시설 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 순창군 버스 공영차고지 조성사업 건축공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 관광사업 민원처리 및 관광사업체 지도점검에 따른 업무 추진용 차량 임차 | None | None | None | None | 수의계약
+   D-hit servc | None | 경상중학교 외 3교(장동초, 월서초, 도원중) 외부환경개선공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지진가속도 계측시스템 및 재난 CCTV 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 교통안전표지 신설 및 보수공사(연간단가) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대구남대구초등학교 환경개선 기계설비공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 보령시 공간정보시스템 통합 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 원격검침 공공클라우드 운영에 따른 서비스 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 순창군 버스 공영차고지 조성사업 전기공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 신천 우수저류시설 설치공사(전기 및 계측) 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 경상중학교 강당 노후시설개선 기계설비공사 재해예방 기술지도용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년스마트이동약자전동보장구안전서비스유지보수용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대구효명초등학교 환경개선공사 재해예방 기술지도용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공간정보 통합 플랫폼 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 아산시 동지역 보도 보수공사(단가계약) 건설재해예방 기술지도용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 대구본리초등학교 환경개선 기계설비공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 아산시 면지역 보도 보수공사(단가계약) 건설재해예방 기술지도용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 소규모주민숙원사업 측량용역(매포읍) | None | None | None | None | 수의계약
+   D-hit servc | None | 추령지구 마을하수도 설치사업 GIS DB 구축 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 상인중학교 외 3건(월배중, 경상중, 대곡중) 조리실 환기시설 개선 기계설비공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 계룡시 청소년 통합플랫폼 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 아산시 읍지역 보도 보수공사(단가계약) 건설재해예방 기술지도용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 월배중학교 환경개선 기계설비공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 곰소지구 풍수해생활권 종합정비사업 전기 및 계측제어공사 재해예방 기술지도용역(2차분) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년~2028년 드론인증센터 시설관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 공원관리 업무 추진용 차량 임차 | None | None | None | None | 수의계약
+   D-hit servc | None | 2023년 급경사지 붕괴위험지구 정비사업 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 의성안계행복플랫폼 정보통신설비 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 재해예방기술지도 용역(GB해제지역내 도시계획도로(소로2-48호선)개설공사) | None | None | None | None | 수의계약
+   D-hit servc | None | 추령지구 마을하수도 설치공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대구송현초등학교 외 1교(본리초) 재난위험시설 해소 및 외부환경개선 조경공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 자율주행 긴급차량 서비스 정보연계 표준적합성 평가 에뮬레이터 개발 | None | None | None | None | 수의계약
+   D-hit servc | None | 아현중 인조잔디 운동장 교체공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 동대문구 구청사 공간조성 사업 공사 재해예방기술지도 용역(전기) | None | None | None | None | 수의계약
+   D-hit servc | None | 디지털유방촬영기(SELENIA DIMENSIONS) 3점 유지보수 용역 계약 | None | None | None | None | 수의계약
+   D-hit servc | None | 아현산업정보학교 그린스마트 미래학교 증개축 1차 철거부지 매장유산 시굴조사 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난예경보(수위관측,음성통보)시스템 유지보수 용역[연간단가] | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 스마트 수도 자동검침단말기 유지보수 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2026년 화성시 병점구 오수관로 유지보수 단가공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 새만금초 식생활관 환기설비 개선공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 상암고 외 8교 환경개선공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 진해 근대역사문화공간 가로통합정비 개선사업 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 군위사랑상품권 플랫폼 운영대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 주민주도형 마을만들기사업 측량용역(대강면) | None | None | None | None | 수의계약
+   D-hit servc | None |  서울고은초 외 4교 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 내기~신영간(4구간) 도로확포장공사 GIS구축 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 청원구 교통신호등 유지보수공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 측량성과검사 및 토지현장조사 업무추진 차량 임차 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 청원구 버스승강장 유지보수공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None |  서울여중 외 10교 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 익산역 스마트도서관 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 소규모주민숙원사업 측량용역(어상천면) | None | None | None | None | 수의계약
+   D-hit servc | None | [혁신]AIㆍDX 전환 교육체제 구축 및 디지털 역량 강화 콘텐츠 개발 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 국가공간정보시스템 유지관리 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 왕궁 스마트도서관 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 도로구조물 통합 재해예방 기술지도용역(전기,통신) | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(1구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 섬진강 대숲길 스마트복합쉼터 조성사업 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난안내방송시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(2구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 「덕교항 부잔교 설치공사」건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 옥내 디지털 디스플레이 임대차 계약 | None | None | None | None | 수의계약
+   D-hit servc | None | [수의시담]2027년 신갈오거리 스마트도시재생 시설물 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 강릉안애 통합돌봄 AI 스마트 돌봄로봇(효돌) 임차 및 관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(3구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2025년 과천시 스마트빌리지 보급 및 확산사업 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(4구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 소래초 그린스마트 미래학교 및 급식소, 수영장 증축 기계설비공사 재해에방기술지도 및 안전보건대장 적정성검토, | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(5구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 진해청소년전당 보수보강공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(6구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(7구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2026년 중부수도사업소 개보수공사 재해예방 기술지도 용역(장기계속계약)-종차분 | None | None | None | None | 수의계약
+   D-hit servc | None | 2025년 지방하천 재해복구사업 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 경주시 스마트도시 플랫폼 통합 유지관리 용역(회계연도 개시 전) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트도시안전망 보안장비 유지관리 용역  | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 경기도 마이데이터 통합 플랫폼 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 포항공공하수처리시설 관리대행 용역(3차) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 창녕복지소통플랫폼 동동e 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 인동중학교 탁구장(구.매점) 철거 및 기타공사 재해예방기술지도 용역   | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(9구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 수장지구 마을하수도 설치사업 GIS DB 구축 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트도시안전망 지도서비스 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 온라인 소통 플랫폼 통합 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(10구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 건천읍 금척교 내진성능보강 공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 시민소통플랫폼 화답 정책광장 시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(11구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 재난대비 마을무선방송시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(12구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 금원산산림자원관리소 디지털복합기 임차 단가계약 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027~2028년 스마트관악 데이터 통합플랫폼 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 쌍암지구 하수관로 정비사업 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(13구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 창녕군 스마트경로당 운영 및 관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 지적통합관리시스템 지적관련문서 DB 구축 및 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 모현시립도서관 키오스크 디지털 연속간행물(전자신문) 구독 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난대응시스템 통합유지보수 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 스마트 통합관제시스템 유지보수 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 재난안전상황실 LED전광판 및 영상회의시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 쌍암지구 하수관로 정비사업 GIS DB구축용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 시민생활체육관 시설개선공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년가로보안공원등 유지보수 1권역 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 장수군 폐기물 플랫폼 유지보수용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 어린이놀이시설 스마트 안전관리시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 스마트경로당 통합관리 플랫폼 클라우드 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년가로보안공원등 유지보수 2권역 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(14구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | [수의시담]2027년 스마트 경로당 운영지원 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 안산시 생활폐기물 수집·운반 및 스마트허브 가로청소 대행(8구역) 2027년 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 대합 스마트 도서관 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년가로보안공원등 유지보수 3권역 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 부동산종합공부시스템 개인정보 DB암호화 SW 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 창원권 자전거 이용시설물 정비(단가)공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 낙동강 재난예경보시스템 CCTV 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 수장지구 마을하수도 설치사업 전기 및 계측제어공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 지능형과학실 구축 공사 재해 예방지도 용역 계약 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공용차량 스마트배차 시스템 클라우드 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 구미시 스마트 돌봄서비스 통합관제·출동 시스템 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 영광 종교순례 플랫폼 조성사업 무연분묘 개장 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트도서관 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 논산중학교 석면텍스 철거공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 데이터통합플랫폼 시스템(HW) 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템 국산 공간정보 소프트웨어 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지적문서 통합관리시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난지휘차량 시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 제주산림항공관리소 야간인력경비 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 보령시 스마트 이통장넷 S/W 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 강릉 골지천유역 비점오염 저감사업(B유역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 낭산면 기초생활거점조성사업 전기공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 밀양 지역특화 임대형 스마트팜 전기·통신공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 수정, 주우언구 근린공원 화장실 유지관리공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 수정, 중원구 근린공원 화장실 유지관리공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 논산중학교 외 1교 조명개선 및 기타 전기공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 제주꿈바당어린이도서관 복합기 및 스마트모니터 임차 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 청도사랑상품권플랫폼운영대행용역(2차) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 2027년 화성오산교육지원청 스마트오피스 전화기 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 디지털 옥외광고 시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 논산중학교 외 1교 석면텍스 교체공사 및 기타공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 충남형 스마트팜 복합단지 기반조성 토목공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난방송시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 논산여자고등학교 조리실 환기설비개선 기계설비공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 삼국유사 디지털 아카이브 및 목판 삼국유사 웹호스팅 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | (장기2차)아현산업정보학교 그린스마트 미래학교 전기공사 설계용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 충남형 스마트팜 복합단지 기반조성 관정설치공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서울청담초등학교 구급식실 안전시설개선공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지적시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 성산근린공원 전기공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 특수목적 유·무인 드론 테스트베드 조성사업 친환경 본인증 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 재난종합상황실 DLP모니터 외 5종 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None | 특수목적 유무인 드론 테스트베드 조성사업 설계의도구현 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서산여자고등학교 그린스마트미래학교 조성 소방공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서산여자고등학교 그린스마트미래학교 조성 통신공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 군수실 디지털 조직도 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서산여자고등학교 그린스마트 미래학교 조성 전기공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 합천군 무선행정방송망 및 스마트경로당 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 화수지구 급경사지 붕괴위험지역 정비사업 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 신정호정원 명소화 수변산책로 조성사업(1구간) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 경상북도 스마트시티 통합플랫폼망 전용회선 사업자 선정 용역(2차) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 화상플랫폼 SW 유지보수 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 서산여자고등학교 그린스마트미래학교 조성 기계설비공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공용차량 스마트배차시스템 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 주차시스템 통합 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2026년 스마트공항 정보화사업 통합감리 용역(2차년도) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 재난 예경보시설 유지보수용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 신정호정원 명소화 수변산책로 조성사업(2구간) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 도시안전망 유지보수용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 계류형 드론 기반 스마트 화재감시 운영관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 항공안전기술원 셔틀버스 운행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 청사 무인경비 용역(스마트허브3) | None | None | None | None | 수의계약
+   D-hit servc | None | 남차~용강간 도로개설공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 진주시 스마트 운송관리지원시스템 운영 및 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 INOS 2.0 GIS 및 데이터연계 SW 유지보수 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 재난정보 방송 서비스 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트시티 통합플랫폼 유지관리 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 삼가향교 농로 확포장공사 외 3건 조사측량 및 실시설계 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 시청사 스마트화장실플랫폼 임차용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 금천구 생활밀착형 디지털교육 운영 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 스마트 민원처리 바로알림 시스템 유지보수용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년국토이용정보통합플랫폼(KLIP)DB운영및유지관리용역(단가계약) | None | None | None | None | 수의계약
+   D-hit servc | None | AX(BIM) 기반 재난대응 및 안전 관리체계 도입 용역(2차년도) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 스마트마을방송시스템 유지보수용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 화성시 무상교통 플랫폼 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 119항공정비실 건립사업 설계의도구현 용역(장기계속 3차) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트시티 서비스 유지보수 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 화성시 병점 도시재생뉴딜 스마트 리빙랩 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 국토이용정보 통합플랫폼(KLIP) 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난전산실 항온항습기 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 어린이놀이시설 스마트안전관리시스템 유지관리 및 지도점검 솔루션운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 예산군 재난안전포털 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공간정보시스템 통합 유지보수용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 영양 산채 스마트팜 실증단지 조성사업 실시설계 용역(협상)(긴급) | None | None | None | None | 일반경쟁
+   D-hit servc | None | 전남영광지역자활센터 증개축사업 건축공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 전남영광지역자활센터 증개축사업 전기공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 교통신호시설 설치 및 보수공사(연간단가-3지역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027~2028년 국가재난대응훈련센터 소방안전관리 업무대행 용역(장기계속 1차) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027~2028년 국가재난대응훈련센터 승강기 유지관리 용역(장기계속 1차) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027~2028년 고양 스마트시티센터 CCTV 모니터링 용역(장기계속,1차) | None | None | None | None | 제한경쟁
+   D-hit servc | None | 묵호5지구 급경사지 붕괴위험지역 정비공사 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대마 파크골프장 조성사업 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 교통신호시설 설치 및 보수공사(연간단가-5지역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 경남형 수요응답형 버스 플랫폼 운영 및 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027~2028년 국가재난대응훈련센터 전기안전관리 업무대행 용역(장기계속 1차) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 전자문서유통 및 스마트대장관리 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 소수119의용소방대청사신축공사재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트커넥트센터 소방안전관리 업무대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 명학산단 입구 등 회전교차로 조성·개선공사 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027~2028년 국가재난대응훈련센터 무인경비시스템 용역(장기계속 1차) | None | None | None | None | 수의계약
+   D-hit servc | None | 이문2동 복합청사 및 공영주차장 재해예방 기술지도용역(전기,통신,소방)(장기)2차 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공간정보통합관리시스템 SW통합 유지보수 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 2027년 부동산종합공부시스템 국산SW 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 초내1교 노후교량 재가설공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 스마트마을방송시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 상생플랫폼 및 새마을중앙시장 주차장 청소 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 안전재난 홍보전광판 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 회동지구 지표수보강개발사업 토목기계공사 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 팽성읍 추팔산단 일원 노후관 교체공사 GIS구축용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 포승읍 평택항 여객터미널 일원 노후관 교체공사 GIS구축용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 고덕면 동고삼거리 일원 노후관 교체공사 GIS구축용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 국가공간정보통합시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 내포 스마트도시 통합운영센터 전기안전관리 대행용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 내포 스마트도시 통합운영센터 무인경비 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트 버스승강장 및 횡단보도 관리시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 도시바람길숲 조성사업(옥동이예로 램프) 건설재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 온산국가산단(제4분구) 완충저류시설 설치사업(전기 및 계측제어) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 온산국가산단(제4분구) 완충저류시설 설치사업(소방전기) 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 디지털안내 및 영상미디어보드시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 울산화학재난합동방재센터 지자체팀 운영차량 임차 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 재난안전상황실 전산장비 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 도시재생 플랫폼 클라우드 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 앵커사업 지산학협력센터 등 구축 건설재해예방 기술지도용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 북후면 두산리(음지마길) 아랫골소하천 정비공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지하 비트 스마트 CCTV 및 누수감지기 위탁 계약 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년부동산종합공부시스템DB암호화SW유지보수용역(단가계약) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 대덕드론비행장 드론탐지관제시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 하반기 소나무재선충병 방제사업 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공용차량 스마트 배차시스템 운영 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부여군 지적업무 관련 시스템 통합 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 고양드론앵커센터·대덕드론비행장 통합 운영 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 계명산 자연휴양림 기반시설 조성공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 난전지구 성토사면 보수공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 DMB재난경보방송 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난상황실 전산 및 보안시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트청사안내시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템 하드웨어 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지하시설물 통합관리시스템 하드웨어 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템 국산소프트웨어 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 지도읍 관문 안내판 이설공사 실시설계 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지하시설물 통합관리시스템 소프트웨어 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 영암군 공간정보시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공간정보민원열람시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 사봉지구 수리시설개보수사업 재해예방기술지도(토목) 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 영암군 스마트재난방송 시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 화성시 병점구 오수관로 흡입준설, CCTV, 송연조사, 비굴착식보수 단가공사 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 디지털기획팀 전자결재 시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 고창읍성 풍류체험시설 조성사업 건축공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트도서관 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 석천초 냉난방 개선 전기공사 건설재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지역특화 임대형 스마트팜 전기안전관리 대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 아열대 스마트팜 전기안전관리 대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None |  55사단 사령부 일부시설 협의 이전사업 건축공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 부동산종합공부시스템 전산장비 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트군정시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 서울디지털동행플라자 은평센터 공간 청소 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트폰기반 실시간 체납 통합 단속시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 부여군 농업생산기반시설 정비사업 재해예방 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공원녹지팀 공기청정기 임차 관리 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트폰용 직원검색 시스템 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공간정보통합시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 서산동 보리마당 보행도로 조성사업 재해예방기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 다회용컵 활성화 플랫폼 운영 대행 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 대구관문초등학교 외 3교(달서초, 침산초, 매천중) 승강기 제작 설치 기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 경기도 일자리플랫폼 통합 운영 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 교통약자동행 자율주행버스  운행 용역-장기계속 3차 | None | None | None | None | 수의계약
+   D-hit servc | None | 자율주행 실증도시 홍보 강화 방안 연구 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 능인고등학교 급식시설개선 및 교육환경개선사업 건축공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공간정보 민원열람시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 건대부중 냉난방기 개선 공사 건설산업 재해예방 기술지도 대가 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 능인고등학교 급식시설개선 및 교육환경개선 전기공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지하시설물 정보활용시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난안전상황실 시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 운호중학교 2026학년도 AI 디지털 페스티벌 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 지하시설물시스템 유지보수 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | (가칭)에코스쿨 건립 전기, 통신, 소방공사 재해예방 기술지도용역(1차) | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 가로등 유지보수공사(1권역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 가로등 유지보수공사(2권역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 보안등 유지보수공사(1권역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 보안등 유지보수공사(2권역) 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 공원등 유지보수공사 재해예방 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2026년 마산회원구 공원녹지 청소 용역 | None | None | None | None | 일반경쟁
+   D-hit servc | None | 연무고, 연무여중 텍스설치 및 기타공사 건설재해예방 기술지도 | None | None | None | None | 수의계약
+   D-hit servc | None | 대건고등학교 영역단위공간혁신 및 교육환경개선사업 재해예방기술지도（건축） | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 재난감시 CCTV 유지관리 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 온라인 교육 플랫폼(V클래스) 유지보수 | None | None | None | None | 수의계약
+   D-hit servc | None | 동국대부속가람고 본관&샛별관 화장실 개선 건축공사 기술지도 용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 진선여자고등학교 급식실 환기시설개선 재해예방 기술지도 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년도 디지털 흉부영상 원격판독 수수료 지급 계약 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 스마트경로당 시스템 유지보수 및 서버운영·전산개발 용역 | None | None | None | None | 제한경쟁
+   D-hit servc | None | 수원외고 화장실개선 전기공사 재해예방기술지도용역 | None | None | None | None | 수의계약
+   D-hit servc | None | 정명고 아동 체육관 드라이비트 안전개선공사  재해예방기술지도 계약체결 | None | None | None | None | 수의계약
+   D-hit servc | None | 2027년 관내 하수도 긴급정비공사 연간단가(1구역) 외 1건 재해예방기술지도 용역 | None | None | None | None | 수의계약
+[D] cntrct sweep thng: 1303/1303
+   D-hit thng | None | 장흥-광적 국지도 건설공사 관급자재(레미콘) 구매 | None | None | None | None | 제한경쟁
+   D-hit thng | None | 2027년 디지털도서관 그림책 스트리밍 서비스 구독 | None | None | None | None | 수의계약
+   D-hit thng | None | 중원대학교 스마트농산림학과 농업용 정밀 식물생장조절실 구매 계약 | None | None | None | None | 제한경쟁
+   D-hit thng | None | 장흥-광적 국지도 건설공사 관급자재(순환골재) 구매 | None | None | None | None | 제한경쟁
+   D-hit thng | None | 스마트AED 구매·설치 | None | None | None | None | 수의계약
+   D-hit thng | None | 2026년 설악산국립공원 드론 구매 | None | None | None | None | 수의계약
+   D-hit thng | None | 폴리우레아수지도막방수재 | None | None | None | None | 일반경쟁
+   D-hit thng | None | 2026년도 헌혈자 공동기념품(디지털콘텐츠 이용권) 구매 | None | None | None | None | 일반경쟁
+   D-hit thng | None | 당진시 공영자전거 스마트거치대 구입 | None | None | None | None | 수의계약
+   D-hit thng | None | 거창중학교 그린스마트 미래학교 관급자재(무대기계장치) 제작설치 | None | None | None | None | 수의계약
+   D-hit thng | None | 2026년 동파 취약지역 스마트 원격검침 전환 추진용 사무가구 임대  | None | None | None | None | 수의계약
+   D-hit thng | None | 장흥-광적 국지도 건설공사 관급자재(혼합골재) 구매 | None | None | None | None | 제한경쟁
+   D-hit thng | None | [국책_경11] 2027년 자율주행 평가검증단지 전기설비 일반점검 안전관리대행 | None | None | None | None | 수의계약
+   D-hit thng | None | 전남 영농 스마트단지 조성사업(임대형 스마트팜) 관급자재(분전반) 구입 | None | None | None | None | 수의계약
+   D-hit thng | None | 강원 스마트양식 클러스터(제2배후부지) 조성사업 조립식 대문 제작 및 설치 | None | None | None | None | 수의계약
+   D-hit thng | None | 2027년 공간정보 분석용 프로그램(ArcGIS Online) 구독권 구입 | None | None | None | None | 수의계약
+   D-hit thng | None | 항공로관제용 비상 단거리이동통신시설(VHF Radio) 제작·구매설치 사업(2차) | None | None | None | None | 일반경쟁
+   D-hit thng | None | [4-5-1]스마트 메디-코스메틱 아카데미 재료 구매 | None | None | None | None | 수의계약
+   D-hit thng | None | [디지털새싹] 4축로봇팔 및 스마트워치 | None | None | None | None | 제한경쟁
+   D-hit thng | None | (장기1차)서울북가좌초 그린스마트 미래학교 증개축 본관 및 양궁장 관급자재(냉난방기) 구매 | None | None | None | None | 일반경쟁
+   D-hit thng | None | '26년 드론방역 기자재(배터리 보관함) | None | None | None | None | 수의계약
+   D-hit thng | None | 부평구 스마트 로봇주차 사업 | None | None | None | None | 수의계약
+   D-hit thng | None | [건축디자인과]금오시장 일원 생활밀착형 도시재생 스마트기술 관급자재 구입(디스플레이) | None | None | None | None | 수의계약
+   D-hit thng | None | (장기1차)서울구산초 그린스마트 미래학교 증개축 관급자재(냉난방기) 구매 | None | None | None | None | 일반경쟁
+   D-hit thng | None | (플랫폼YF) 운영물품 구입(연료전지) | None | None | None | None | 수의계약
+   D-hit thng | None | 안남만남 주거플랫폼 신축공사 관급자재 구입(냉난방기) | None | None | None | None | 제한경쟁
+   D-hit thng | None | 건설현장 AI 기반 스마트 안전관리 시스템 구매 계약 | None | None | None | None | 수의계약
+   D-hit thng | None | [재공고]협업지능 Physical AI 제조 실증 데이터구축·검증플랫폼 구매 | None | None | None | None | 제한경쟁
+   D-hit thng | None | 재난안전상황실 확장 및 고도화사업(통신공사) 영상회의시스템 구축 | None | None | None | None | 수의계약
+   D-hit thng | None | 스마트양식 클러스터 RAS(순환여과 시스템) 기계설비공사(단단벌류트펌프, 수중펌프) 제작설치 | None | None | None | None | 제한경쟁
+   D-hit thng | None | 2026년도 패키지 지원대학 사업 공동연구장비 구매(에너지11_디지털 오실로스코프) | None | None | None | None | 제한경쟁
+   D-hit thng | None | 특수재난훈련센터 액화석유가스(LPG) 구매 | None | None | None | None | 수의계약
+[D] cntrct sweep cnstwk: 2511/2511
+[E] R26BK01885777 | None | None | None | None | ord 000
+[E] R26BK01924812 | None | None | None | None | ord 000
+[E] R26BK01924812 | None | None | None | None | ord 001
+[E] R26BK01924941 | None | None | None | None | ord 000
+[E] R26BK01925774 | None | None | None | None | ord 000
+[E] R26BK01927063 | None | None | None | None | ord 000
+[E] R26BK01927212 | None | None | None | None | ord 000
+[E] R26BK01916582 | None | None | None | None | ord 000
+[E] R26BK01916582 | None | None | None | None | ord 001
+[E] R26BK01928571 | None | None | None | None | ord 000
+[E] R26BK01916830 | None | None | None | None | ord 000
+[E] R26BK01916790 | None | None | None | None | ord 000
+[E] R26BK01922379 | None | None | None | None | ord 000
+[E] R26BK01921344 | None | None | None | None | ord 000
+[E] R26BK01924576 | None | None | None | None | ord 000
+[E] R26BK01908863 | None | None | None | None | ord 000
+[E] R26BK01921120 | None | None | None | None | ord 000
+[E] R26BK01924110 | None | None | None | None | ord 000
+[E] R26BK01924067 | None | None | None | None | ord 000
+[E] R26BK01892776 | None | None | None | None | ord 000
+[E] R26BK01914889 | None | None | None | None | ord 000
+[E] R26BK01913641 | None | None | None | None | ord 000
+[E] R26BK01915000 | None | None | None | None | ord 000
+[E] R26BK01915000 | None | None | None | None | ord 001
+[E] R26BK01909453 | None | None | None | None | ord 000
+[E] R26BK01892011 | None | None | None | None | ord 000
+[E] R26BK01903193 | None | None | None | None | ord 000
+[E] R26BK01931242 | None | None | None | None | ord 000
+[E] R26BK01931242 | None | None | None | None | ord 001
+[E] R26BK01931247 | None | None | None | None | ord 000
+[E] R26BK01931178 | None | None | None | None | ord 000
+[E] R26BK01929240 | None | None | None | None | ord 000
+[E] R26BK01909456 | None | None | None | None | ord 000
+[E] R26BK01899593 | None | None | None | None | ord 000
+[E] R26BK01903722 | None | None | None | None | ord 000
+[E] R26BK01903775 | None | None | None | None | ord 000
+[E] R26BK01915297 | None | None | None | None | ord 000
+[F] ps info new: 96/96
+   F-hit R26BD00321269 | 2027년 기상관측선 해양 위성인터넷 서비스 사업자 선정 | 기상청 국립기상과학원 | 63815400 | 2027-01-04 23:59:00 |  | 2026-12-30 16:37:46
+   F-hit R26BD00321357 | 2027년 도로대장 정보시스템 운영 및 유지관리 | 한국국토정보공사 | 168000000 | 2027-01-04 23:59:00 |  | 2026-12-30 20:34:30
+[G] ps opinion: 0/0
+   opinion specs: {}
+[H] ps map fetched 16967/16967
+=== info ===
+R26BD00320450 | 스마트 재난안전 및 통합운영시스템 구축 용역 | 강원특별자치도 강릉시 | 700000000 |의견 2026-12-31 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-28 18:35:15
+R26BD00319251 | 스마트 재난안전 및 통합운영시스템 구축 용역 | 강원특별자치도 강릉시 | 700000000 |의견 2026-12-26 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-23 15:00:22
+R26BD00320072 | 디지털 트윈국토 플랫폼 AX 정보화전략계획(ISP) 수립 | 조달청 | 352970000 |의견 2026-12-31 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-26 23:18:34
+R26BD00319789 | 북부처리분구(팔달동 일원 외) 우오수분류화공사 GIS DB구축 용역 | 대구광역시 북구 | 439400000 |의견 2026-12-29 23:59:00 |bidList: R26BK01929240 |공고번호 None |공고일 None | 2026-12-24 13:54:18
+R26BD00320565 | 2027년 3차원공간정보(수치표고모형, 실내공간정보) 품질검증 | 국토교통부 국토지리정보원 | 700000000 |의견 2027-01-03 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-29 10:28:15
+R26BD00320607 | 세종 공간정보 통합플랫폼 유지관리 용역 | 조달청 | 375450920 |의견 2027-01-03 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-29 11:20:18
+R26BD00312065 | 토지적성평가 및 재해최약성분석 용역 | 조달청 대구지방조달청 | 403685000 |의견 2026-12-09 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-04 16:34:31
+R26BD00320294 | (긴급)(협상)2027년 용인 동백 자율주행자동차 시범운행지구 운영 용역 | 경기도 용인시 | 698912790 |의견 2026-12-31 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-28 14:22:41
+R26BD00320317 | 2027년 도로기반 지하시설물 관리시스템 유지보수 | 강원특별자치도 속초시 | 87000000 |의견 2027-01-02 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-28 14:56:11
+R26BD00320446 | 2027년 가평군 국토이용정보 통합플랫폼(KLIP) 운영지원 용역 | 경기도 가평군 | 100000000 |의견 2027-01-02 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-28 18:24:25
+R26BD00320793 | ‘27년 항공사진촬영 및 항공삼각측량(8개 권역) | 국토교통부 국토지리정보원 | 19350000000 |의견 2027-01-03 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-29 16:24:01
+R26BD00313801 | 2027년 공간정보 오픈플랫폼 유지보수사업 | 조달청 인천지방조달청 | 2389510000 |의견 2026-12-14 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-09 09:27:18
+R26BD00317136 | 국토이용정보 통합플랫폼(KLIP) DB구축 및 관리용역 | 조달청 인천지방조달청 | 146552990 |의견 2026-12-22 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-17 10:52:13
+R26BD00318003 | 오천읍 하수관로 정비사업(2단계) GIS-DB구축 용역 | 경상북도 포항시 맑은물사업소 | 134805000 |의견 2026-12-24 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-19 22:04:05
+R26BD00319968 | 2027년 국토이용정보체계 DB현행화 용역 | 조달청 대전지방조달청 | 161678600 |의견 2026-12-30 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-24 17:14:05
+R26BD00319899 | 2027년 지적재조사행정시스템(바른땅) 유지관리 및 운영지원 용역 | 조달청 | 1700217200 |의견 2026-12-29 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-24 15:42:28
+R26BD00319660 | 자율주행실험도시(K-City) 통합관제시스템 유지관리 용역 | 한국교통안전공단 자동차안전연구원 | 993369000 |의견 2026-12-29 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-24 11:02:50
+R26BD00319498 | 교육용 원격주행 및 자율주행  통합관제 시스템 개발 용역 | 인제대학교 산학협력단 | 214000000 |의견 2026-12-28 23:59:00 |bidList: R26BK01931178 |공고번호 None |공고일 None | 2026-12-23 22:42:02
+R26BD00321054 | 산림수계수치지도 구축(4차년도) 용역  | 조달청 | 2476927600 |의견 2027-01-04 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-30 11:04:28
+R26BD00321140 | 드론 통신신호 감지용 RF 디텍의 탐지성능 연구 용역 | 한국산업기술시험원 | 50000000 |의견 2027-01-04 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-30 14:14:54
+R26BD00321357 | 2027년 도로대장 정보시스템 운영 및 유지관리 | 한국국토정보공사 | 168000000 |의견 2027-01-04 23:59:00 |bidList:  |공고번호 None |공고일 None | 2026-12-30 20:34:30
+opinion total 2909
+opinions fetched 2909
+=== opinions per spec ===
+R26BD00320450 | 스마트 재난안전 및 통합운영시스템 구축 용역 | 의견 1 답변 0
+     1 0 한국전기공사협회 | ‘스마트 재난안전 및 통합운영시스템 구축 용역’ 사전규격 공개에 대한 의견등록 | 2026-12-29 16:31:12
+R26BD00319251 | 스마트 재난안전 및 통합운영시스템 구축 용역 | 의견 2 답변 0
+     1 0 한국정보통신공사협회 | 의견등록 | 2026-12-24 10:49:45
+     2 0  정보통신산업진흥원 |  RFI 검토의견 및 이행권고서 | 2026-12-24 14:54:41
+R26BD00320072 | 디지털 트윈국토 플랫폼 AX 정보화전략계획(ISP) 수립 | 의견 3 답변 0
+     1 0 정보통신산업진흥원 | RFI 검토의견 및 이행권고서 | 2026-12-28 11:10:47
+     2 0 행님스패밀리(시스템아키텍처) | 디지털 국토LLM 목표모델 비동기 검증·임시평문 비잔류·무결성 보완 의견 | 2026-12-28 18:06:22
+     3 0 주식회사 이소플랜 | 디지털 트윈국토 플랫폼 AX 전략에 민간 설계자 참여 구조와 개방형 플러그인 규격 반영 요 | 2026-12-30 07:35:37
+R26BD00319789 | 북부처리분구(팔달동 일원 외) 우오수분류화공사 GIS DB구축 용역 | 의견 2 답변 1
+     1 0  정보통신산업진흥원 |  RFI 검토의견 및 이행권고서 | 2026-12-28 15:50:26
+     1 1 대구광역시 북구 | 관련 답변 | 2026-12-29 11:24:07
+R26BD00320565 | 2027년 3차원공간정보(수치표고모형, 실내공간정보) 품질검증 | 의견 0 답변 0
+R26BD00320607 | 세종 공간정보 통합플랫폼 유지관리 용역 | 의견 0 답변 0
+R26BD00312065 | 토지적성평가 및 재해최약성분석 용역 | 의견 8 답변 4
+     1 0 주식회사 도시와농촌 | 의견등록드립니다. | 2026-12-09 15:38:35
+     2 0 (주)어반엑스 | 정량평가 관련 | 2026-12-09 15:48:23
+     3 0 (주)뉴런솔루션 | 사전규격에 따른 이의사항 | 2026-12-09 19:21:44
+     4 0 (주)지안유에이아이 | 사전규격 의견 | 2026-12-09 23:44:23
+     1 1 경상북도 경산시 | 관련 답변 | 2026-12-14 14:27:50
+     2 1 경상북도 경산시 | 관련 답변 | 2026-12-14 14:28:41
+     3 1 경상북도 경산시 | 관련 답변 | 2026-12-14 14:29:06
+     4 1 경상북도 경산시 | 관련 답변 | 2026-12-14 14:29:33
+R26BD00320294 | (긴급)(협상)2027년 용인 동백 자율주행자동차 시범운행지구 운영 용역 | 의견 0 답변 0
+R26BD00320317 | 2027년 도로기반 지하시설물 관리시스템 유지보수 | 의견 0 답변 0
+R26BD00320446 | 2027년 가평군 국토이용정보 통합플랫폼(KLIP) 운영지원 용역 | 의견 0 답변 0
+R26BD00320793 | ‘27년 항공사진촬영 및 항공삼각측량(8개 권역) | 의견 0 답변 0
+R26BD00313801 | 2027년 공간정보 오픈플랫폼 유지보수사업 | 의견 0 답변 0
+R26BD00317136 | 국토이용정보 통합플랫폼(KLIP) DB구축 및 관리용역 | 의견 8 답변 4
+     1 0 정보통신산업진흥원 | RFI 검토의견 및 이행권고서 | 2026-12-18 12:58:51
+     2 0 주식회사 신영이에스디 | 사전규격 의견제출 | 2026-12-22 15:46:33
+     3 0 (주)유노이아도시디자인 | 사전규격 의견제출 | 2026-12-22 17:47:09
+     5 0 (주)정도유아이티 | 사전규격 의견제출 | 2026-12-22 18:34:08
+     1 1 경기도 평택시 | 관련 답변 | 2026-12-18 15:49:15
+     2 1 경기도 평택시 | 관련 답변 | 2026-12-23 10:49:46
+     3 1 경기도 평택시 | 관련 답변 | 2026-12-23 10:50:13
+     5 1 경기도 평택시 | 관련 답변 | 2026-12-23 10:50:42
+R26BD00318003 | 오천읍 하수관로 정비사업(2단계) GIS-DB구축 용역 | 의견 2 답변 1
+     1 0 정보통신산업진흥원 | RFI 검토의견 및 이행권고서 | 2026-12-21 13:25:07
+     1 1 경상북도 포항시 맑은물사업소 | 관련 답변 | 2026-12-28 08:37:48
+R26BD00319968 | 2027년 국토이용정보체계 DB현행화 용역 | 의견 2 답변 0
+     1 0 주식회사 지안유에이아이 | 사전규격공개 의견서 | 2026-12-30 19:07:51
+     2 0 호버엠 | 의견제출 | 2026-12-30 23:33:06
+R26BD00319899 | 2027년 지적재조사행정시스템(바른땅) 유지관리 및 운영지원 용역 | 의견 0 답변 0
+R26BD00319660 | 자율주행실험도시(K-City) 통합관제시스템 유지관리 용역 | 의견 0 답변 0
+R26BD00319498 | 교육용 원격주행 및 자율주행  통합관제 시스템 개발 용역 | 의견 0 답변 0
+R26BD00321054 | 산림수계수치지도 구축(4차년도) 용역  | 의견 0 답변 0
+R26BD00321140 | 드론 통신신호 감지용 RF 디텍의 탐지성능 연구 용역 | 의견 0 답변 0
+R26BD00321357 | 2027년 도로대장 정보시스템 운영 및 유지관리 | 의견 0 답변 0
