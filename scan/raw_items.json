@@ -2167,8 +2167,8 @@
   "budget_text": "4억 3,940만",
   "contract": "일반경쟁 적격심사제",
   "posted": "26.12.30",
-  "deadline_text": "D-7 01.07 10:00",
-  "open_text": "01.07 11:00",
+  "deadline_text": "D-8 01.08 10:00",
+  "open_text": "01.08 11:00",
   "status": "입찰중",
   "cats": [
    "DB구축 및 자료입력"
@@ -2478,9 +2478,9 @@
   "budget_text": "1억 9,163만",
   "contract": "제한경쟁 협상에의한계약",
   "posted": "26.12.10",
-  "deadline_text": "D-DAY 12.31 10:00",
+  "deadline_text": "마감 12.31 10:00",
   "open_text": "12.31 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "DB구축 및 자료입력"
   ],
@@ -3519,9 +3519,9 @@
   "budget_text": "4,833만",
   "contract": "수의계약 소액수의견적",
   "posted": "26.12.24",
-  "deadline_text": "D-DAY 12.31 10:00",
+  "deadline_text": "마감 12.31 10:00",
   "open_text": "12.31 11:00",
-  "status": "입찰중",
+  "status": "개찰대기",
   "cats": [
    "운영 및 유지관리"
   ],
@@ -5347,6 +5347,52 @@
   "presignal": "https://presignal.co.kr/p/R26BK01926357",
   "keywords": [
    "공간정보"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01931706",
+  "order": "000",
+  "title": "기술실증 테스트베드 AI 자율주행 물류 운반 Cell 시스템 구매",
+  "org": "한국과학기술원",
+  "phone": "042-350-2332",
+  "conditions": "공동수급 불허",
+  "budget_text": "50억 8,497만",
+  "contract": "일반경쟁 규격가격동시입찰",
+  "posted": "26.12.31",
+  "deadline_text": "D-6 01.06 10:00",
+  "open_text": "01.06 11:00",
+  "status": "입찰중",
+  "cats": [
+   "한국과학기술원",
+   "자동화생산시스템"
+  ],
+  "presignal": "",
+  "keywords": [
+   "자율주행"
+  ]
+ },
+ {
+  "kind": "bid",
+  "no": "R26BK01931953",
+  "order": "000",
+  "title": "자율주행 배송로봇 임차",
+  "org": "전북대학교병원",
+  "phone": "",
+  "conditions": "공동수급 불허",
+  "budget_text": "4,456만",
+  "contract": "제한경쟁 2단계경쟁입찰",
+  "posted": "26.12.31",
+  "deadline_text": "D-11 01.11 10:00",
+  "open_text": "01.11 11:00",
+  "status": "입찰중",
+  "cats": [
+   "전북대학교병원",
+   "기타전문서비스용로봇"
+  ],
+  "presignal": "",
+  "keywords": [
+   "자율주행"
   ]
  }
 ]
